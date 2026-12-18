@@ -163,7 +163,8 @@ def narrate(texts: List[str], out_dir: Path) -> List[Path]:
             raws = _split(full, texts, out_dir)
         except Exception as err:  # noqa: BLE001
             if config.STRICT_QUALITY:
-                raise RuntimeError(f"⏸️ الصوت اتأجل (حصة Gemini خلصت النهارده): {str(err)[:80]}")
+                why = "حصة Gemini خلصت النهارده" if ("429" in str(err) or "RESOURCE_EXHAUSTED" in str(err)) else "خطأ في Gemini"
+                raise RuntimeError(f"⏸️ الصوت اتأجل ({why}): {str(err)[:120]}")
             log.warning("   Gemini TTS فشل (%s) — هعيد كل السرد بـ edge-tts", str(err)[:80])
             engine = "edge"
     if engine != "gemini":

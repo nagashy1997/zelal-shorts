@@ -25,7 +25,9 @@ def client() -> genai.Client:
     if _client is None:
         if not config.GEMINI_API_KEY:
             raise RuntimeError("GEMINI_API_KEY مش موجود (في .env أو GitHub Secrets)")
-        _client = genai.Client(api_key=config.GEMINI_API_KEY)
+        # v1beta: الصوت (speechConfig) والبحث مش موجودين في v1 — النسخ الجديدة من المكتبة بقت بتستخدم v1
+        _client = genai.Client(api_key=config.GEMINI_API_KEY,
+                               http_options=types.HttpOptions(api_version="v1beta"))
     return _client
 
 
