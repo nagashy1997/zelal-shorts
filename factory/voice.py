@@ -77,10 +77,10 @@ def _split(full: Path, texts: List[str], out_dir: Path) -> List[Path]:
     return raws
 
 
-def _gemini_one(text: str, out: Path) -> None:
+def _gemini_one(text: str, out: Path, skip: int = 0) -> None:
     from google.genai import types
     last = None
-    for model in config.TTS_MODELS:
+    for model in config.TTS_MODELS[skip:] or config.TTS_MODELS[-1:]:
         for attempt in range(3):
             try:
                 resp = llm.client().models.generate_content(
@@ -194,7 +194,8 @@ def narrate(texts: List[str], out_dir: Path) -> List[Path]:
             joined = "\n\n".join(texts)
             for attempt in range(3):
                 if not full.exists():
-                    _gemini_one(joined, full)
+                    # كل إعادة بتبدأ بالموديل اللي بعده: بعض الموديلات بتقرا التوجيهات أكتر من غيرها
+                    _gemini_one(joined, full, skip=attempt)
                 if not _leaked(full, joined):
                     break
                 log.warning("   ⚠️ الراوي قرا التوجيهات بصوت عالي — بعيد التسجيل (%d/3)", attempt + 1)
