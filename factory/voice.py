@@ -144,6 +144,40 @@ def _polish(src: Path, dst: Path) -> None:
                     "-ar", "44100", "-ac", "1", str(dst)], check=True)
 
 
+# كلمات بتظهر لو الموديل قرا التوجيهات بصوت عالي بدل ما ينفّذها
+_LEAK_MARKS = ["director", "دايركتور", "ديركتور", "transcript", "ترانسكريبت", "راوي قصص",
+               "لهجة مصرية", "صوت رجالي", "نطق فصيح", "إيقاع مشوق", "ايقاع مشوق", "وقفة قصيرة"]
+
+
+def _leaked(full: Path, text: str) -> bool:
+    """يسمع أول ٢٥ ثانية ويتأكد إن الراوي مابيقراش التوجيهات (بيحصل عشوائيًا مع Gemini TTS).
+    لو مفيش موديل قدر يسمع: يرمي خطأ، فالفيديو يتأجل بدل ما يتنشر من غير فحص."""
+    from google.genai import types
+    clip = full.with_name("check.mp3")
+    subprocess.run([config.FFMPEG, "-y", "-loglevel", "error", "-i", str(full), "-t", "25",
+                    "-ac", "1", "-b:a", "48k", str(clip)], check=True)
+    data = clip.read_bytes()
+    ask = "اكتب الكلام المسموع في التسجيل ده حرفيًا بالظبط، من غير أي تعليق."
+    last = None
+    for model in config.TEXT_MODELS:
+        for attempt in range(2):
+            try:
+                r = llm.client().models.generate_content(
+                    model=model, contents=[types.Part.from_bytes(data=data, mime_type="audio/mp3"), ask])
+                heard = (r.text or "").lower()
+                if heard.strip():
+                    return any(m in heard for m in _LEAK_MARKS)
+            except Exception as err:  # noqa: BLE001
+                last = err
+                if not llm.is_switchable(err):
+                    break
+                if attempt == 0 and ("503" in str(err) or ("429" in str(err) and "PerDay" not in str(err))):
+                    time.sleep(15)
+                    continue
+                break
+    raise RuntimeError(f"مقدرتش أتأكد إن الصوت سليم (موديلات Gemini مشغولة): {str(last)[:80]}")
+
+
 def narrate(texts: List[str], out_dir: Path) -> List[Path]:
     """يرجّع ملف wav لكل مشهد بنفس الترتيب."""
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -157,13 +191,22 @@ def narrate(texts: List[str], out_dir: Path) -> List[Path]:
         try:
             # نداء واحد للفيديو كله: صوت متصل وطبيعي، وبيوفّر الحصة المجانية ٧ مرات
             full = out_dir / "full.wav"
-            if not full.exists():
-                _gemini_one("\n\n".join(texts), full)
+            joined = "\n\n".join(texts)
+            for attempt in range(3):
+                if not full.exists():
+                    _gemini_one(joined, full)
+                if not _leaked(full, joined):
+                    break
+                log.warning("   ⚠️ الراوي قرا التوجيهات بصوت عالي — بعيد التسجيل (%d/3)", attempt + 1)
+                full.unlink()
+            else:
+                raise RuntimeError("الراوي بيقرا التوجيهات بصوت عالي ٣ مرات ورا بعض")
             log.info("   🔊 السرد كامل (Gemini، %.1f ثانية)", duration(full))
             raws = _split(full, texts, out_dir)
         except Exception as err:  # noqa: BLE001
             if config.STRICT_QUALITY:
-                why = "حصة Gemini خلصت النهارده" if ("429" in str(err) or "RESOURCE_EXHAUSTED" in str(err)) else "خطأ في Gemini"
+                why = ("حصة Gemini خلصت النهارده" if ("429" in str(err) or "RESOURCE_EXHAUSTED" in str(err))
+                       else "خطأ في Gemini")
                 raise RuntimeError(f"⏸️ الصوت اتأجل ({why}): {str(err)[:120]}")
             log.warning("   Gemini TTS فشل (%s) — هعيد كل السرد بـ edge-tts", str(err)[:80])
             engine = "edge"
