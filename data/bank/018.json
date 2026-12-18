@@ -1,0 +1,47 @@
+{
+ "topic": "ملك الجبال بعد الطائف",
+ "hook_caption": "لو شئت أطبقت عليهم الجبلين",
+ "youtube_title": "عرض عليه ينتقم من قومه بالجبال.. فقال: لا",
+ "description": "أشد يوم لقيه النبي ﷺ من قومه، ورحمته بهم حين عرض عليه ملك الجبال أن يطبق عليهم الأخشبين.",
+ "tags": [
+  "الطائف",
+  "ملك الجبال",
+  "رحمة النبي",
+  "السيرة النبوية"
+ ],
+ "sources": [
+  "صحيح البخاري (3231)",
+  "صحيح مسلم (1795)"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "الملك جاه وقاله: لو عايز، أطبّق الجبلين عليهم! فكان ردّه أعظم من أي انتقام.",
+   "image_prompt": "Two enormous dark mountains facing each other over Mecca valley under a dramatic sky"
+  },
+  {
+   "text": "سألته عائشة: هل أتى عليك يومٌ أشدّ من يوم أحد؟",
+   "image_prompt": "A quiet room at dusk with a lamp, soft light"
+  },
+  {
+   "text": "قال: لقيت من قومك... حين عرضت نفسي على ابن عبد ياليل، فلم يجبني.",
+   "image_prompt": "A road leaving the town of Taif among green hills at dusk"
+  },
+  {
+   "text": "فانطلقت وأنا مهموم على وجهي، فلم أستفق إلا بقرن الثعالب.",
+   "image_prompt": "A lonely mountain path at sunset, a long walk, melancholic"
+  },
+  {
+   "text": "فإذا سحابة قد أظلّتني، فناداني ملك الجبال: إن شئت أن أطبق عليهم الأخشبين.",
+   "image_prompt": "A shadowing cloud with light breaking through above mountains, no figures"
+  },
+  {
+   "text": "فقال ﷺ: بل أرجو أن يُخرج الله من أصلابهم من يعبد الله وحده لا يشرك به شيئًا.",
+   "image_prompt": "The sun rising behind the two mountains, warm forgiving light"
+  },
+  {
+   "text": "كان يقدر ينتقم... واختار الرحمة. مين أذاك وممكن تسامحه؟",
+   "image_prompt": "Peaceful valley with gentle morning light"
+  }
+ ]
+}

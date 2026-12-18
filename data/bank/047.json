@@ -1,0 +1,46 @@
+{
+ "topic": "التاجر الذي كان يتجاوز عن المعسرين",
+ "hook_caption": "تجاوزوا عنه",
+ "youtube_title": "تاجر ماعملش خير كتير.. بس كان عنده عادة واحدة نجّته!",
+ "description": "حديث الرجل الذي كان يداين الناس ويتجاوز عن المعسر، فتجاوز الله عنه.",
+ "tags": [
+  "التجاوز عن المعسر",
+  "التيسير",
+  "أحاديث نبوية"
+ ],
+ "sources": [
+  "صحيح البخاري (2078)",
+  "صحيح مسلم (1562)"
+ ],
+ "category": "hadith",
+ "scenes": [
+  {
+   "text": "تاجر جه يوم القيامة، ومعندوش أعمال كتير... بس كان عنده عادة واحدة، نجّته!",
+   "image_prompt": "An ancient market stall with ledgers and coins in warm light"
+  },
+  {
+   "text": "كان رجلٌ يداين الناس، فكان يقول لفتاه: إذا أتيت معسرًا فتجاوز عنه.",
+   "image_prompt": "A young assistant's silhouette walking through a market with a ledger"
+  },
+  {
+   "text": "لعل الله أن يتجاوز عنّا.",
+   "image_prompt": "A torn debt receipt on a wooden table, soft light"
+  },
+  {
+   "text": "فلقي الله، فتجاوز عنه.",
+   "image_prompt": "A gate of light opening, symbolic mercy"
+  },
+  {
+   "text": "عادة بسيطة... بس ربنا عاملك بيها.",
+   "image_prompt": "Hands releasing a bird into the sky, freedom"
+  },
+  {
+   "text": "ومن يسّر على معسر، يسّر الله عليه في الدنيا والآخرة.",
+   "image_prompt": "A sunrise over a calm ancient town"
+  },
+  {
+   "text": "فيه حد مديونلك ومحتاج تيسّر عليه؟ يسّر... يسّر ربنا عليك.",
+   "image_prompt": "Warm light over a market at dawn"
+  }
+ ]
+}

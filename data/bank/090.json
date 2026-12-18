@@ -1,0 +1,46 @@
+{
+ "topic": "أبو الدحداح ونخلة الجنة",
+ "hook_caption": "ربح البيع",
+ "youtube_title": "باع بستان كامل.. عشان نخلة واحدة!",
+ "description": "قصة أبي الدحداح رضي الله عنه وبيعه حائطه بنخلة في الجنة.",
+ "tags": [
+  "أبو الدحداح",
+  "الصدقة",
+  "نخلة في الجنة",
+  "الصحابة"
+ ],
+ "sources": [
+  "مسند أحمد (12482)، وصححه الألباني"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "بستان نخل كامل... باعه عشان نخلة واحدة! تفتكر ليه؟",
+   "image_prompt": "A lush palm grove with hundreds of date palms in golden light"
+  },
+  {
+   "text": "جاء يتيم يشكو أن له جدارًا، ونخلة لرجل تمنعه أن يقيمه.",
+   "image_prompt": "A small mud-brick wall and a single palm tree beside it"
+  },
+  {
+   "text": "فقال النبي ﷺ لصاحب النخلة: أعطه إياها بنخلةٍ في الجنة. فأبى.",
+   "image_prompt": "A silhouette turning away from a palm tree, no faces"
+  },
+  {
+   "text": "فقال أبو الدحداح: بِعني نخلتك بحائطي. ففعل.",
+   "image_prompt": "Two hands shaking under a palm tree, warm light"
+  },
+  {
+   "text": "ثم جاء امرأته فقال: يا أم الدحداح، اخرجي من الحائط، فقد بعته بنخلةٍ في الجنة. فقالت: ربح البيع.",
+   "image_prompt": "A woman's silhouette and children walking out of a palm grove at sunset, seen from behind"
+  },
+  {
+   "text": "فكان النبي ﷺ يقول: كم من عِذقٍ رَداحٍ لأبي الدحداح في الجنة.",
+   "image_prompt": "Heavy clusters of golden dates on a palm in paradise-like light"
+  },
+  {
+   "text": "تجارة مع ربنا عمرها ما تخسر. إنت بايع إيه لله؟",
+   "image_prompt": "Sunrise over a palm grove"
+  }
+ ]
+}

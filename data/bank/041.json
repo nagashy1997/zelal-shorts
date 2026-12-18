@@ -1,0 +1,47 @@
+{
+ "topic": "بيعة الرضوان تحت الشجرة",
+ "hook_caption": "١٤٠٠ تحت شجرة",
+ "youtube_title": "بايعوا تحت شجرة.. فنزل فيهم رضا الله!",
+ "description": "بيعة الرضوان في الحديبية، وقول الله: لقد رضي الله عن المؤمنين إذ يبايعونك تحت الشجرة.",
+ "tags": [
+  "بيعة الرضوان",
+  "صلح الحديبية",
+  "الصحابة",
+  "سورة الفتح"
+ ],
+ "sources": [
+  "سورة الفتح: 10، 18",
+  "صحيح البخاري (4154)"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "تحت شجرة واحدة في الصحرا... ١٤٠٠ واحد بايعوا على الموت. فنزل فيهم قرآن!",
+   "image_prompt": "A single large acacia tree in a desert plain at golden hour, epic wide shot"
+  },
+  {
+   "text": "خرج النبي ﷺ معتمرًا، فمنعته قريش عند الحديبية.",
+   "image_prompt": "A large camp of white tents in the desert near Mecca, seen from far"
+  },
+  {
+   "text": "وأرسل عثمان إليهم، فأُشيع أنه قُتل.",
+   "image_prompt": "A lone rider's silhouette heading toward a distant city at dusk"
+  },
+  {
+   "text": "فبايع الصحابة تحت الشجرة على ألّا يفرّوا.",
+   "image_prompt": "Many hands' silhouettes reaching toward the tree trunk in warm light, no faces"
+  },
+  {
+   "text": "فأنزل الله: لقد رضي الله عن المؤمنين إذ يبايعونك تحت الشجرة.",
+   "image_prompt": "Golden light pouring from the sky onto the acacia tree"
+  },
+  {
+   "text": "وقال لهم النبي ﷺ: أنتم خيرُ أهل الأرض.",
+   "image_prompt": "The tree under a starry sky, reverent"
+  },
+  {
+   "text": "رضا ربنا اتكتب لهم في لحظة صدق. إمتى آخر لحظة صدق بينك وبين ربنا؟",
+   "image_prompt": "Sunrise behind the acacia tree"
+  }
+ ]
+}

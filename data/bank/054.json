@@ -1,0 +1,47 @@
+{
+ "topic": "الأعرابي والمطر",
+ "hook_caption": "اللهم أغثنا",
+ "youtube_title": "طلب المطر.. فنزل قبل ما ينزل النبي من المنبر!",
+ "description": "قصة الأعرابي الذي طلب الاستسقاء يوم الجمعة، واستجابة الله الفورية.",
+ "tags": [
+  "الاستسقاء",
+  "الدعاء",
+  "معجزات النبي",
+  "السيرة النبوية"
+ ],
+ "sources": [
+  "صحيح البخاري (1013)",
+  "صحيح مسلم (897)"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "السما صافية مفيهاش ولا سحابة... وفي دقايق، نزل المطر قبل ما النبي ينزل من على المنبر!",
+   "image_prompt": "A clear blue empty sky over dry cracked desert land, drought"
+  },
+  {
+   "text": "دخل أعرابي يوم الجمعة والنبي ﷺ يخطب فقال: هلكت الأموال وانقطعت السبل، فادعُ الله يغيثنا.",
+   "image_prompt": "A simple mosque full of seated silhouettes during a sermon, light through the roof"
+  },
+  {
+   "text": "فرفع يديه وقال: اللهم أغثنا، اللهم أغثنا، اللهم أغثنا.",
+   "image_prompt": "Hands raised toward a clear sky, silhouette, no face"
+  },
+  {
+   "text": "قال أنس: ولا والله ما نرى في السماء من سحاب.",
+   "image_prompt": "A cloudless sky over Medina's palm groves"
+  },
+  {
+   "text": "فطلعت من وراء سَلْع سحابة مثل الترس، ثم انتشرت، ثم أمطرت.",
+   "image_prompt": "A dark cloud rising behind a mountain and spreading across the sky, dramatic"
+  },
+  {
+   "text": "فما رأينا الشمس ستًّا. حتى جاء يطلب في الجمعة التالية أن يمسكها، فقال: اللهم حوالينا ولا علينا.",
+   "image_prompt": "Heavy rain over palm groves, puddles, green renewal"
+  },
+  {
+   "text": "دعوة صادقة واحدة ممكن تغيّر السما. ادعي النهارده بالحاجة اللي محتاجها.",
+   "image_prompt": "Sunlight breaking through clouds after rain, rainbow"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "topic": "الخشبة والألف دينار",
+ "hook_caption": "حط الفلوس في خشبة ورماها في البحر!",
+ "youtube_title": "رمى ١٠٠٠ دينار في البحر.. ووصلت لصاحبها!",
+ "description": "قصة الرجل من بني إسرائيل الذي استلف ألف دينار وجعل الله كفيله وشهيده.",
+ "tags": [
+  "الأمانة",
+  "التوكل",
+  "أحاديث نبوية"
+ ],
+ "sources": [
+  "صحيح البخاري (2291)"
+ ],
+ "category": "hadith",
+ "scenes": [
+  {
+   "text": "واحد حط ١٠٠٠ دينار في خشبة، ورماها في البحر... والفلوس وصلت لصاحبها فعلًا!",
+   "image_prompt": "A wooden log floating on a vast blue sea at sunrise"
+  },
+  {
+   "text": "سأل رجلٌ رجلًا أن يُسلفه ألف دينار. قال: ائتني بالشهداء. قال: كفى بالله شهيدًا. قال: فائتني بالكفيل. قال: كفى بالله كفيلًا.",
+   "image_prompt": "Two silhouettes on an ancient harbor, coins on a table, no faces"
+  },
+  {
+   "text": "فدفعها إليه إلى أجل، فخرج في البحر، فلما جاء الموعد لم يجد مركبًا.",
+   "image_prompt": "An empty harbor at dusk, waves, no ships"
+  },
+  {
+   "text": "فأخذ خشبة، فنقرها، وأدخل فيها ألف دينار وصحيفة، ثم رمى بها في البحر.",
+   "image_prompt": "Hands placing coins inside a hollowed log, warm lamplight, no face"
+  },
+  {
+   "text": "فخرج المُسلِف ينظر لعل مركبًا جاء بماله، فإذا بالخشبة، فأخذها حطبًا لأهله، فلما نشرها وجد المال.",
+   "image_prompt": "A wooden log washing ashore on a beach at dawn"
+  },
+  {
+   "text": "ثم جاء الرجل بألف أخرى. فقال: إن الله قد أدّى عنك الذي بعثت في الخشبة.",
+   "image_prompt": "Golden coins glowing on a wooden table at sunrise"
+  },
+  {
+   "text": "لما تجعل ربنا شاهدك... ربنا يوصّل أمانتك. كفى بالله وكيلًا.",
+   "image_prompt": "A calm sea under a golden sky"
+  }
+ ]
+}

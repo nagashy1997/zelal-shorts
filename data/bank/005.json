@@ -1,0 +1,46 @@
+{
+ "topic": "أصحاب الغار الثلاثة والصخرة",
+ "hook_caption": "صخرة سدّت الغار",
+ "scenes": [
+  {
+   "text": "ثلاثةُ رجال... صخرةٌ ضخمة سدّت عليهم باب الغار. ولا أمل غير حاجة واحدة.",
+   "image_prompt": "Inside a dark mountain cave, the entrance completely blocked by a massive boulder, a thin line of light at the edge, dust falling"
+  },
+  {
+   "text": "قالوا: إنه لا ينجيكم من هذه الصخرة، إلا أن تدعوا الله بصالح أعمالكم.",
+   "image_prompt": "Three small silhouettes sitting in a dark cave seen from behind, a faint ray of light on the rock wall"
+  },
+  {
+   "text": "الأول: كان لا يقدّم على والديه أحدًا. تأخّر ليلة فوجدهما نائمين، فظلّ واقفًا بالإناء حتى طلع الفجر. فانفرجت الصخرة قليلًا.",
+   "image_prompt": "A wooden bowl of milk held in hands at dawn inside a humble ancient home, two sleeping figures in the far dark background, no faces"
+  },
+  {
+   "text": "الثاني: قدر على معصية كان يشتهيها، فلما ذُكّر بالله، تركها خوفًا منه. فانفرجت الصخرة أكثر.",
+   "image_prompt": "A cloaked figure seen from behind walking out of a dark doorway into the light, leaving a pouch of gold coins on the floor"
+  },
+  {
+   "text": "الثالث: أجيرٌ ترك أجره ومضى، فنمّاه له حتى صار إبلًا وبقرًا وغنمًا. ولما رجع، أعطاه كلَّه.",
+   "image_prompt": "A vast herd of camels, cows and sheep on a green plain at golden hour, seen from far away, epic wide shot"
+  },
+  {
+   "text": "فانفرجت الصخرة، فخرجوا يمشون.",
+   "image_prompt": "A massive boulder rolled aside from a cave entrance, brilliant sunlight flooding into the cave, three small silhouettes walking out"
+  },
+  {
+   "text": "كل واحد فيهم كان عنده عمل خفي بينه وبين ربنا، نجّاه وقت الشدة. إنت عندك خبيئة زي دي؟",
+   "image_prompt": "A small wooden box glowing softly with golden light in the hands of a silhouette, dark background, symbolic"
+  }
+ ],
+ "youtube_title": "٣ رجال حبستهم صخرة.. فأنقذهم هذا العمل",
+ "description": "حديث أصحاب الغار الثلاثة: كيف أنجاهم الله بأعمال صالحة أخلصوا فيها.",
+ "tags": [
+  "أصحاب الغار",
+  "العمل الصالح",
+  "بر الوالدين",
+  "أحاديث نبوية"
+ ],
+ "sources": [
+  "صحيح البخاري (2272)",
+  "صحيح مسلم (2743)"
+ ]
+}

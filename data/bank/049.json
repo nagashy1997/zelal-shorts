@@ -1,0 +1,47 @@
+{
+ "topic": "سحرة فرعون يؤمنون",
+ "hook_caption": "سجدوا في لحظة!",
+ "youtube_title": "جاؤوا ليهزموا موسى.. فسجدوا لرب موسى!",
+ "description": "قصة سحرة فرعون الذين آمنوا في لحظة وثبتوا أمام تهديده.",
+ "tags": [
+  "سحرة فرعون",
+  "موسى عليه السلام",
+  "الثبات",
+  "قصص القرآن"
+ ],
+ "sources": [
+  "سورة الأعراف: 113-126",
+  "سورة طه: 65-73"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "جم ينصروا فرعون... وبعد دقايق، سجدوا لله قدامه، ومخافوش من الموت!",
+   "image_prompt": "A huge ancient Egyptian arena crowded with distant silhouettes, the pharaoh's throne high above"
+  },
+  {
+   "text": "جمع فرعون السحرة يوم الزينة، وقالوا: أئنّ لنا لأجرًا إن كنا نحن الغالبين؟",
+   "image_prompt": "Ropes and staffs on the sand appearing to move like snakes, illusion, golden light"
+  },
+  {
+   "text": "فألقوا حبالهم وعصيّهم، يُخيّل إليه من سحرهم أنها تسعى.",
+   "image_prompt": "Dozens of writhing ropes on the ground in a vast arena, magical haze"
+  },
+  {
+   "text": "فألقى موسى عصاه، فإذا هي تلقف ما يأفكون.",
+   "image_prompt": "A giant serpent of light swallowing the ropes, dramatic dust, awe"
+  },
+  {
+   "text": "فأُلقي السحرة سُجّدًا، قالوا: آمنّا برب العالمين، رب موسى وهارون.",
+   "image_prompt": "Many small distant silhouettes prostrating in an arena, seen from behind"
+  },
+  {
+   "text": "هددهم فرعون بالقطع والصلب، فقالوا: فاقضِ ما أنت قاض، إنما تقضي هذه الحياة الدنيا.",
+   "image_prompt": "Dark palace towers under a stormy sky, torches, tension"
+  },
+  {
+   "text": "الإيمان ساعات بيتولد في لحظة، ويثبت قدام أي تهديد. إنت إيمانك بيثبت قدام إيه؟",
+   "image_prompt": "Sunrise over the pyramids and the Nile, epic wide shot"
+  }
+ ]
+}

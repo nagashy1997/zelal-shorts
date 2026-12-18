@@ -1,0 +1,46 @@
+{
+ "topic": "الرجل الذي غفر الله له لأنه سقى كلبًا",
+ "hook_caption": "غُفر له بسبب كلب!",
+ "scenes": [
+  {
+   "text": "رجلٌ غفر الله له ذنوبه... بسبب كلب!",
+   "image_prompt": "A thirsty dog in the desert at noon, heat haze, an ancient stone well in the background, cinematic"
+  },
+  {
+   "text": "بينما رجلٌ يمشي في طريق، اشتدّ عليه العطش، فوجد بئرًا، فنزل فيها فشرب، ثم خرج.",
+   "image_prompt": "An ancient stone well in an empty desert under a blazing sun, a lone small silhouette approaching it from far away"
+  },
+  {
+   "text": "فإذا كلبٌ يلهث، يأكل الثرى من شدة العطش.",
+   "image_prompt": "A panting dog lying near a desert well, dry cracked ground, harsh sunlight, emotional"
+  },
+  {
+   "text": "فقال: لقد بلغ هذا الكلبَ من العطش مثلُ الذي كان بلغني.",
+   "image_prompt": "A shadow of a man cast on the sand next to a dog, no face visible, warm light"
+  },
+  {
+   "text": "فنزل البئر، فملأ خفّه ماءً، ثم أمسكه بفمه حتى رقي، فسقى الكلب.",
+   "image_prompt": "Hands holding a leather shoe filled with water, a dog drinking from it, close detail, no face, golden light"
+  },
+  {
+   "text": "فشكر الله له، فغفر له. قالوا: يا رسول الله، وإن لنا في البهائم لأجرًا؟ قال: في كلِّ كبدٍ رطبةٍ أجر.",
+   "image_prompt": "A desert landscape at sunset with soft rain beginning to fall, the well and the dog resting peacefully, hopeful"
+  },
+  {
+   "text": "رحمة صغيرة محدش شافها... كانت سبب المغفرة. إيه أصغر خير عملته وفرق معاك؟",
+   "image_prompt": "A small bowl of water placed beside a cat on an old city street at dusk, warm light, no people visible"
+  }
+ ],
+ "youtube_title": "غفر الله له كل ذنوبه.. بسبب كلب!",
+ "description": "حديث الرجل الذي سقى كلبًا عطشانًا فشكر الله له وغفر له: في كل كبد رطبة أجر.",
+ "tags": [
+  "الرحمة بالحيوان",
+  "المغفرة",
+  "في كل كبد رطبة أجر",
+  "أحاديث نبوية"
+ ],
+ "sources": [
+  "صحيح البخاري (2363)",
+  "صحيح مسلم (2244)"
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "topic": "حنظلة غسيل الملائكة",
+ "hook_caption": "عريس ليلة واحدة",
+ "youtube_title": "خرج من ليلة عرسه للمعركة.. فغسّلته الملائكة!",
+ "description": "قصة حنظلة بن أبي عامر رضي الله عنه الذي استشهد يوم أحد فغسّلته الملائكة.",
+ "tags": [
+  "حنظلة غسيل الملائكة",
+  "غزوة أحد",
+  "الصحابة"
+ ],
+ "sources": [
+  "صحيح ابن حبان (7025)، حسّنه الألباني",
+  "المستدرك للحاكم"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "عريس... في أول ليلة جوازه سمع نداء المعركة. خرج فورًا، ومرجعش.",
+   "image_prompt": "A wedding lantern glowing in a doorway at night, a cloak left behind"
+  },
+  {
+   "text": "حنظلة بن أبي عامر تزوج، فلما أصبح سمع منادي الجهاد يوم أحد.",
+   "image_prompt": "Dawn over Medina, a distant call echoing, palm trees silhouettes"
+  },
+  {
+   "text": "خرج مسرعًا، لم ينتظر حتى يغتسل.",
+   "image_prompt": "A silhouette running toward Mount Uhud at sunrise, seen from behind"
+  },
+  {
+   "text": "فقاتل، حتى استُشهد رضي الله عنه.",
+   "image_prompt": "Dust and sunlight over the battlefield of Uhud, no gore"
+  },
+  {
+   "text": "فقال النبي ﷺ: إن صاحبكم لتغسّله الملائكة، فاسألوا أهله ما شأنه.",
+   "image_prompt": "Soft rain of light falling from clouds over the mountain, no figures"
+  },
+  {
+   "text": "فقالت زوجته: خرج وهو جُنب حين سمع الهاتفة.",
+   "image_prompt": "An empty wedding room at dawn with a single candle"
+  },
+  {
+   "text": "ساب أحلى لحظة في حياته... عشان نداء ربنا. إنت بتلبي النداء امتى؟",
+   "image_prompt": "Light rays over Mount Uhud, reverent"
+  }
+ ]
+}

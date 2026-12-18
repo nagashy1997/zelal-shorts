@@ -1,0 +1,47 @@
+{
+ "topic": "عبد الرحمن بن عوف ودلّني على السوق",
+ "hook_caption": "عرض عليه نص ماله!",
+ "youtube_title": "عرض عليه نص فلوسه.. فرد بكلمة غيّرت حياته",
+ "description": "المؤاخاة بين سعد بن الربيع وعبد الرحمن بن عوف، وعفة عبد الرحمن.",
+ "tags": [
+  "عبد الرحمن بن عوف",
+  "سعد بن الربيع",
+  "المؤاخاة",
+  "الصحابة"
+ ],
+ "sources": [
+  "صحيح البخاري (2048)",
+  "صحيح البخاري (3780)"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "واحد عرض على أخوه: خد نص فلوسي! فقاله: لأ... دلّني على السوق.",
+   "image_prompt": "An ancient Medina market at sunrise with stalls and palm trees"
+  },
+  {
+   "text": "هاجر عبد الرحمن بن عوف إلى المدينة، وترك كل ماله في مكة.",
+   "image_prompt": "A tired traveler's silhouette arriving at Medina palm groves, seen from behind"
+  },
+  {
+   "text": "فآخى النبي ﷺ بينه وبين سعد بن الربيع الأنصاري.",
+   "image_prompt": "Two silhouettes embracing in a courtyard, golden light, no faces"
+  },
+  {
+   "text": "قال سعد: إني أكثر الأنصار مالًا، فأقسم مالي نصفين.",
+   "image_prompt": "Bags of coins and dates in a storeroom, warm light"
+  },
+  {
+   "text": "فقال عبد الرحمن: بارك الله لك في أهلك ومالك، دلّني على السوق.",
+   "image_prompt": "A path leading into a bustling market, silhouettes trading"
+  },
+  {
+   "text": "فتاجر، وربح، حتى صار من أغنى الصحابة، وأنفق في سبيل الله الكثير.",
+   "image_prompt": "Caravans of camels loaded with goods arriving in Medina, epic"
+  },
+  {
+   "text": "كرم سعد وعفة عبد الرحمن... الاتنين درس. إنت محتاج تكون مين فيهم النهارده؟",
+   "image_prompt": "A market at sunset with warm light"
+  }
+ ]
+}

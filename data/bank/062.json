@@ -1,0 +1,46 @@
+{
+ "topic": "أصحاب الكهف",
+ "hook_caption": "ناموا ٣٠٩ سنين",
+ "youtube_title": "شباب ناموا في كهف.. وصحيوا بعد ٣٠٩ سنين!",
+ "description": "قصة الفتية الذين فرّوا بدينهم إلى الكهف، فأنامهم الله سنين طويلة.",
+ "tags": [
+  "أصحاب الكهف",
+  "سورة الكهف",
+  "الثبات",
+  "قصص القرآن"
+ ],
+ "sources": [
+  "سورة الكهف: 9-26"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "شباب هربوا بدينهم لكهف... ناموا، وصحيوا لقوا الدنيا كلها اتغيّرت!",
+   "image_prompt": "A mysterious mountain cave entrance at dusk, sunlight slanting, ancient atmosphere"
+  },
+  {
+   "text": "إنهم فتيةٌ آمنوا بربهم، وزدناهم هدى، في زمن ملكٍ يعبد غير الله.",
+   "image_prompt": "Silhouettes of a few young men walking up a mountain path at night, seen from behind"
+  },
+  {
+   "text": "فأووا إلى الكهف وقالوا: ربنا آتنا من لدنك رحمة، وهيّئ لنا من أمرنا رشدًا.",
+   "image_prompt": "Inside a dark cave with a ray of light, sleeping silhouettes far in the shadows, a dog at the entrance"
+  },
+  {
+   "text": "وترى الشمس إذا طلعت تزاور عن كهفهم ذات اليمين، وإذا غربت تقرضهم ذات الشمال.",
+   "image_prompt": "Sunlight sweeping across a cave entrance from sunrise to sunset, time-lapse feeling"
+  },
+  {
+   "text": "ولبثوا في كهفهم ثلاثمائة سنين وازدادوا تسعًا.",
+   "image_prompt": "Ancient coins on a cave floor covered with dust, symbolic of time"
+  },
+  {
+   "text": "فبعثوا أحدهم بورقهم إلى المدينة... فإذا بالزمن كله قد تغيّر.",
+   "image_prompt": "An ancient city transformed, a lone silhouette walking into a bustling market, seen from behind"
+  },
+  {
+   "text": "اللي يحفظ دينه، ربنا يحفظه. وانت كمان: إقرأ الكهف يوم الجمعة.",
+   "image_prompt": "Morning light over mountains and a quiet cave"
+  }
+ ]
+}

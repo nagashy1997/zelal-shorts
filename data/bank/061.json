@@ -1,0 +1,47 @@
+{
+ "topic": "عمير بن وهب جاء ليقتل النبي",
+ "hook_caption": "جاء ليقتله.. فأسلم!",
+ "youtube_title": "سيف مسموم.. ورحلة اغتيال.. انتهت بالشهادة!",
+ "description": "قصة عمير بن وهب الذي جاء المدينة ليقتل النبي ﷺ بعد بدر، فأخبره النبي بسرّه فأسلم.",
+ "tags": [
+  "عمير بن وهب",
+  "غزوة بدر",
+  "معجزات النبي",
+  "الصحابة"
+ ],
+ "sources": [
+  "السيرة النبوية لابن هشام",
+  "المعجم الكبير للطبراني"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "اتفاق سري جنب الكعبة، وسيف مسموم، ورحلة للمدينة عشان يقتل النبي... محدش كان يعرف. إلا الله.",
+   "image_prompt": "A sword blade glinting in moonlight, an old Meccan courtyard at night"
+  },
+  {
+   "text": "بعد بدر، جلس عمير بن وهب مع صفوان بن أمية في الحِجر، فقال: لولا دَين عليّ وعيال، لركبت إلى محمد فقتلته.",
+   "image_prompt": "Two silhouettes whispering beside an ancient stone wall at night, no faces"
+  },
+  {
+   "text": "فتكفّل صفوان بدَينه وعياله، فشحذ عمير سيفه وسمّه، وانطلق.",
+   "image_prompt": "A lone rider crossing the desert at night toward distant palm groves"
+  },
+  {
+   "text": "فلما دخل على النبي ﷺ قال: ما جاء بك؟ قال: جئت لهذا الأسير.",
+   "image_prompt": "A simple mosque doorway in Medina, light streaming, silhouettes"
+  },
+  {
+   "text": "قال: فما بال السيف في عنقك؟ بل قعدت أنت وصفوان في الحِجر... وأخبره بكل ما قالا.",
+   "image_prompt": "A sword falling to the floor in a beam of light, dramatic"
+  },
+  {
+   "text": "قال عمير: هذا أمرٌ لم يحضره إلا أنا وصفوان، فوالله ما أنبأك به إلا الله. أشهد أنك رسول الله.",
+   "image_prompt": "A sunrise breaking over Medina palm groves"
+  },
+  {
+   "text": "جه يقتل... ورجع داعية. ربنا قادر يغيّر أي قلب. فيه حد بتدعيله بالهداية؟",
+   "image_prompt": "A road toward Mecca at dawn, hopeful"
+  }
+ ]
+}

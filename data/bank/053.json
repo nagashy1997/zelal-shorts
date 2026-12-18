@@ -1,0 +1,47 @@
+{
+ "topic": "زكريا ومريم والرزق",
+ "hook_caption": "يا مريم أنّى لكِ هذا؟",
+ "youtube_title": "طعام في المحراب.. فدعا زكريا وهو شيخ كبير",
+ "description": "زكريا عليه السلام يرى رزق مريم في المحراب، فيدعو ربه ويُبشَّر بيحيى.",
+ "tags": [
+  "زكريا عليه السلام",
+  "مريم",
+  "يحيى عليه السلام",
+  "قصص الأنبياء"
+ ],
+ "sources": [
+  "سورة آل عمران: 37-41",
+  "سورة مريم: 2-11"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "كل ما يدخل عليها المحراب يلاقي عندها رزق... فاتفتح في قلبه أمل مستحيل.",
+   "image_prompt": "An ancient stone prayer niche lit by candles with a bowl of fresh fruit, soft divine light"
+  },
+  {
+   "text": "كفل زكريا مريم، وكلما دخل عليها المحراب وجد عندها رزقًا.",
+   "image_prompt": "Fresh fruits out of season glowing in a dim temple chamber"
+  },
+  {
+   "text": "قال: يا مريم أنّى لكِ هذا؟ قالت: هو من عند الله، إن الله يرزق من يشاء بغير حساب.",
+   "image_prompt": "Light streaming through a high window onto a stone floor, peaceful"
+  },
+  {
+   "text": "هنالك دعا زكريا ربه: ربّ هب لي من لدنك ذريةً طيبة.",
+   "image_prompt": "An old man's silhouette seen from behind praying in an empty temple at night"
+  },
+  {
+   "text": "وكان شيخًا كبيرًا، وامرأته عاقر.",
+   "image_prompt": "An old walking staff leaning against a stone wall, candlelight"
+  },
+  {
+   "text": "فنادته الملائكة وهو قائم يصلي في المحراب: أن الله يبشّرك بيحيى.",
+   "image_prompt": "A brilliant beam of light filling a prayer niche, awe-inspiring, no figures"
+  },
+  {
+   "text": "مفيش حاجة مستحيلة على ربنا. ادعي باللي شايفه مستحيل... واكتب: آمين.",
+   "image_prompt": "Dawn breaking over an ancient city with golden domes"
+  }
+ ]
+}

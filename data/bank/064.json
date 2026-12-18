@@ -1,0 +1,46 @@
+{
+ "topic": "المرأة والهرة",
+ "hook_caption": "دخلت النار في قطة!",
+ "youtube_title": "امرأة دخلت النار.. بسبب قطة!",
+ "description": "حديث المرأة التي عُذّبت في هرّة حبستها.",
+ "tags": [
+  "الرحمة بالحيوان",
+  "الهرة",
+  "أحاديث نبوية"
+ ],
+ "sources": [
+  "صحيح البخاري (3482)",
+  "صحيح مسلم (2242)"
+ ],
+ "category": "hadith",
+ "scenes": [
+  {
+   "text": "امرأة دخلت النار... بسبب قطة! ازاي؟",
+   "image_prompt": "A thin cat sitting alone in a dark locked room, a sliver of light"
+  },
+  {
+   "text": "قال النبي ﷺ: عُذّبت امرأةٌ في هرّة، سجنتها حتى ماتت.",
+   "image_prompt": "An old wooden door locked with a heavy bolt, dim light"
+  },
+  {
+   "text": "لا هي أطعمتها وسقتها إذ حبستها، ولا هي تركتها تأكل من خشاش الأرض.",
+   "image_prompt": "An empty bowl on a stone floor, dust, melancholy"
+  },
+  {
+   "text": "حتى ماتت... فدخلت فيها النار.",
+   "image_prompt": "A dark empty room with fading light"
+  },
+  {
+   "text": "والرحمة بالحيوان عبادة: في كل كبدٍ رطبة أجر.",
+   "image_prompt": "A cat drinking water from a bowl in sunlight, gentle"
+  },
+  {
+   "text": "قسوة صغيرة ممكن تودّي للنار، ورحمة صغيرة ممكن تودّي للجنة.",
+   "image_prompt": "A garden with a cat resting under a tree at golden hour"
+  },
+  {
+   "text": "اعمل النهارده رحمة مع أي كائن. حط مية لعصفور أو أكل لقطة.",
+   "image_prompt": "A bowl of water on a balcony with birds drinking at sunrise"
+  }
+ ]
+}

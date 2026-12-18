@@ -1,0 +1,46 @@
+{
+ "topic": "علي بن أبي طالب يوم خيبر",
+ "hook_caption": "لأعطينّ الراية غدًا",
+ "youtube_title": "الكل بات يتمنى الراية.. فراحت لواحد عينه تعبانة!",
+ "description": "قصة إعطاء النبي ﷺ الراية لعلي يوم خيبر، وفتح الله على يديه.",
+ "tags": [
+  "علي بن أبي طالب",
+  "غزوة خيبر",
+  "الصحابة"
+ ],
+ "sources": [
+  "صحيح البخاري (3701)",
+  "صحيح مسلم (2406)"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "الصحابة كلهم باتوا يتمنّوا الراية... والراية راحت لواحد كان عينه فيها وجع!",
+   "image_prompt": "Massive stone fortresses of Khaybar on rocky hills under a dramatic sky"
+  },
+  {
+   "text": "قال النبي ﷺ: لأعطينّ الراية غدًا رجلًا يحب الله ورسوله، ويحبه الله ورسوله.",
+   "image_prompt": "A war banner fluttering in the wind at dawn"
+  },
+  {
+   "text": "فبات الناس يدوكون ليلتهم: أيهم يُعطاها؟",
+   "image_prompt": "A night military camp with many small fires, silhouettes, starry sky"
+  },
+  {
+   "text": "فقال: أين علي بن أبي طالب؟ قالوا: يشتكي عينيه.",
+   "image_prompt": "A tent at dawn with soft light, quiet"
+  },
+  {
+   "text": "فبصق في عينيه ودعا له، فبرأ كأن لم يكن به وجع، وأعطاه الراية.",
+   "image_prompt": "A banner being handed over in golden light, hands only, no faces"
+  },
+  {
+   "text": "قال: انفذ على رِسلك... فوالله لأن يهدي الله بك رجلًا واحدًا خيرٌ لك من حُمر النَّعم.",
+   "image_prompt": "A herd of red camels in the desert at sunset"
+  },
+  {
+   "text": "الهداية أغلى من أي مكسب. ساعدت حد يقرّب من ربنا قبل كده؟",
+   "image_prompt": "Sunrise over the fortress hills"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "topic": "ناقة صالح",
+ "hook_caption": "عقروا الناقة!",
+ "youtube_title": "معجزة خرجت من الصخر.. فقتلوها!",
+ "description": "قصة ثمود وناقة صالح عليه السلام، وعاقبة عقرها.",
+ "tags": [
+  "صالح عليه السلام",
+  "ثمود",
+  "الناقة",
+  "قصص الأنبياء"
+ ],
+ "sources": [
+  "سورة هود: 61-68",
+  "سورة الشمس: 11-15",
+  "سورة الأعراف: 73-79"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "طلبوا معجزة... فجاءتهم ناقة آية من الله. ولما عقروها، كانت النهاية.",
+   "image_prompt": "Ancient carved rock houses in a vast mountain valley (Al-Ula style) at sunset"
+  },
+  {
+   "text": "ثمود قوم نحتوا الجبال بيوتًا، فأرسل الله إليهم أخاهم صالحًا.",
+   "image_prompt": "Grand tombs and houses carved into giant sandstone cliffs, epic"
+  },
+  {
+   "text": "قال: هذه ناقة الله لكم آية، فذروها تأكل في أرض الله، ولا تمسوها بسوء.",
+   "image_prompt": "A majestic she-camel standing alone in a desert valley under golden light"
+  },
+  {
+   "text": "فانبعث أشقاها... فعقروها.",
+   "image_prompt": "A dark ominous silhouette in the night valley, the camel gone, dramatic"
+  },
+  {
+   "text": "قال: تمتعوا في داركم ثلاثة أيام، ذلك وعدٌ غير مكذوب.",
+   "image_prompt": "Three moons crossing the sky over the carved city, symbolic time"
+  },
+  {
+   "text": "وأخذ الذين ظلموا الصيحة، فأصبحوا في ديارهم جاثمين.",
+   "image_prompt": "Empty silent carved houses at dawn with dust in the air, desolate"
+  },
+  {
+   "text": "الآيات بتيجي... والسؤال: هنحترمها ولا نستهين بيها؟ إيه الآية اللي ربنا وراهالك في حياتك؟",
+   "image_prompt": "Peaceful sunrise over empty ancient ruins"
+  }
+ ]
+}

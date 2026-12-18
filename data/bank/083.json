@@ -1,0 +1,46 @@
+{
+ "topic": "مؤمن آل فرعون",
+ "hook_caption": "رجل من قصر فرعون!",
+ "youtube_title": "رجل من قصر فرعون نفسه.. وقف يدافع عن موسى!",
+ "description": "قصة الرجل المؤمن من آل فرعون الذي كتم إيمانه ثم صدع بالحق.",
+ "tags": [
+  "مؤمن آل فرعون",
+  "سورة غافر",
+  "قول الحق",
+  "قصص القرآن"
+ ],
+ "sources": [
+  "سورة غافر: 28-45"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "جوه قصر فرعون نفسه، كان فيه رجل مخبي إيمانه... ولما قرروا يقتلوا موسى، وقف واتكلم!",
+   "image_prompt": "An ancient Egyptian royal council hall with massive columns and torches, no faces"
+  },
+  {
+   "text": "قال فرعون: ذروني أقتل موسى وليدعُ ربه.",
+   "image_prompt": "A dark throne silhouette in a vast hall, ominous red light"
+  },
+  {
+   "text": "وقال رجلٌ مؤمنٌ من آل فرعون يكتم إيمانه: أتقتلون رجلًا أن يقول ربي الله؟",
+   "image_prompt": "A single silhouette standing up among seated figures in a grand hall, light falling on him from above"
+  },
+  {
+   "text": "يا قوم لكم الملك اليوم ظاهرين في الأرض، فمن ينصرنا من بأس الله إن جاءنا؟",
+   "image_prompt": "Pyramids and palaces at sunset seen from a terrace, epic"
+  },
+  {
+   "text": "وأفوّض أمري إلى الله، إن الله بصيرٌ بالعباد.",
+   "image_prompt": "A lone silhouette walking out of a palace gate into bright light"
+  },
+  {
+   "text": "فوقاه الله سيئات ما مكروا.",
+   "image_prompt": "A desert path at dawn leading away from a dark city, hopeful"
+  },
+  {
+   "text": "قول الحق ساعات بيكلّف كتير... بس اللي يفوّض أمره لله، ربنا يحميه. اكتب: وأفوّض أمري إلى الله.",
+   "image_prompt": "Sunrise over the Nile with soft golden light"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "topic": "قارون وكنوزه",
+ "hook_caption": "خسف الله به الأرض",
+ "youtube_title": "كان مفاتيح كنوزه يحملها رجال أقوياء.. ثم؟",
+ "description": "قصة قارون الذي اغترّ بماله، فخسف الله به وبداره الأرض.",
+ "tags": [
+  "قارون",
+  "الغرور",
+  "المال",
+  "قصص القرآن"
+ ],
+ "sources": [
+  "سورة القصص: 76-82"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "كان عنده كنوز، مفاتيحها بس كانت تتعب الرجال الأقوياء... وفي لحظة، انشقّت الأرض!",
+   "image_prompt": "An enormous treasury full of gold and jewels lit by torches, opulent"
+  },
+  {
+   "text": "قارون كان من قوم موسى، فبغى عليهم.",
+   "image_prompt": "A grand palace with golden gates in an ancient city, seen from far away"
+  },
+  {
+   "text": "قالوا له: لا تفرح إن الله لا يحب الفرحين، وابتغِ فيما آتاك الله الدار الآخرة.",
+   "image_prompt": "Silhouettes of people at the palace gates in dusty streets, no faces"
+  },
+  {
+   "text": "قال: إنما أوتيته على علمٍ عندي.",
+   "image_prompt": "A procession of camels laden with gold moving through a city, seen from far away"
+  },
+  {
+   "text": "فخرج على قومه في زينته، فقال الذين يريدون الحياة الدنيا: يا ليت لنا مثل ما أوتي قارون.",
+   "image_prompt": "A crowd of distant silhouettes watching a golden procession, envy in the air"
+  },
+  {
+   "text": "فخسفنا به وبداره الأرض.",
+   "image_prompt": "The earth cracking open and swallowing a golden palace, dust clouds, dramatic"
+  },
+  {
+   "text": "المال نعمة لو شكرتها، وهلاك لو قلت: أنا اللي عملته. بتقول إيه لما ربنا يرزقك؟",
+   "image_prompt": "An empty desert where a palace once stood, quiet sunset"
+  }
+ ]
+}

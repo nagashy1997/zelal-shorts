@@ -1,0 +1,47 @@
+{
+ "topic": "علي في فراش النبي ليلة الهجرة",
+ "hook_caption": "نام مكانه والسيوف بره!",
+ "youtube_title": "شاب نام مكان النبي.. والسيوف على الباب!",
+ "description": "فداء علي بن أبي طالب رضي الله عنه للنبي ﷺ ليلة الهجرة.",
+ "tags": [
+  "علي بن أبي طالب",
+  "الهجرة النبوية",
+  "الفداء",
+  "الصحابة"
+ ],
+ "sources": [
+  "السيرة النبوية لابن هشام",
+  "سورة الأنفال: 30"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "رجالة بسيوف واقفين على الباب، مستنيين الصبح... وجوه البيت، شاب نايم مكان النبي!",
+   "image_prompt": "Silhouettes of armed men waiting outside an old Meccan house at night, swords glinting in moonlight"
+  },
+  {
+   "text": "اجتمعت قريش أن يأخذوا من كل قبيلة شابًا، فيضربوه ضربة رجل واحد.",
+   "image_prompt": "A dark council of shadows around a fire, conspiracy atmosphere"
+  },
+  {
+   "text": "وإذ يمكر بك الذين كفروا ليثبتوك أو يقتلوك أو يخرجوك.",
+   "image_prompt": "A dark Meccan alley under a starry sky"
+  },
+  {
+   "text": "فأمر النبي ﷺ عليًّا أن ينام على فراشه، ويتسجّى ببرده.",
+   "image_prompt": "A green cloak spread over a bed in a dim room, moonlight from a window"
+  },
+  {
+   "text": "وخرج النبي ﷺ من بينهم... ونجّاه الله.",
+   "image_prompt": "A path out of Mecca at night under the stars, no figures"
+  },
+  {
+   "text": "ولما أصبحوا، وجدوا عليًّا! وكان باقيًا ليرد الأمانات لأصحابها.",
+   "image_prompt": "Dawn light entering a room, an empty bed with a cloak, symbolic"
+  },
+  {
+   "text": "شجاعة وأمانة في ليلة واحدة. ضحّيت قبل كده بحاجة عشان حد بتحبه؟",
+   "image_prompt": "Sunrise over the mountains of Mecca"
+  }
+ ]
+}

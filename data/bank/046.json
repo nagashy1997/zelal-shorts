@@ -1,0 +1,46 @@
+{
+ "topic": "موسى في مدين والدعاء",
+ "hook_caption": "رب إني لما أنزلت إليّ..",
+ "youtube_title": "غريب جائع تحت شجرة.. دعا بكلمات فتغيرت حياته",
+ "description": "موسى عليه السلام في مدين: سقى للمرأتين ثم دعا ربه، فجاءه الفرج.",
+ "tags": [
+  "موسى عليه السلام",
+  "مدين",
+  "الدعاء",
+  "قصص الأنبياء"
+ ],
+ "sources": [
+  "سورة القصص: 22-28"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "هارب، غريب، جعان، ولوحده تحت شجرة... قال دعوة واحدة، فاتفتحت له كل الأبواب.",
+   "image_prompt": "A lone tree beside an ancient well in the desert at sunset, long shadows"
+  },
+  {
+   "text": "خرج موسى من مصر خائفًا يترقب، حتى ورد ماء مدين.",
+   "image_prompt": "A tired lone cloaked silhouette walking through a vast desert, seen from far behind"
+  },
+  {
+   "text": "وجد امرأتين تذودان غنمهما، لا تسقيان حتى يُصدر الرعاء. فسقى لهما.",
+   "image_prompt": "A flock of sheep drinking at a stone well, shepherds' silhouettes in the distance"
+  },
+  {
+   "text": "ثم تولّى إلى الظل فقال: ربِّ إني لما أنزلت إليّ من خيرٍ فقير.",
+   "image_prompt": "The shade of a lone tree with a resting silhouette seen from behind, golden afternoon light"
+  },
+  {
+   "text": "فجاءته إحداهما تمشي على استحياء: إن أبي يدعوك ليجزيك أجر ما سقيت لنا.",
+   "image_prompt": "A modest veiled woman's silhouette walking from far away along a desert path, no face"
+  },
+  {
+   "text": "فوجد الأمان، والبيت، والزوجة، والعمل... من دعوة.",
+   "image_prompt": "A warm glowing tent in the desert at dusk with flocks around it, peaceful"
+  },
+  {
+   "text": "قولها النهارده من قلبك: رب إني لما أنزلت إليّ من خيرٍ فقير.",
+   "image_prompt": "Hands raised in prayer silhouetted under a tree at sunset"
+  }
+ ]
+}

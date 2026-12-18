@@ -1,0 +1,48 @@
+{
+ "topic": "كعب بن مالك والصدق",
+ "hook_caption": "ضاقت عليه الأرض بما رحبت",
+ "youtube_title": "كان يقدر يكذب وينجو.. فاختار الصدق!",
+ "description": "قصة كعب بن مالك رضي الله عنه وتخلفه عن تبوك، وصدقه، وتوبة الله عليه.",
+ "tags": [
+  "كعب بن مالك",
+  "غزوة تبوك",
+  "الصدق",
+  "الصحابة"
+ ],
+ "sources": [
+  "صحيح البخاري (4418)",
+  "صحيح مسلم (2769)",
+  "سورة التوبة: 117-119"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "كان يقدر يختلق عذر زي غيره وينجو... بس قال الحقيقة. فقاطعه الناس خمسين يوم!",
+   "image_prompt": "A lonely silhouette walking in an empty Medina street at dusk"
+  },
+  {
+   "text": "تخلّف كعب عن غزوة تبوك بغير عذر.",
+   "image_prompt": "A great army leaving Medina into the desert heat, seen from afar"
+  },
+  {
+   "text": "فلما رجع النبي ﷺ، جاء المتخلفون يعتذرون. فقال كعب: لقد أُعطيت جدلًا، ولكني لا أكذب.",
+   "image_prompt": "A mosque courtyard with light streaming in, a single silhouette standing"
+  },
+  {
+   "text": "فنهى النبي ﷺ عن كلامه، حتى تنكّرت له الأرض.",
+   "image_prompt": "Empty streets, closed doors, long shadows, isolation"
+  },
+  {
+   "text": "وجاءه كتاب من ملك غسان يدعوه إليه، فأحرقه في التنور.",
+   "image_prompt": "A letter burning in an old clay oven, flames"
+  },
+  {
+   "text": "وبعد خمسين ليلة، نزلت توبته: وعلى الثلاثة الذين خُلّفوا... ضاقت عليهم الأرض بما رحبت.",
+   "image_prompt": "Dawn breaking over a mountain with a ray of light, joy"
+  },
+  {
+   "text": "الصدق نجّاه، والكذب كان هيهلكه. قول الحقيقة حتى لو صعبة. يا أيها الذين آمنوا اتقوا الله وكونوا مع الصادقين.",
+   "image_prompt": "Sunrise over Medina, hopeful"
+  }
+ ]
+}

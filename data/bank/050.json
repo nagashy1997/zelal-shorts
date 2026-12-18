@@ -1,0 +1,47 @@
+{
+ "topic": "إسلام أبي ذر الغفاري",
+ "hook_caption": "صرخ بها عند الكعبة",
+ "youtube_title": "أعلن إسلامه بأعلى صوته وسط قريش!",
+ "description": "قصة إسلام أبي ذر الغفاري رضي الله عنه وجهره بالشهادة في مكة.",
+ "tags": [
+  "أبو ذر الغفاري",
+  "السيرة النبوية",
+  "الشجاعة",
+  "الصحابة"
+ ],
+ "sources": [
+  "صحيح البخاري (3522)",
+  "صحيح مسلم (2474)"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "دخل مكة لوحده، عرف الحق... ووقف عند الكعبة يصرخ بيه وسط قريش كلها!",
+   "image_prompt": "The Kaaba silhouette in old Mecca with crowds of distant silhouettes, dramatic"
+  },
+  {
+   "text": "سمع أبو ذر من قبيلة غفار بظهور نبي في مكة، فجاء يبحث عنه.",
+   "image_prompt": "A lone traveler crossing mountains toward Mecca, seen from behind"
+  },
+  {
+   "text": "فاستضافه علي بن أبي طالب ثلاث ليالٍ، ثم دلّه على النبي ﷺ فأسلم.",
+   "image_prompt": "A dim room with a lamp at night, two silhouettes, no faces"
+  },
+  {
+   "text": "قال: والذي نفسي بيده لأصرخنّ بها بين ظهرانيهم.",
+   "image_prompt": "A silhouette walking into a crowded square at noon"
+  },
+  {
+   "text": "فنادى بأعلى صوته: أشهد أن لا إله إلا الله، وأن محمدًا رسول الله. فضربوه.",
+   "image_prompt": "Dust rising in a crowded square, chaos, no faces"
+  },
+  {
+   "text": "فأكبّ عليه العباس وقال: ويلكم، ألستم تعلمون أنه من غفار، وأن طريق تجارتكم إلى الشام عليهم؟",
+   "image_prompt": "A caravan route through mountains toward the north, symbolic"
+  },
+  {
+   "text": "شجاعة الحق مالهاش حسابات. اكتب الشهادة في التعليقات.",
+   "image_prompt": "Sunrise over the Kaaba silhouette"
+  }
+ ]
+}

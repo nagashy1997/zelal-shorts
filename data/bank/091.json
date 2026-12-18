@@ -1,0 +1,46 @@
+{
+ "topic": "وصايا لقمان لابنه",
+ "hook_caption": "يا بُني",
+ "youtube_title": "أب حكيم.. يوصي ابنه بـ٦ وصايا خلّدها القرآن",
+ "description": "وصايا لقمان الحكيم لابنه كما وردت في سورة لقمان.",
+ "tags": [
+  "لقمان الحكيم",
+  "سورة لقمان",
+  "التربية",
+  "قصص القرآن"
+ ],
+ "sources": [
+  "سورة لقمان: 12-19"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "أب حكيم قعد يكلّم ابنه... وكلامه بقى قرآن بيتقري لحد يوم القيامة!",
+   "image_prompt": "A wise old man's silhouette with a young boy sitting under a tree at sunset, seen from behind"
+  },
+  {
+   "text": "يا بُنيّ لا تشرك بالله، إن الشرك لظلمٌ عظيم.",
+   "image_prompt": "A vast starry night sky over the desert, majestic"
+  },
+  {
+   "text": "يا بُنيّ إنها إن تك مثقال حبةٍ من خردل، فتكن في صخرة... يأت بها الله.",
+   "image_prompt": "A tiny mustard seed on a rock in a ray of light, macro"
+  },
+  {
+   "text": "يا بُنيّ أقم الصلاة، وأمر بالمعروف وانهَ عن المنكر، واصبر على ما أصابك.",
+   "image_prompt": "A prayer mat in a quiet courtyard at dawn"
+  },
+  {
+   "text": "ولا تصعّر خدّك للناس، ولا تمشِ في الأرض مرحًا.",
+   "image_prompt": "Footsteps walking humbly along a sandy path"
+  },
+  {
+   "text": "واقصد في مشيك، واغضض من صوتك.",
+   "image_prompt": "Soft wind over a calm desert dune, peaceful"
+  },
+  {
+   "text": "وصايا تبني إنسان كامل. ابعتها لأبوك أو لابنك، وقولي: أنهي وصية أصعب عليك؟",
+   "image_prompt": "A father and son's silhouettes walking toward the sunrise"
+  }
+ ]
+}

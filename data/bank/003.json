@@ -1,0 +1,46 @@
+{
+ "topic": "النملة التي أنقذت قومها من جيش سليمان",
+ "hook_caption": "نملة أوقفت جيشًا!",
+ "scenes": [
+  {
+   "text": "جيشٌ عظيم: جنٌّ وإنسٌ وطير. ونملةٌ صغيرة... وقفت قدّامه، وأنقذت قومها كلهم!",
+   "image_prompt": "An epic ancient army marching across a desert valley at golden hour, banners, birds flying above, seen from a great distance, tiny figures"
+  },
+  {
+   "text": "سليمان عليه السلام، آتاه الله ملكًا عظيمًا، وعلّمه منطق الطير.",
+   "image_prompt": "A majestic ancient palace of stone and gold at sunset, flocks of birds circling above it, epic wide shot, no people"
+  },
+  {
+   "text": "وبينما جنوده يسيرون، أتوا على وادي النمل.",
+   "image_prompt": "Macro shot at ground level of a valley floor with sand grains, a line of tiny ants, a huge army visible blurred in the far background"
+  },
+  {
+   "text": "قالت نملة: يا أيها النمل ادخلوا مساكنكم، لا يحطمنّكم سليمانُ وجنودُه وهم لا يشعرون.",
+   "image_prompt": "Extreme macro close-up of a single ant standing on a grain of sand, golden backlight, dust in the air, cinematic"
+  },
+  {
+   "text": "لاحظ... حتى وهي في قلب الخطر، التمست لهم العذر: وهم لا يشعرون.",
+   "image_prompt": "Macro of ants entering a small hole in the sand, warm light, shallow depth of field"
+  },
+  {
+   "text": "فتبسّم سليمانُ ضاحكًا من قولها، وقال: ربِّ أوزعني أن أشكر نعمتك التي أنعمت عليّ.",
+   "image_prompt": "A distant silhouette of a robed king standing still on a desert ridge at sunset, the army halted behind him, seen from far behind"
+  },
+  {
+   "text": "نملة صغيرة أنقذت أمّة كاملة، بكلمة وحسن ظن. إمتى آخر مرة التمست فيها عذر لحد؟",
+   "image_prompt": "A peaceful desert valley at dusk, a quiet ant hill in the foreground, the army marching away in the distance"
+  }
+ ],
+ "youtube_title": "النملة التي أوقفت جيش سليمان عليه السلام",
+ "description": "قصة النملة في سورة النمل: كيف أنقذت قومها، ولماذا تبسم سليمان عليه السلام من قولها.",
+ "tags": [
+  "سليمان عليه السلام",
+  "النملة",
+  "سورة النمل",
+  "قصص القرآن"
+ ],
+ "sources": [
+  "سورة النمل: 15-19",
+  "تفسير ابن كثير لسورة النمل"
+ ]
+}

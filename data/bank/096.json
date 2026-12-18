@@ -1,0 +1,47 @@
+{
+ "topic": "صاحب البطاقة",
+ "hook_caption": "٩٩ سجل.. وبطاقة واحدة",
+ "youtube_title": "٩٩ سجل ذنوب.. قدامهم ورقة صغيرة طلعت أتقل!",
+ "description": "حديث البطاقة: رجل تُنشر عليه تسعة وتسعون سجلًا، فتطيش أمام بطاقة فيها لا إله إلا الله.",
+ "tags": [
+  "حديث البطاقة",
+  "لا إله إلا الله",
+  "الميزان",
+  "أحاديث نبوية"
+ ],
+ "sources": [
+  "سنن الترمذي (2639)، وحسّنه",
+  "سنن ابن ماجه (4300)"
+ ],
+ "category": "hadith",
+ "scenes": [
+  {
+   "text": "٩٩ سجل ذنوب، كل سجل طوله مدّ البصر... قدامهم ورقة صغيرة! والميزان اتقلب.",
+   "image_prompt": "A giant balance scale in a cosmic setting, one side piled with enormous scrolls"
+  },
+  {
+   "text": "يُصاح برجلٍ من أمتي على رؤوس الخلائق يوم القيامة، فيُنشر له تسعةٌ وتسعون سجلًّا.",
+   "image_prompt": "Endless scrolls unrolling into the distance, dark dramatic sky"
+  },
+  {
+   "text": "ثم يقال: أتنكر من هذا شيئًا؟ فيقول: لا يا رب.",
+   "image_prompt": "A lone silhouette standing before a vast light, seen from behind"
+  },
+  {
+   "text": "فيقال: بلى، إن لك عندنا حسنة. فتُخرج بطاقة فيها: أشهد أن لا إله إلا الله، وأن محمدًا عبده ورسوله.",
+   "image_prompt": "A small glowing card of light floating in darkness, no readable text"
+  },
+  {
+   "text": "فتوضع السجلات في كفّة، والبطاقة في كفّة، فطاشت السجلات، وثقلت البطاقة.",
+   "image_prompt": "A balance scale tipping sharply toward a tiny glowing card"
+  },
+  {
+   "text": "فلا يثقل مع اسم الله شيء.",
+   "image_prompt": "Golden light flooding the cosmic scene"
+  },
+  {
+   "text": "قولها من قلبك... واكتبها في التعليقات: لا إله إلا الله.",
+   "image_prompt": "Sunrise over a calm horizon"
+  }
+ ]
+}

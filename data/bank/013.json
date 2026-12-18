@@ -1,0 +1,47 @@
+{
+ "topic": "خديجة وكلمات التثبيت",
+ "hook_caption": "كلا والله لا يخزيك الله",
+ "youtube_title": "رجع خايف.. فقالت له زوجته كلمات خلّدها التاريخ",
+ "description": "موقف السيدة خديجة رضي الله عنها وتثبيتها للنبي ﷺ عند بدء الوحي.",
+ "tags": [
+  "خديجة بنت خويلد",
+  "أم المؤمنين",
+  "السيرة النبوية",
+  "الصحابيات"
+ ],
+ "sources": [
+  "صحيح البخاري (3)",
+  "صحيح مسلم (160)"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "رجع من الغار خايف ومرتجف... فقالت له خمس كلمات، ثبّتته طول عمره.",
+   "image_prompt": "A warm lamp-lit room in an old Meccan house at night, a cloak on a cushion"
+  },
+  {
+   "text": "قال لها: لقد خشيت على نفسي.",
+   "image_prompt": "An oil lamp flickering beside a window, shadows on the wall"
+  },
+  {
+   "text": "قالت: كلا والله ما يخزيك الله أبدًا.",
+   "image_prompt": "A woman's hand placing a warm blanket, soft golden light, no faces"
+  },
+  {
+   "text": "إنك لتصل الرحم، وتحمل الكَلّ، وتكسب المعدوم، وتقري الضيف، وتعين على نوائب الحق.",
+   "image_prompt": "Scenes of charity symbolism: bread, water jug, and an open door in warm light"
+  },
+  {
+   "text": "ثم انطلقت به إلى ورقة بن نوفل، فقال: هذا الناموس الذي نزّل الله على موسى.",
+   "image_prompt": "An old scholar's room with scrolls and a lamp, dim warm light, no faces"
+  },
+  {
+   "text": "خديجة كانت أول من آمن به، وأول سند ليه.",
+   "image_prompt": "A sunrise over old Mecca with gentle light"
+  },
+  {
+   "text": "ربنا يرزق كل واحد فينا بحد يقوله: ربنا مش هيضيعك. منشنه هنا.",
+   "image_prompt": "Two silhouettes on a rooftop facing the dawn, seen from behind"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "topic": "يوسف وامرأة العزيز",
+ "hook_caption": "قال: معاذَ الله",
+ "youtube_title": "الأبواب اتقفلت.. فقال كلمتين",
+ "description": "موقف يوسف عليه السلام حين راودته امرأة العزيز، واختياره السجن على المعصية.",
+ "tags": [
+  "يوسف عليه السلام",
+  "العفة",
+  "امرأة العزيز",
+  "قصص الأنبياء"
+ ],
+ "sources": [
+  "سورة يوسف: 23-35"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "شابّ غريب، في قصر، والأبواب كلها مقفولة... وكان يقدر. بس قال كلمتين غيّروا كل حاجة.",
+   "image_prompt": "A long corridor of an ancient Egyptian palace with heavy closed doors, torchlight, no people"
+  },
+  {
+   "text": "وراودته التي هو في بيتها عن نفسه، وغلّقت الأبواب، وقالت: هيت لك.",
+   "image_prompt": "Ornate wooden doors bolted shut in an opulent palace hall, dim golden light"
+  },
+  {
+   "text": "قال: معاذَ الله، إنه ربي أحسن مثواي، إنه لا يفلح الظالمون.",
+   "image_prompt": "A silhouette seen from behind walking quickly toward a door of bright light, a dark hall behind"
+  },
+  {
+   "text": "واستبقا الباب، وقدّت قميصه من دبر.",
+   "image_prompt": "A torn shirt fabric caught on a palace door frame, dramatic shadows"
+  },
+  {
+   "text": "وقال: ربِّ السجنُ أحبُّ إليّ مما يدعونني إليه.",
+   "image_prompt": "Stone prison bars with a single beam of moonlight entering a dark cell"
+  },
+  {
+   "text": "فاختار السجن... وبعدها بسنين، خرج منه عزيزًا على خزائن مصر.",
+   "image_prompt": "Ancient Egyptian granaries full of golden wheat under the sun, epic wide shot"
+  },
+  {
+   "text": "اللي يسيب حاجة لله، ربنا يعوضه خير منها. إيه الحاجة اللي محتاج تسيبها لله؟",
+   "image_prompt": "A prison door open toward a brilliant sunrise, hopeful"
+  }
+ ]
+}

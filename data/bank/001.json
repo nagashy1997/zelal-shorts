@@ -1,0 +1,48 @@
+{
+ "topic": "الصحابي الذي اهتز لموته عرش الرحمن",
+ "hook_caption": "اهتزّ له العرش!",
+ "scenes": [
+  {
+   "text": "صحابيٌّ... لمّا مات، اهتزّ لموته عرشُ الرحمن! مين هو؟ وعمل إيه عشان يوصل للمنزلة دي؟",
+   "image_prompt": "A vast night sky over ancient Medina, a single brilliant beam of white light descending from the heavens onto a quiet desert town, stars trembling, awe-inspiring"
+  },
+  {
+   "text": "إنه سعدُ بنُ مُعاذ، سيّدُ الأوس في المدينة. أسلم، فأسلم بإسلامه قومُه كلُّهم في يومٍ واحد.",
+   "image_prompt": "Ancient Medina at golden hour, palm groves and mud-brick houses, a crowd of small distant silhouettes walking together toward the light, seen from far behind"
+  },
+  {
+   "text": "وفي غزوة الخندق، أصابه سهمٌ في ذراعه، فنزف نزيفًا شديدًا.",
+   "image_prompt": "A long defensive trench in the desert at dusk, a single arrow stuck in the sand in the foreground, dust in the air, dramatic red sky"
+  },
+  {
+   "text": "وقبل موته، حكم في بني قريظة بعد أن نقضوا العهد. فقال له النبيُّ ﷺ: لقد حكمتَ فيهم بحكمِ الله.",
+   "image_prompt": "An ancient stone fortress wall at sunset, a torn parchment covenant lying on the stones, warm backlight, symbolic"
+  },
+  {
+   "text": "ثم انفجر جرحُه، ومات رضي الله عنه. فقال النبيُّ ﷺ: اهتزّ العرشُ لموتِ سعدِ بنِ مُعاذ.",
+   "image_prompt": "An empty simple tent in the desert at night with a single oil lamp slowly dimming, above it the sky filled with radiant light and stars"
+  },
+  {
+   "text": "حوالي ستّ سنين بس قضاها في الإسلام... لكنها كانت سنين صدق كاملة.",
+   "image_prompt": "An hourglass on ancient stone with golden sand falling, desert sunrise behind it, shallow depth of field"
+  },
+  {
+   "text": "مش المهم عمرك قدّ إيه في الطريق، المهم صدقك فيه. لو عندك سنة واحدة بس، هتعيشها إزاي؟",
+   "image_prompt": "A lone distant silhouette standing on a desert dune at sunrise facing a long path of footprints toward the horizon, seen from far behind"
+  }
+ ],
+ "youtube_title": "الصحابي الذي اهتز لموته عرش الرحمن.. من هو؟",
+ "description": "قصة سعد بن معاذ رضي الله عنه، سيد الأوس، الذي قال فيه النبي ﷺ: اهتز العرش لموت سعد بن معاذ.",
+ "tags": [
+  "سعد بن معاذ",
+  "اهتز عرش الرحمن",
+  "غزوة الخندق",
+  "الصحابة"
+ ],
+ "sources": [
+  "صحيح البخاري (3803) وصحيح مسلم (2466): اهتز العرش لموت سعد بن معاذ",
+  "صحيح البخاري (3043): حكمه في بني قريظة",
+  "صحيح البخاري (4122): إصابته يوم الخندق",
+  "السيرة النبوية لابن هشام: إسلامه وإسلام قومه"
+ ]
+}

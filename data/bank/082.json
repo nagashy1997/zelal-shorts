@@ -1,0 +1,46 @@
+{
+ "topic": "مهر أم سليم",
+ "hook_caption": "مهرها الإسلام",
+ "youtube_title": "طلب يتجوزها.. فقالت: مهري إسلامك!",
+ "description": "قصة زواج أم سليم بأبي طلحة، وكان مهرها إسلامه.",
+ "tags": [
+  "أم سليم",
+  "أبو طلحة",
+  "الصحابيات",
+  "الزواج"
+ ],
+ "sources": [
+  "سنن النسائي (3341)"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "جالها عريس غني جدًا... فقالت له: مش عايزة دهب ولا فضة، مهري حاجة تانية خالص!",
+   "image_prompt": "Gold jewelry and silver coins on a silk cloth, warm light"
+  },
+  {
+   "text": "خطب أبو طلحة أم سليم، وكان يومئذ مشركًا.",
+   "image_prompt": "A Medina house doorway in the afternoon light, palm shadows"
+  },
+  {
+   "text": "فقالت: والله ما مثلك يا أبا طلحة يُرَد، ولكنك رجلٌ كافر، وأنا امرأة مسلمة، ولا يحلّ لي أن أتزوجك.",
+   "image_prompt": "A veiled woman's silhouette in a doorway, seen from far, no face"
+  },
+  {
+   "text": "فإن تُسلم فذاك مهري، ولا أسألك غيره.",
+   "image_prompt": "A single date palm against a clear sky, symbolic simplicity"
+  },
+  {
+   "text": "فأسلم، فكان ذلك مهرها.",
+   "image_prompt": "Golden light flooding a courtyard, joyful"
+  },
+  {
+   "text": "قال ثابت: فما سمعت بامرأةٍ قط كانت أكرم مهرًا من أم سليم.",
+   "image_prompt": "A wedding lantern glowing at dusk in a simple house"
+  },
+  {
+   "text": "أغلى هدية تديها لحد... إنك تقرّبه من ربنا. منشن حد تتمناله الخير.",
+   "image_prompt": "Sunset over Medina, warm and peaceful"
+  }
+ ]
+}

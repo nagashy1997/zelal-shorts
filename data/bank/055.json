@@ -1,0 +1,46 @@
+{
+ "topic": "غصن الشوك",
+ "hook_caption": "شال شوكة من الطريق",
+ "youtube_title": "حاجة صغيرة جدًا.. دخل بيها الجنة!",
+ "description": "حديث الرجل الذي نحّى غصن شوك عن طريق الناس فشكر الله له فغفر له.",
+ "tags": [
+  "إماطة الأذى",
+  "العمل الصالح",
+  "أحاديث نبوية"
+ ],
+ "sources": [
+  "صحيح البخاري (652)",
+  "صحيح مسلم (1914)"
+ ],
+ "category": "hadith",
+ "scenes": [
+  {
+   "text": "راجل ماشي في الطريق... عمل حاجة صغيرة جدًا، مايعتبرهاش حد إنجاز. ودخل بيها الجنة!",
+   "image_prompt": "An ancient dusty road at sunrise with a thorny branch lying across it"
+  },
+  {
+   "text": "بينما رجلٌ يمشي بطريق، وجد غصن شوكٍ على الطريق.",
+   "image_prompt": "A thorny branch blocking a narrow path, close-up"
+  },
+  {
+   "text": "فأخّره.",
+   "image_prompt": "A silhouette's hand moving the branch aside, warm light, no face"
+  },
+  {
+   "text": "فشكر الله له، فغفر له.",
+   "image_prompt": "A clear path illuminated by golden morning light"
+  },
+  {
+   "text": "ماحدش شافه، وماحدش شكره... بس ربنا شاف.",
+   "image_prompt": "An empty road with long shadows, peaceful"
+  },
+  {
+   "text": "والنبي ﷺ قال: وإماطة الأذى عن الطريق صدقة.",
+   "image_prompt": "A clean street in an old town at dawn"
+  },
+  {
+   "text": "فيه حاجة صغيرة تقدر تعملها النهارده ومحدش يعرف بيها؟ اعملها.",
+   "image_prompt": "Sunlight on a path lined with trees"
+  }
+ ]
+}

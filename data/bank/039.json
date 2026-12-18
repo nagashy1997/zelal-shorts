@@ -1,0 +1,47 @@
+{
+ "topic": "معجزة طعام جابر يوم الخندق",
+ "hook_caption": "ألف شبعوا من طعام قليل",
+ "youtube_title": "عناق صغيرة وصاع شعير.. أكل منهم ألف!",
+ "description": "معجزة تكثير الطعام في بيت جابر بن عبد الله يوم الخندق.",
+ "tags": [
+  "غزوة الخندق",
+  "جابر بن عبد الله",
+  "معجزات النبي",
+  "السيرة النبوية"
+ ],
+ "sources": [
+  "صحيح البخاري (4101، 4102)",
+  "صحيح مسلم (2039)"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "أكل لعدد قليل... وأكل منه جيش كامل ألف واحد، وفضل منه!",
+   "image_prompt": "A small clay pot cooking over a fire, a small basket of barley dough, warm light"
+  },
+  {
+   "text": "يوم الخندق، كان الصحابة يحفرون وهم جياع، ورأى جابر النبي ﷺ قد ربط على بطنه حجرًا من الجوع.",
+   "image_prompt": "Silhouettes digging a long trench in the desert, exhaustion, dusty light"
+  },
+  {
+   "text": "فذبح عَناقًا صغيرة، وطحنت امرأته صاعًا من شعير.",
+   "image_prompt": "A small goat and a handful of barley in an old kitchen, no faces"
+  },
+  {
+   "text": "قال جابر سرًا: تعال أنت ونفر معك. فصاح النبي ﷺ: يا أهل الخندق، إن جابرًا صنع سُؤرًا!",
+   "image_prompt": "A crowd of many silhouettes walking toward a small house at dusk"
+  },
+  {
+   "text": "فبصق في العجين والبُرمة، وبارك فيها.",
+   "image_prompt": "Steam rising from a cooking pot in soft divine light"
+  },
+  {
+   "text": "فأكلوا وهم ألف، حتى تركوه وانصرفوا، وإن برمتنا لتغطّ كما هي.",
+   "image_prompt": "A pot still full, bread loaves stacked, golden light, abundance"
+  },
+  {
+   "text": "البركة مش في الكتير... البركة من عند ربنا. قول: اللهم بارك لنا فيما رزقتنا.",
+   "image_prompt": "Sunset over Medina's trench, peaceful"
+  }
+ ]
+}

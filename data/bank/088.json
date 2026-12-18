@@ -1,0 +1,47 @@
+{
+ "topic": "فاطمة تطلب خادمًا",
+ "hook_caption": "خير من خادم",
+ "youtube_title": "بنت النبي طلبت خادم.. فأخذت حاجة أحسن!",
+ "description": "حديث فاطمة رضي الله عنها حين طلبت خادمًا، فعلّمها النبي ﷺ التسبيح عند النوم.",
+ "tags": [
+  "فاطمة الزهراء",
+  "التسبيح",
+  "أذكار النوم",
+  "آل البيت"
+ ],
+ "sources": [
+  "صحيح البخاري (3705)",
+  "صحيح مسلم (2727)"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "بنت النبي... إيدها اتعبت من الرحى. طلبت خادم، فادّاها حاجة أغلى!",
+   "image_prompt": "An old stone hand-mill with grain in a humble house, dim light"
+  },
+  {
+   "text": "اشتكت فاطمة ما تلقى في يدها من الرحى، وبلغها أن رقيقًا جاء النبي ﷺ.",
+   "image_prompt": "A water jug and a grinding stone in a simple room"
+  },
+  {
+   "text": "فجاءها النبي ﷺ ليلًا وقد أخذت هي وعلي مضاجعهما.",
+   "image_prompt": "A dark modest room at night with moonlight through the window"
+  },
+  {
+   "text": "فقال: ألا أدلكما على ما هو خيرٌ لكما من خادم؟",
+   "image_prompt": "A soft beam of light entering a room, warm"
+  },
+  {
+   "text": "إذا أويتما إلى فراشكما، فسبّحا ثلاثًا وثلاثين، واحمدا ثلاثًا وثلاثين، وكبّرا أربعًا وثلاثين.",
+   "image_prompt": "Prayer beads resting on a pillow under moonlight"
+  },
+  {
+   "text": "قال علي: فما تركتها بعد.",
+   "image_prompt": "A quiet house at dawn, peaceful"
+  },
+  {
+   "text": "هتقولها النهارده قبل ما تنام؟ ٣٣ سبحان الله، ٣٣ الحمد لله، ٣٤ الله أكبر.",
+   "image_prompt": "Stars over a sleeping town, calm"
+  }
+ ]
+}

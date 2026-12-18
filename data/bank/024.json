@@ -1,0 +1,46 @@
+{
+ "topic": "سراقة يطارد النبي في الهجرة",
+ "hook_caption": "١٠٠ ناقة جائزة",
+ "youtube_title": "خرج يقتله عشان ١٠٠ ناقة.. ورجع يحميه!",
+ "description": "قصة سراقة بن مالك حين لحق بالنبي ﷺ وأبي بكر في الهجرة، وغاصت قوائم فرسه.",
+ "tags": [
+  "سراقة بن مالك",
+  "الهجرة النبوية",
+  "السيرة النبوية"
+ ],
+ "sources": [
+  "صحيح البخاري (3906)",
+  "صحيح البخاري (3615)"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "قريش حطّت ١٠٠ ناقة جائزة... وفارس واحد لحقهم في الصحرا. وحصلت حاجة غريبة!",
+   "image_prompt": "A lone horseman galloping across the desert raising dust, seen from far away"
+  },
+  {
+   "text": "جعلت قريش في النبي ﷺ وأبي بكر ديةَ كل واحدٍ منهما لمن قتله أو أسره.",
+   "image_prompt": "A gathering of shadows in a Meccan council room, torches, no faces"
+  },
+  {
+   "text": "ركب سراقة فرسه، حتى دنا منهم، حتى سمع قراءة النبي ﷺ وهو لا يلتفت.",
+   "image_prompt": "Two distant camel riders in the desert with a horseman approaching behind"
+  },
+  {
+   "text": "فساخت يدا فرسه في الأرض حتى بلغتا الركبتين.",
+   "image_prompt": "A horse's legs sinking into the sand, dust exploding, dramatic"
+  },
+  {
+   "text": "فناداهم بالأمان، وعرض عليهم الزاد والمتاع، فلم يأخذوا منه شيئًا.",
+   "image_prompt": "A horseman standing still in the desert, dust settling, seen from behind"
+  },
+  {
+   "text": "فرجع، فجعل لا يلقى أحدًا إلا قال: كُفيتم ما هنا.",
+   "image_prompt": "A lone horseman riding back toward Mecca at sunset"
+  },
+  {
+   "text": "خرج يأذيه... ورجع يحميه. ربنا ممكن يقلب القلوب في لحظة. إيه رأيك؟",
+   "image_prompt": "Sunset over the desert, peaceful"
+  }
+ ]
+}

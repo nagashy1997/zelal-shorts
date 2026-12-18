@@ -1,0 +1,47 @@
+{
+ "topic": "عكاشة سبقك بها",
+ "hook_caption": "سبعون ألفًا بغير حساب",
+ "youtube_title": "سأل سؤال واحد.. فسبق بيها الكل للأبد!",
+ "description": "حديث السبعين ألفًا الذين يدخلون الجنة بغير حساب، وسبق عكاشة بن محصن.",
+ "tags": [
+  "عكاشة بن محصن",
+  "سبعون ألفا",
+  "التوكل",
+  "أحاديث نبوية"
+ ],
+ "sources": [
+  "صحيح البخاري (5705، 6541)",
+  "صحيح مسلم (220)"
+ ],
+ "category": "hadith",
+ "scenes": [
+  {
+   "text": "٧٠ ألف هيدخلوا الجنة من غير حساب! وواحد قام في لحظتها... وسبق.",
+   "image_prompt": "Endless crowds of tiny silhouettes walking toward a gate of light"
+  },
+  {
+   "text": "قال النبي ﷺ: يدخل الجنة من أمتي سبعون ألفًا بغير حساب.",
+   "image_prompt": "A golden gate opening wide with brilliant light"
+  },
+  {
+   "text": "هم الذين لا يسترقون، ولا يتطيّرون، ولا يكتوون، وعلى ربهم يتوكلون.",
+   "image_prompt": "A bird flying freely in an open sky, trust symbolism"
+  },
+  {
+   "text": "فقام عكاشة بن محصن فقال: ادعُ الله أن يجعلني منهم. قال: أنت منهم.",
+   "image_prompt": "A silhouette standing up quickly in a mosque, light from above"
+  },
+  {
+   "text": "فقام رجلٌ آخر فقال: ادعُ الله أن يجعلني منهم. قال: سبقك بها عكاشة.",
+   "image_prompt": "Another silhouette half-standing, the light already passed"
+  },
+  {
+   "text": "الفرص بتيجي مرة. وعكاشة ماترددش.",
+   "image_prompt": "An hourglass with sand running out in golden light"
+  },
+  {
+   "text": "فيه خير قدامك دلوقتي؟ ماتأجلوش... ماتخليهوش يسبقك.",
+   "image_prompt": "Sunrise over an open road"
+  }
+ ]
+}

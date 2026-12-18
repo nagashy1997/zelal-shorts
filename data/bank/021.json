@@ -1,0 +1,46 @@
+{
+ "topic": "فرض الصلاة في المعراج",
+ "hook_caption": "من خمسين لخمس",
+ "youtube_title": "الصلاة كانت ٥٠ في اليوم!",
+ "description": "قصة فرض الصلاة ليلة المعراج، وكيف خففها الله من خمسين إلى خمس.",
+ "tags": [
+  "الإسراء والمعراج",
+  "فرض الصلاة",
+  "السيرة النبوية"
+ ],
+ "sources": [
+  "صحيح البخاري (349)",
+  "صحيح مسلم (162)"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "تعرف إن الصلاة اتفرضت في الأول خمسين صلاة في اليوم؟",
+   "image_prompt": "A night sky filled with countless stars and a path of light rising upward, majestic"
+  },
+  {
+   "text": "ليلة المعراج، فرض الله على أمة محمد ﷺ خمسين صلاة.",
+   "image_prompt": "Layers of luminous sky opening upward, symbolic heavens, no figures"
+  },
+  {
+   "text": "فمرّ على موسى عليه السلام، فقال: ارجع إلى ربك، فإن أمتك لا تطيق ذلك.",
+   "image_prompt": "A path of light descending and rising again between the stars"
+  },
+  {
+   "text": "فرجع، فوضع شطرها... وظل يراجع حتى صارت خمسًا.",
+   "image_prompt": "Five soft lights glowing in the night sky above the desert"
+  },
+  {
+   "text": "فقال الله: هي خمس، وهي خمسون، لا يبدّل القول لديّ.",
+   "image_prompt": "A prayer mat under a starry sky in the open desert"
+  },
+  {
+   "text": "يعني صلواتك الخمسة... أجرها أجر خمسين!",
+   "image_prompt": "A quiet mosque courtyard at dawn with lanterns"
+  },
+  {
+   "text": "هدية جت من فوق السبع سماوات. لسه بتأخرها؟ اكتب: هصلي في وقتها.",
+   "image_prompt": "Sunrise over a mosque minaret silhouette"
+  }
+ ]
+}

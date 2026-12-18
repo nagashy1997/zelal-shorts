@@ -1,0 +1,46 @@
+{
+ "topic": "الأبرص والأقرع والأعمى",
+ "hook_caption": "٣ رجالة واختبار واحد",
+ "youtube_title": "مَلَك جاء لـ٣ رجال في صورة فقير.. ونجح واحد بس!",
+ "description": "حديث الأبرص والأقرع والأعمى الذين ابتلاهم الله بالنعمة.",
+ "tags": [
+  "الأبرص والأقرع والأعمى",
+  "شكر النعمة",
+  "أحاديث نبوية"
+ ],
+ "sources": [
+  "صحيح البخاري (3464)",
+  "صحيح مسلم (2964)"
+ ],
+ "category": "hadith",
+ "scenes": [
+  {
+   "text": "٣ رجالة كانوا فقراء ومرضى... ربنا أغناهم. وبعد سنين، جالهم اختبار، ونجح واحد بس!",
+   "image_prompt": "Three separate humble huts in a desert at dawn, seen from far"
+  },
+  {
+   "text": "أراد الله أن يبتليهم، فبعث إليهم مَلَكًا: فأعطى الأبرص لونًا حسنًا، والأقرع شعرًا حسنًا، والأعمى بصره.",
+   "image_prompt": "Soft divine light touching three paths in the desert, symbolic, no figures"
+  },
+  {
+   "text": "وأعطى الأول ناقة، والثاني بقرة، والثالث شاة. فصار لكلٍّ منهم وادٍ من الإبل والبقر والغنم.",
+   "image_prompt": "Three valleys full of camels, cows and sheep at golden hour"
+  },
+  {
+   "text": "ثم جاءهم المَلَك في صورتهم الأولى: رجلٌ مسكين، انقطعت بي الحبال في سفري.",
+   "image_prompt": "A tired poor traveler's silhouette with a staff at a rich farm gate, no face"
+  },
+  {
+   "text": "فقال الأبرص والأقرع: الحقوق كثيرة... ورثتُ هذا كابرًا عن كابر.",
+   "image_prompt": "A closed heavy gate with a traveler walking away, dusk"
+  },
+  {
+   "text": "وقال الأعمى: قد كنت أعمى فردّ الله إليّ بصري، فخذ ما شئت. فقال: أمسك مالك، فقد رضي الله عنك.",
+   "image_prompt": "An open gate with warm light pouring out, generous atmosphere"
+  },
+  {
+   "text": "النعمة اختبار... إما شكر وإما نكران. إنت فاكر كنت فين قبل النعمة؟",
+   "image_prompt": "Sunrise over a green valley, gratitude"
+  }
+ ]
+}

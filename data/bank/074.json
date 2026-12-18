@@ -1,0 +1,46 @@
+{
+ "topic": "أبو هريرة والسارق الشيطان",
+ "hook_caption": "صدقك وهو كذوب",
+ "youtube_title": "مسك حرامي ٣ ليالي.. والحرامي طلع شيطان!",
+ "description": "حديث أبي هريرة رضي الله عنه حين وكّله النبي ﷺ بحفظ زكاة رمضان، وتعليم الشيطان له آية الكرسي.",
+ "tags": [
+  "آية الكرسي",
+  "أبو هريرة",
+  "الشيطان",
+  "أحاديث نبوية"
+ ],
+ "sources": [
+  "صحيح البخاري (2311)"
+ ],
+ "category": "occasions",
+ "scenes": [
+  {
+   "text": "مسك حرامي ٣ ليالي ورا بعض... وفي الآخر الحرامي علّمه آية تحميه! والحرامي طلع شيطان!",
+   "image_prompt": "Sacks of dates and grain in a storeroom at night, moonlight"
+  },
+  {
+   "text": "وكّل النبي ﷺ أبا هريرة بحفظ زكاة رمضان، فأتاه آتٍ فجعل يحثو من الطعام.",
+   "image_prompt": "A shadowy figure reaching into grain sacks in darkness, no face"
+  },
+  {
+   "text": "فأخذه، فشكا حاجةً وعيالًا، فخلّى سبيله. فقال النبي ﷺ: أما إنه قد كذبك، وسيعود.",
+   "image_prompt": "A door left ajar at night, moonlight on the floor"
+  },
+  {
+   "text": "وفي الثالثة قال: دعني أعلّمك كلمات ينفعك الله بها: إذا أويت إلى فراشك فاقرأ آية الكرسي.",
+   "image_prompt": "A glowing soft light over a bed at night, symbolic protection"
+  },
+  {
+   "text": "لن يزال عليك من الله حافظ، ولا يقربك شيطانٌ حتى تصبح.",
+   "image_prompt": "A protective dome of light over a sleeping house at night"
+  },
+  {
+   "text": "فقال النبي ﷺ: أما إنه قد صدقك وهو كذوب. ذاك شيطان.",
+   "image_prompt": "Dawn breaking over Medina, peaceful"
+  },
+  {
+   "text": "آية الكرسي قبل النوم... حماية لحد الصبح. هتقراها الليلة؟",
+   "image_prompt": "Stars over a quiet town at night"
+  }
+ ]
+}

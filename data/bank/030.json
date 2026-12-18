@@ -1,0 +1,46 @@
+{
+ "topic": "عمير بن الحمام والتمرات",
+ "hook_caption": "إنها لحياة طويلة!",
+ "youtube_title": "رمى التمرات من إيده وقال: ده عمر طويل!",
+ "description": "موقف عمير بن الحمام رضي الله عنه يوم بدر حين سمع بالجنة.",
+ "tags": [
+  "عمير بن الحمام",
+  "غزوة بدر",
+  "الصحابة",
+  "الجنة"
+ ],
+ "sources": [
+  "صحيح مسلم (1901)"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "كان في إيده كام تمرة بياكلهم... وفجأة رماهم وقال: لو عشت لحد ما آكلهم، ده عمر طويل!",
+   "image_prompt": "A handful of dates in a palm in warm light, a battlefield blurred behind"
+  },
+  {
+   "text": "يوم بدر، قال النبي ﷺ: قوموا إلى جنةٍ عرضها السماوات والأرض.",
+   "image_prompt": "Two armies on the plain of Badr at dawn, dust in the air, epic"
+  },
+  {
+   "text": "قال عمير بن الحمام: يا رسول الله، جنةٌ عرضها السماوات والأرض؟ قال: نعم.",
+   "image_prompt": "A silhouette looking toward a glowing horizon, seen from behind"
+  },
+  {
+   "text": "قال: بخٍ بخٍ! رجاءَ أن أكون من أهلها.",
+   "image_prompt": "A sky opening with golden light over the battlefield"
+  },
+  {
+   "text": "فأخرج تمراتٍ فجعل يأكل منهن، ثم قال: لئن أنا حييتُ حتى آكل تمراتي هذه إنها لحياةٌ طويلة.",
+   "image_prompt": "Dates falling to the sand in slow motion"
+  },
+  {
+   "text": "فرمى بما معه من التمر، ثم قاتل حتى قُتل رضي الله عنه.",
+   "image_prompt": "A battlefield at sunset with dust and light rays, no gore"
+  },
+  {
+   "text": "هو شاف الجنة قريبة لدرجة إن دقيقتين بقوا كتير. إحنا شايفينها فين؟",
+   "image_prompt": "A heavenly garden with rivers in golden light, symbolic"
+  }
+ ]
+}

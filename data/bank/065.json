@@ -1,0 +1,46 @@
+{
+ "topic": "ذو القرنين والسد",
+ "hook_caption": "سد من حديد ونحاس",
+ "youtube_title": "بنى سدًا عظيمًا.. ثم قال كلمة متواضعة",
+ "description": "رحلة ذي القرنين وبناؤه السد على يأجوج ومأجوج.",
+ "tags": [
+  "ذو القرنين",
+  "يأجوج ومأجوج",
+  "سورة الكهف",
+  "قصص القرآن"
+ ],
+ "sources": [
+  "سورة الكهف: 83-98"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "ملك وصل لمغرب الشمس ومطلعها... وبنى سد محدش قدر يعدّيه. بس شوف قال إيه في الآخر.",
+   "image_prompt": "An epic ancient king's army crossing vast lands toward a blood red sunset"
+  },
+  {
+   "text": "إنا مكنّا له في الأرض، وآتيناه من كل شيءٍ سببًا.",
+   "image_prompt": "A massive caravan crossing mountains and deserts, epic scale, seen from afar"
+  },
+  {
+   "text": "حتى إذا بلغ بين السدّين، وجد قومًا قالوا: إن يأجوج ومأجوج مفسدون في الأرض.",
+   "image_prompt": "A narrow mountain pass between two enormous cliffs, dark smoke beyond"
+  },
+  {
+   "text": "قال: ما مكّنّي فيه ربي خير، فأعينوني بقوة.",
+   "image_prompt": "Workers' silhouettes carrying iron blocks into a mountain gap, fires glowing"
+  },
+  {
+   "text": "آتوني زُبَر الحديد... آتوني أُفرغ عليه قِطرًا.",
+   "image_prompt": "Molten copper pouring over iron blocks, sparks flying, dramatic orange light"
+  },
+  {
+   "text": "فما اسطاعوا أن يظهروه وما استطاعوا له نقبًا. قال: هذا رحمةٌ من ربي.",
+   "image_prompt": "A gigantic metal wall glowing between two mountains at sunrise"
+  },
+  {
+   "text": "أكبر إنجاز في حياته... وقال: ده رحمة من ربي. إنت بتنسب نجاحك لمين؟",
+   "image_prompt": "Sunrise over the great wall between the mountains, peaceful"
+  }
+ ]
+}

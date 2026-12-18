@@ -1,0 +1,46 @@
+{
+ "topic": "عبس وتولى",
+ "hook_caption": "عتاب من فوق سبع سماوات",
+ "youtube_title": "سورة كاملة نزلت عتاب.. بسبب رجل أعمى!",
+ "description": "سبب نزول سورة عبس: قصة عبد الله بن أم مكتوم رضي الله عنه.",
+ "tags": [
+  "سورة عبس",
+  "عبد الله بن أم مكتوم",
+  "أسباب النزول"
+ ],
+ "sources": [
+  "سنن الترمذي (3331)، وصححه الألباني",
+  "سورة عبس: 1-10"
+ ],
+ "category": "occasions",
+ "scenes": [
+  {
+   "text": "ربنا نزّل سورة كاملة... عتاب للنبي ﷺ، بسبب راجل أعمى! القصة دي هتغيّر نظرتك للناس.",
+   "image_prompt": "An old Meccan courtyard at noon with silhouettes of noblemen, no faces"
+  },
+  {
+   "text": "كان النبي ﷺ يدعو كبراء قريش، يرجو إسلامهم.",
+   "image_prompt": "Rich fabrics and seated silhouettes in an old courtyard"
+  },
+  {
+   "text": "فجاءه عبد الله بن أم مكتوم، وكان أعمى، فقال: يا رسول الله أرشدني.",
+   "image_prompt": "A blind man's walking staff tapping on a stone path, seen from behind"
+  },
+  {
+   "text": "فأعرض عنه النبي ﷺ، وأقبل على القوم.",
+   "image_prompt": "Light shifting away across a courtyard, symbolic"
+  },
+  {
+   "text": "فنزلت: عبس وتولّى، أن جاءه الأعمى، وما يدريك لعلّه يزّكى.",
+   "image_prompt": "A brilliant beam of light from the sky onto the staff"
+  },
+  {
+   "text": "فكان النبي ﷺ بعدها يُكرمه، واستخلفه على المدينة مرتين.",
+   "image_prompt": "A simple mosque with a call to prayer at dawn"
+  },
+  {
+   "text": "ماتحكمش على حد بشكله أو مكانته. مين ممكن تكون ظلمته بنظرة؟",
+   "image_prompt": "Sunrise over Medina"
+  }
+ ]
+}

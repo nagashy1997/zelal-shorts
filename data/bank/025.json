@@ -1,0 +1,47 @@
+{
+ "topic": "هاجر وزمزم",
+ "hook_caption": "سبع مرات بين جبلين",
+ "youtube_title": "أم تجري بين جبلين.. فانفجر الماء تحت رضيعها",
+ "description": "قصة هاجر وإسماعيل في وادٍ غير ذي زرع، وبداية بئر زمزم والسعي.",
+ "tags": [
+  "هاجر",
+  "زمزم",
+  "السعي بين الصفا والمروة",
+  "إسماعيل عليه السلام"
+ ],
+ "sources": [
+  "صحيح البخاري (3364)",
+  "سورة إبراهيم: 37"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "أمٌّ لوحدها في وادي صحراء، رضيعها بيبكي من العطش... وجريها ده بقى عبادة لحد النهارده!",
+   "image_prompt": "An empty barren desert valley between two rocky hills under a blazing sun, no water, no plants"
+  },
+  {
+   "text": "ترك إبراهيم هاجر وابنها إسماعيل بمكة، في وادٍ غير ذي زرع، بأمر الله.",
+   "image_prompt": "A woman's silhouette seen from far behind sitting under a lone tree in a barren valley"
+  },
+  {
+   "text": "قالت: آلله أمرك بهذا؟ قال: نعم. قالت: إذن لا يضيّعنا.",
+   "image_prompt": "A lone figure walking away along a desert path at sunset, seen from behind"
+  },
+  {
+   "text": "نفد الماء، فصعدت الصفا تنظر هل ترى أحدًا، ثم نزلت إلى المروة، سبع مرات.",
+   "image_prompt": "Two rocky hills facing each other across a hot valley, a small distant running silhouette between them"
+  },
+  {
+   "text": "فسمعت صوتًا، فإذا هي بالمَلَك عند موضع زمزم، فبحث حتى ظهر الماء.",
+   "image_prompt": "Water springing up from the sand of a desert valley, sparkling in golden light, no figures"
+  },
+  {
+   "text": "فجعلت تحوّضه وتغرف منه. وقال النبي ﷺ: لو تركته لكان عينًا معينًا.",
+   "image_prompt": "A small pool of clear water in the desert sand with rays of light, birds circling above"
+  },
+  {
+   "text": "الثقة في الله مش معناها إنك تقعد... هاجر وثقت وجريت. إنت بتعمل إيه وإنت مستني الفرج؟",
+   "image_prompt": "Mecca valley at dawn with soft light, peaceful and sacred atmosphere"
+  }
+ ]
+}

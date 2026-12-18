@@ -1,0 +1,46 @@
+{
+ "topic": "عيسى يتكلم في المهد",
+ "hook_caption": "رضيع يتكلم!",
+ "youtube_title": "اتهموها.. فأشارت إلى رضيعها فتكلم!",
+ "description": "كلام عيسى عليه السلام في المهد دفاعًا عن أمه مريم.",
+ "tags": [
+  "عيسى عليه السلام",
+  "مريم",
+  "المهد",
+  "قصص الأنبياء"
+ ],
+ "sources": [
+  "سورة مريم: 27-34"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "رجعت لقومها شايلة طفل... ومعندهاش ولا كلمة تدافع بيها عن نفسها. فاتكلم الرضيع!",
+   "image_prompt": "An ancient village street at dusk with distant silhouettes gathering, a veiled woman far away"
+  },
+  {
+   "text": "قالوا: يا مريم لقد جئتِ شيئًا فريًّا، يا أخت هارون ما كان أبوك امرأ سوء.",
+   "image_prompt": "Accusing silhouettes in an ancient stone courtyard, no faces"
+  },
+  {
+   "text": "فأشارت إليه.",
+   "image_prompt": "A veiled silhouette pointing toward a swaddled baby, warm backlight, no faces"
+  },
+  {
+   "text": "قالوا: كيف نكلّم من كان في المهد صبيًّا؟",
+   "image_prompt": "A wooden cradle in soft light in a stone room"
+  },
+  {
+   "text": "قال: إني عبد الله، آتاني الكتاب وجعلني نبيًّا.",
+   "image_prompt": "A brilliant soft light glowing from a cradle, symbolic, no face"
+  },
+  {
+   "text": "وجعلني مباركًا أينما كنت، وأوصاني بالصلاة والزكاة ما دمت حيًّا، وبرًّا بوالدتي.",
+   "image_prompt": "Golden light spreading over an ancient village, peaceful"
+  },
+  {
+   "text": "لما تكون مظلوم ومش لاقي كلام... ربنا بيدافع عنك بطرق متخطرش على بالك.",
+   "image_prompt": "Sunrise over the hills of ancient Jerusalem"
+  }
+ ]
+}

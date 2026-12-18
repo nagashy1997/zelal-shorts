@@ -1,0 +1,47 @@
+{
+ "topic": "موسى وفرعون عند البحر",
+ "hook_caption": "كلا.. إن معي ربي",
+ "youtube_title": "البحر قدامه وفرعون وراه.. فقال كلمتين",
+ "description": "لحظة وصول موسى وقومه إلى البحر وفرعون خلفهم، وانفلاق البحر.",
+ "tags": [
+  "موسى عليه السلام",
+  "فرعون",
+  "انشقاق البحر",
+  "قصص الأنبياء"
+ ],
+ "sources": [
+  "سورة الشعراء: 52-68",
+  "سورة طه: 77-78"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "البحر قدامهم، وجيش فرعون وراهم... وقومه بيصرخوا: إنا لمُدرَكون! فقال موسى كلمتين.",
+   "image_prompt": "A vast sea at dawn in front, a huge army with chariots and dust clouds approaching behind, epic wide shot"
+  },
+  {
+   "text": "خرج موسى ببني إسرائيل ليلًا، وأتبعهم فرعون وجنوده.",
+   "image_prompt": "A long line of tiny silhouettes walking in the desert at night under the moon"
+  },
+  {
+   "text": "فلما تراءى الجمعان، قال أصحاب موسى: إنا لمُدرَكون.",
+   "image_prompt": "Chariots and torches on the horizon, a crowd trapped at the shore, tense atmosphere"
+  },
+  {
+   "text": "قال: كلا، إن معي ربي سيهدين.",
+   "image_prompt": "A staff planted in the sand at the shore with the sea glowing, symbolic"
+  },
+  {
+   "text": "فأوحينا إلى موسى أن اضرب بعصاك البحر، فانفلق، فكان كل فرقٍ كالطود العظيم.",
+   "image_prompt": "The sea split into two towering walls of water with a dry path between them, epic, divine light"
+  },
+  {
+   "text": "فنجّى الله موسى ومن معه، وأغرق فرعون وجنوده.",
+   "image_prompt": "The walls of water collapsing over chariots, a peaceful far shore in golden light"
+  },
+  {
+   "text": "لما الطرق كلها تتقفل... قولها بيقين: كلا إن معي ربي سيهدين.",
+   "image_prompt": "A calm sea at sunrise with gentle waves, a path of light on the water"
+  }
+ ]
+}

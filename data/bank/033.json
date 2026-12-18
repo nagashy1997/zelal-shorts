@@ -1,0 +1,46 @@
+{
+ "topic": "يوسف يعفو عن إخوته",
+ "hook_caption": "لا تثريب عليكم اليوم",
+ "youtube_title": "وقفوا قدامه وهو ملك.. فقال كلمة عجيبة",
+ "description": "لحظة لقاء يوسف بإخوته بعد السنين، وعفوه عنهم رغم ما فعلوه به.",
+ "tags": [
+  "يوسف عليه السلام",
+  "العفو",
+  "إخوة يوسف",
+  "قصص الأنبياء"
+ ],
+ "sources": [
+  "سورة يوسف: 88-100"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "الإخوة اللي رموه في البئر... واقفين قدامه دلوقتي، وهو عزيز مصر. وكان يقدر ينتقم.",
+   "image_prompt": "A grand ancient Egyptian throne hall with tall columns and golden light, distant silhouettes standing before a throne"
+  },
+  {
+   "text": "جاؤوا يطلبون الطعام في سنين القحط: يا أيها العزيز مسّنا وأهلنا الضرّ.",
+   "image_prompt": "Dusty travelers' silhouettes with camels entering a great Egyptian city gate, drought landscape"
+  },
+  {
+   "text": "قال: هل علمتم ما فعلتم بيوسف وأخيه إذ أنتم جاهلون؟",
+   "image_prompt": "A dark well in the desert overlaid with the golden light of a palace, symbolic memory"
+  },
+  {
+   "text": "قالوا: أإنك لأنت يوسف؟ قال: أنا يوسف وهذا أخي، قد منّ الله علينا.",
+   "image_prompt": "Light pouring through tall palace windows onto a marble floor, emotional atmosphere"
+  },
+  {
+   "text": "قالوا: تالله لقد آثرك الله علينا، وإن كنا لخاطئين.",
+   "image_prompt": "Silhouettes kneeling in the distance in a vast hall, heads bowed, no faces"
+  },
+  {
+   "text": "قال: لا تثريب عليكم اليوم، يغفر الله لكم، وهو أرحم الراحمين.",
+   "image_prompt": "A wide warm sunrise over the Nile and ancient Egypt, peaceful"
+  },
+  {
+   "text": "العفو وقت القدرة... ده أعلى درجات القوة. فيه حد محتاج تقوله: لا تثريب عليك؟",
+   "image_prompt": "Two paths in the desert merging into one under the morning light"
+  }
+ ]
+}

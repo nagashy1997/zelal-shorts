@@ -1,0 +1,47 @@
+{
+ "topic": "أبو بكر وعمر والمسابقة في الصدقة",
+ "hook_caption": "أبقيت لهم الله ورسوله",
+ "youtube_title": "عمر قال: النهارده هسبق أبو بكر.. وحصلت المفاجأة",
+ "description": "مسابقة عمر لأبي بكر في الصدقة، وجواب أبي بكر الذي أبكاه.",
+ "tags": [
+  "أبو بكر الصديق",
+  "عمر بن الخطاب",
+  "الصدقة",
+  "الصحابة"
+ ],
+ "sources": [
+  "سنن أبي داود (1678)",
+  "سنن الترمذي (3675)، وحسّنه"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "عمر قال لنفسه: النهارده بالذات، هسبق أبو بكر! وجاب نص ماله... بس اتفاجئ.",
+   "image_prompt": "Bags of coins and goods placed in a simple mosque courtyard, warm light"
+  },
+  {
+   "text": "أمر النبي ﷺ بالصدقة، ووافق ذلك مالًا عند عمر.",
+   "image_prompt": "A modest house storeroom with grain sacks and a lamp"
+  },
+  {
+   "text": "فجاء بنصف ماله. فقال النبي ﷺ: ما أبقيت لأهلك؟ قال: مثله.",
+   "image_prompt": "A silhouette carrying a heavy bag through a palm alley, seen from behind"
+  },
+  {
+   "text": "وجاء أبو بكر بكل ما عنده. فقال: ما أبقيت لأهلك؟",
+   "image_prompt": "An empty storeroom with only light falling inside, symbolic"
+  },
+  {
+   "text": "قال: أبقيت لهم الله ورسوله.",
+   "image_prompt": "A brilliant soft light filling an empty room, no figures"
+  },
+  {
+   "text": "فقال عمر: لا أسابقك إلى شيء أبدًا.",
+   "image_prompt": "Two silhouettes walking together toward the sunset, seen from behind"
+  },
+  {
+   "text": "المنافسة في الخير أجمل منافسة. تقدر تسبق مين النهارده في الخير؟",
+   "image_prompt": "Sunrise over Medina palm groves"
+  }
+ ]
+}

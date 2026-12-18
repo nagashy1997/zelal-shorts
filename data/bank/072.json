@@ -1,0 +1,46 @@
+{
+ "topic": "أبو عبيدة أمين الأمة",
+ "hook_caption": "لكل أمة أمين",
+ "youtube_title": "النبي اختاره من بين الكل.. وسماه أمين الأمة",
+ "description": "قصة أبي عبيدة بن الجراح رضي الله عنه حين أرسله النبي ﷺ مع أهل نجران.",
+ "tags": [
+  "أبو عبيدة بن الجراح",
+  "الأمانة",
+  "الصحابة"
+ ],
+ "sources": [
+  "صحيح البخاري (4380، 3744)",
+  "صحيح مسلم (2419)"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "وفد طلب: ابعت معانا راجل أمين... والصحابة كلهم اتمنّوا يكونوا هم.",
+   "image_prompt": "A desert road with a delegation caravan arriving at Medina, seen from afar"
+  },
+  {
+   "text": "جاء أهل نجران فقالوا: ابعث معنا رجلًا أمينًا.",
+   "image_prompt": "A simple mosque courtyard with silhouettes, warm light"
+  },
+  {
+   "text": "فقال النبي ﷺ: لأبعثنّ معكم رجلًا أمينًا حقّ أمين.",
+   "image_prompt": "Light falling across seated silhouettes, anticipation"
+  },
+  {
+   "text": "فاستشرف لها أصحاب رسول الله ﷺ.",
+   "image_prompt": "Silhouettes turning their heads, soft backlight, no faces"
+  },
+  {
+   "text": "فقال: قم يا أبا عبيدة بن الجراح. وقال: لكل أمةٍ أمين، وأمين هذه الأمة أبو عبيدة.",
+   "image_prompt": "A single silhouette standing up in a beam of light"
+  },
+  {
+   "text": "ولما زاره عمر وهو أمير الشام، لم يجد في بيته إلا سيفه وترسه ورحله.",
+   "image_prompt": "A nearly empty room with a sword, a shield and a saddle in soft light"
+  },
+  {
+   "text": "الأمانة لقب أغلى من أي منصب. الناس بتأمّنك على إيه؟",
+   "image_prompt": "Sunrise over Damascus hills"
+  }
+ ]
+}

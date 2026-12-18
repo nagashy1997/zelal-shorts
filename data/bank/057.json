@@ -1,0 +1,47 @@
+{
+ "topic": "آل ياسر",
+ "hook_caption": "صبرًا آل ياسر",
+ "youtube_title": "أول شهيدة في الإسلام.. امرأة!",
+ "description": "صبر ياسر وسمية وعمار رضي الله عنهم على العذاب في مكة، وبشارة النبي ﷺ لهم بالجنة.",
+ "tags": [
+  "آل ياسر",
+  "سمية",
+  "عمار بن ياسر",
+  "الصحابة"
+ ],
+ "sources": [
+  "المستدرك للحاكم، وحسّنه الألباني",
+  "السيرة النبوية لابن هشام"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "أول دم سال في سبيل الإسلام... كان دم امرأة! اسمها سمية.",
+   "image_prompt": "A scorching Meccan valley at noon with heat waves, long harsh shadows"
+  },
+  {
+   "text": "أسلم ياسر وزوجته سمية وابنهما عمار، فعذّبهم بنو مخزوم في رمضاء مكة.",
+   "image_prompt": "Desert sand under a blazing sun, ropes on the ground, distant silhouettes, no faces"
+  },
+  {
+   "text": "كان النبي ﷺ يمرّ بهم وهم يُعذّبون، ولا يملك لهم شيئًا.",
+   "image_prompt": "A lone silhouette standing on a hill watching a valley at sunset, seen from behind"
+  },
+  {
+   "text": "فيقول: صبرًا آل ياسر، فإن موعدكم الجنة.",
+   "image_prompt": "Golden rays piercing clouds over the desert, symbolic paradise light"
+  },
+  {
+   "text": "فثبتت سمية، حتى قتلها أبو جهل، فكانت أول شهيدة في الإسلام.",
+   "image_prompt": "A single desert flower in the sand under the harsh sun"
+  },
+  {
+   "text": "ومات ياسر تحت العذاب، وبقي عمار يحمل الراية.",
+   "image_prompt": "A dusty road leading toward the horizon at dawn"
+  },
+  {
+   "text": "موعدكم الجنة... كلمة كفيلة تهوّن أي وجع. إنت مستني موعدك؟",
+   "image_prompt": "A heavenly garden with rivers and soft light, symbolic"
+  }
+ ]
+}

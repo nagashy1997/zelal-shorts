@@ -1,0 +1,46 @@
+{
+ "topic": "رؤيا إبراهيم بذبح إسماعيل",
+ "hook_caption": "يا أبتِ افعل ما تؤمر",
+ "youtube_title": "أب يرى في المنام أنه يذبح ابنه!",
+ "description": "قصة الذبيح إسماعيل عليه السلام، وفداء الله له بذبح عظيم.",
+ "tags": [
+  "إبراهيم عليه السلام",
+  "إسماعيل عليه السلام",
+  "عيد الأضحى",
+  "قصص الأنبياء"
+ ],
+ "sources": [
+  "سورة الصافات: 99-111"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "أبٌ يرى في المنام أنه يذبح ابنه... ورؤيا الأنبياء حق.",
+   "image_prompt": "A starry desert night, a lone tent glowing, symbolic dream atmosphere"
+  },
+  {
+   "text": "قال إبراهيم: يا بُنيّ إني أرى في المنام أني أذبحك، فانظر ماذا ترى.",
+   "image_prompt": "Two silhouettes, a father and young son, standing on a hill at dawn, seen from far behind"
+  },
+  {
+   "text": "قال: يا أبتِ افعل ما تؤمر، ستجدني إن شاء الله من الصابرين.",
+   "image_prompt": "The silhouette of a boy beside his father facing a vast sunrise, seen from behind, reverent"
+  },
+  {
+   "text": "فلما أسلما، وتلّه للجبين...",
+   "image_prompt": "A rocky mountain valley at dawn with dramatic light, an old knife lying on a stone, symbolic"
+  },
+  {
+   "text": "وناديناه أن يا إبراهيم، قد صدّقت الرؤيا.",
+   "image_prompt": "A brilliant beam of light breaking through clouds onto a mountain, awe-inspiring"
+  },
+  {
+   "text": "وفديناه بذبحٍ عظيم. ومن هنا كانت سُنّة الأضحية.",
+   "image_prompt": "A white ram standing on a rocky hill at golden hour, majestic"
+  },
+  {
+   "text": "التسليم لله مش كلام... ده أصعب اختبار. إيه أصعب حاجة سلّمتها لله في حياتك؟",
+   "image_prompt": "Sunrise over the mountains of Mina, peaceful wide landscape"
+  }
+ ]
+}

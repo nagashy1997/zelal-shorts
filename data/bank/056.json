@@ -1,0 +1,46 @@
+{
+ "topic": "تحويل القبلة",
+ "hook_caption": "قد نرى تقلّب وجهك في السماء",
+ "youtube_title": "صلّوا نص الصلاة لاتجاه.. وكمّلوها لاتجاه تاني!",
+ "description": "قصة تحويل القبلة من بيت المقدس إلى الكعبة، وأهل مسجد القبلتين.",
+ "tags": [
+  "تحويل القبلة",
+  "مسجد القبلتين",
+  "أسباب النزول"
+ ],
+ "sources": [
+  "صحيح البخاري (40، 4486)",
+  "سورة البقرة: 142-144"
+ ],
+ "category": "occasions",
+ "scenes": [
+  {
+   "text": "ناس بتصلي... وفي نص الصلاة، لفّوا كلهم لاتجاه تاني! ليه؟",
+   "image_prompt": "Rows of worshippers' silhouettes turning in a simple mosque, seen from behind"
+  },
+  {
+   "text": "صلّى النبي ﷺ نحو بيت المقدس ستة عشر أو سبعة عشر شهرًا.",
+   "image_prompt": "The ancient city of Jerusalem at dawn with golden light"
+  },
+  {
+   "text": "وكان يحب أن يوجَّه إلى الكعبة، فيقلّب وجهه في السماء.",
+   "image_prompt": "A night sky full of stars, a silhouette looking upward, no face"
+  },
+  {
+   "text": "فنزلت: قد نرى تقلّب وجهك في السماء، فلنولّينّك قبلةً ترضاها.",
+   "image_prompt": "A beam of light pointing toward Mecca across the desert"
+  },
+  {
+   "text": "فمرّ رجلٌ على قومٍ يصلّون العصر، فقال: أشهد لقد صليت مع النبي ﷺ قِبل مكة. فداروا كما هم.",
+   "image_prompt": "A simple mosque with rows of silhouettes turning together"
+  },
+  {
+   "text": "ومن هنا سُمّي مسجد القبلتين.",
+   "image_prompt": "A white mosque with two mihrabs, soft sunlight"
+  },
+  {
+   "text": "ربنا بيحقق اللي في قلبك حتى لو ماقلتهوش. إيه الحاجة اللي في قلبك؟",
+   "image_prompt": "Sunrise over the Kaaba silhouette"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "topic": "أنس بن النضر يوم أحد",
+ "hook_caption": "إني أجد ريح الجنة",
+ "youtube_title": "قال: أنا شامم ريحة الجنة.. ورا جبل أحد!",
+ "description": "موقف أنس بن النضر رضي الله عنه يوم أحد، ووفاؤه بعهده مع الله.",
+ "tags": [
+  "أنس بن النضر",
+  "غزوة أحد",
+  "صدقوا ما عاهدوا الله",
+  "الصحابة"
+ ],
+ "sources": [
+  "صحيح البخاري (2805)",
+  "صحيح مسلم (1903)",
+  "سورة الأحزاب: 23"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "قال: والله إني شامم ريحة الجنة من ورا جبل أحد! ومحدش عرفه بعدها... غير أخته.",
+   "image_prompt": "Mount Uhud at dawn with golden light, dust over the plain"
+  },
+  {
+   "text": "غاب أنس بن النضر عن بدر، فقال: لئن أشهدني الله قتال المشركين، ليرينّ الله ما أصنع.",
+   "image_prompt": "A silhouette standing alone looking at a distant mountain, seen from behind"
+  },
+  {
+   "text": "فلما كان يوم أحد، وانكشف المسلمون...",
+   "image_prompt": "Chaos of dust on a battlefield at the foot of a mountain, no gore"
+  },
+  {
+   "text": "قال: يا سعد بن معاذ، الجنة وربّ النضر، إني أجد ريحها من دون أحد.",
+   "image_prompt": "Wind carrying golden particles of light over the mountain"
+  },
+  {
+   "text": "فقاتل حتى قُتل، فوُجد به بضعٌ وثمانون جراحة، فما عرفته إلا أخته ببنانه.",
+   "image_prompt": "A battlefield quiet at sunset, a single sword planted in the sand"
+  },
+  {
+   "text": "ونزل فيه وفي أمثاله: من المؤمنين رجالٌ صدقوا ما عاهدوا الله عليه.",
+   "image_prompt": "Light rays over Mount Uhud, reverent"
+  },
+  {
+   "text": "هو عاهد ربنا ووفّى. إنت عاهدت ربنا على إيه؟",
+   "image_prompt": "Sunrise over Medina from Mount Uhud"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "topic": "مصعب بن عمير",
+ "hook_caption": "أغنى شاب في مكة.. وكفنه!",
+ "youtube_title": "كان أغنى شاب في مكة.. ومات وكفنه ميغطيهوش",
+ "description": "قصة مصعب بن عمير رضي الله عنه: من ترف مكة إلى شهادة أحد.",
+ "tags": [
+  "مصعب بن عمير",
+  "غزوة أحد",
+  "الصحابة",
+  "الزهد"
+ ],
+ "sources": [
+  "صحيح البخاري (1276)",
+  "صحيح مسلم (940)",
+  "السيرة النبوية لابن هشام"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "كان أغنى وأشيك شاب في مكة... ولما مات، ملقوش كفن يغطيه كله.",
+   "image_prompt": "Luxurious perfumes and silk fabrics in an old Meccan house, warm golden light"
+  },
+  {
+   "text": "مصعب بن عمير، فتى مكة المدلّل، أسلم فحرمته أمه من كل شيء.",
+   "image_prompt": "A rich courtyard door closing behind a young man's silhouette walking away"
+  },
+  {
+   "text": "واختاره النبي ﷺ أول سفير للإسلام في المدينة، فأسلم على يديه كثير من أهلها.",
+   "image_prompt": "A young silhouette teaching a small circle of people under palm trees in Medina, no faces"
+  },
+  {
+   "text": "وفي يوم أحد، حمل اللواء، وقاتل حتى قُتل.",
+   "image_prompt": "A war banner planted in the sand at the foot of Mount Uhud at sunset"
+  },
+  {
+   "text": "قال خبّاب: لم نجد ما نكفّنه إلا بُردة، إذا غطّينا بها رأسه خرجت رجلاه، وإذا غطّينا رجليه خرج رأسه.",
+   "image_prompt": "A simple plain cloth on the sand beside green aromatic grass, reverent, no body visible"
+  },
+  {
+   "text": "فأمرنا النبي ﷺ أن نغطّي رأسه، ونجعل على رجليه من الإذخر.",
+   "image_prompt": "Fresh green herbs on the sand in soft light, quiet"
+  },
+  {
+   "text": "ساب كل الدنيا عشان حاجة أغلى. إنت مستعد تسيب إيه عشان ربنا؟",
+   "image_prompt": "Sunrise over Mount Uhud, peaceful"
+  }
+ ]
+}

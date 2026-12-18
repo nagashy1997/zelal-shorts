@@ -1,0 +1,47 @@
+{
+ "topic": "نسيبة بنت كعب يوم أحد",
+ "hook_caption": "امرأة تدافع عن النبي",
+ "youtube_title": "لما الكل اتشتت.. وقفت امرأة تدافع عن النبي!",
+ "description": "موقف نسيبة بنت كعب (أم عمارة) رضي الله عنها يوم أحد.",
+ "tags": [
+  "نسيبة بنت كعب",
+  "أم عمارة",
+  "غزوة أحد",
+  "الصحابيات"
+ ],
+ "sources": [
+  "الطبقات الكبرى لابن سعد",
+  "سير أعلام النبلاء للذهبي"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "يوم أحد، الصفوف اتلخبطت، وناس كتير اتشتتت... ووقفت امرأة تدافع عن النبي بنفسها!",
+   "image_prompt": "Dust and chaos at the foot of Mount Uhud, no gore, cinematic"
+  },
+  {
+   "text": "خرجت نسيبة بنت كعب يوم أحد تسقي الجرحى.",
+   "image_prompt": "A water skin and cloth bandages on a rock, battlefield in the distance"
+  },
+  {
+   "text": "فلما انكشف المسلمون، انحازت إلى النبي ﷺ تذبّ عنه.",
+   "image_prompt": "A veiled female silhouette standing firm in a cloud of dust, seen from behind"
+  },
+  {
+   "text": "فجُرحت جراحاتٍ كثيرة، منها جرحٌ عميق في عاتقها.",
+   "image_prompt": "A broken shield on the sand at sunset"
+  },
+  {
+   "text": "وكانت قد شهدت بيعة العقبة، وبعدها اليمامة.",
+   "image_prompt": "A desert hill under the stars, symbolic history"
+  },
+  {
+   "text": "ذكرها المؤرخون نموذجًا للشجاعة والوفاء.",
+   "image_prompt": "Sunlight over Mount Uhud, reverent"
+  },
+  {
+   "text": "الشجاعة مش حكر على حد. مين أشجع ست تعرفها؟ منشنها.",
+   "image_prompt": "Sunrise over Medina"
+  }
+ ]
+}

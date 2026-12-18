@@ -1,0 +1,46 @@
+{
+ "topic": "حنين الجذع",
+ "hook_caption": "جذع شجرة بكى!",
+ "youtube_title": "جذع نخلة بكى زي الطفل.. ليه؟",
+ "description": "قصة الجذع الذي حنّ إلى النبي ﷺ لما تحوّل إلى المنبر.",
+ "tags": [
+  "حنين الجذع",
+  "معجزات النبي",
+  "المسجد النبوي",
+  "السيرة النبوية"
+ ],
+ "sources": [
+  "صحيح البخاري (3583، 3584)"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "جذع نخلة ناشف... سمعه الصحابة بيبكي زي الطفل الصغير!",
+   "image_prompt": "An old palm trunk inside a simple mosque, a ray of light falling on it"
+  },
+  {
+   "text": "كان النبي ﷺ يخطب مستندًا إلى جذع نخلة في المسجد.",
+   "image_prompt": "A simple early mosque with palm-trunk pillars and a palm-frond roof"
+  },
+  {
+   "text": "فلما صُنع له المنبر، تحوّل إليه.",
+   "image_prompt": "A simple wooden pulpit of three steps in soft light"
+  },
+  {
+   "text": "فصاح الجذع وحنّ حنين الصبي، حتى سمعه أهل المسجد.",
+   "image_prompt": "The palm trunk glowing faintly, dust motes, emotional atmosphere"
+  },
+  {
+   "text": "فنزل النبي ﷺ فضمّه إليه، فجعل يئنّ أنين الصبي الذي يُسكَّت، حتى استقر.",
+   "image_prompt": "A hand resting on the palm trunk in warm light, no face"
+  },
+  {
+   "text": "وكان الحسن البصري إذا حدّث بهذا الحديث بكى وقال: الخشبة تحنّ إلى رسول الله، فأنتم أحقّ أن تشتاقوا إليه.",
+   "image_prompt": "An old mosque at dawn with lanterns"
+  },
+  {
+   "text": "جذع شجرة اشتاق له... وإحنا؟ صلّ عليه دلوقتي: اللهم صلِّ على محمد.",
+   "image_prompt": "Sunrise over the Prophet's mosque domes silhouette"
+  }
+ ]
+}

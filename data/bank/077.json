@@ -1,0 +1,47 @@
+{
+ "topic": "جعفر بن أبي طالب أمام النجاشي",
+ "hook_caption": "قرأ سورة مريم.. فبكى الملك",
+ "youtube_title": "قرأ آيات قدام ملك نصراني.. فبكى حتى ابتلّت لحيته!",
+ "description": "وقوف جعفر بن أبي طالب أمام النجاشي في الحبشة وقراءته من سورة مريم.",
+ "tags": [
+  "جعفر بن أبي طالب",
+  "النجاشي",
+  "الهجرة إلى الحبشة",
+  "الصحابة"
+ ],
+ "sources": [
+  "مسند أحمد (حديث أم سلمة)، وصححه أهل العلم",
+  "السيرة النبوية لابن هشام"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "قريش بعتت هدايا للملك عشان يسلّمهم المسلمين... فقام شاب، وقرأ آيات، فبكى الملك!",
+   "image_prompt": "A grand Abyssinian royal court with a throne and rich fabrics, golden light"
+  },
+  {
+   "text": "هاجر المسلمون إلى الحبشة، فأرسلت قريش عمرو بن العاص بهدايا للنجاشي.",
+   "image_prompt": "Ships on the Red Sea at dawn, caravans with gifts"
+  },
+  {
+   "text": "فسأل النجاشي: ما هذا الدين الذي فارقتم فيه قومكم؟",
+   "image_prompt": "A royal hall with columns, silhouettes standing before a throne, no faces"
+  },
+  {
+   "text": "فقال جعفر: كنا قومًا أهل جاهلية... حتى بعث الله إلينا رسولًا منّا.",
+   "image_prompt": "A single silhouette speaking with calm confidence, light behind him"
+  },
+  {
+   "text": "وقرأ عليه صدرًا من سورة مريم. فبكى النجاشي حتى أخضل لحيته، وبكى أساقفته.",
+   "image_prompt": "Candles and old scrolls in a royal hall, emotional warm light"
+  },
+  {
+   "text": "فقال: إن هذا والذي جاء به عيسى ليخرج من مشكاةٍ واحدة. ورفض أن يسلّمهم.",
+   "image_prompt": "A lantern lighting the hall, symbolic of one source of light"
+  },
+  {
+   "text": "الصدق والهدوء بيوصلوا للقلوب. إنت بتعرّف الناس بدينك إزاي؟",
+   "image_prompt": "Sunrise over the Ethiopian highlands"
+  }
+ ]
+}

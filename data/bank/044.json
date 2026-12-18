@@ -1,0 +1,47 @@
+{
+ "topic": "موسى والخضر",
+ "hook_caption": "ثلاث حوادث غريبة",
+ "youtube_title": "خرق السفينة وقتل الغلام وبنى الجدار.. ليه؟",
+ "description": "رحلة موسى عليه السلام مع الخضر، والحكمة الخفية وراء ثلاث حوادث غريبة.",
+ "tags": [
+  "موسى والخضر",
+  "سورة الكهف",
+  "الحكمة",
+  "قصص القرآن"
+ ],
+ "sources": [
+  "سورة الكهف: 60-82",
+  "صحيح البخاري (122)"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "نبي عظيم، خرج يتعلم من رجل... فشاف ٣ حاجات مش منطقية خالص! بس وراها حكمة.",
+   "image_prompt": "A rocky seashore where two seas meet at dawn, mist, mysterious atmosphere"
+  },
+  {
+   "text": "قال له الخضر: إنك لن تستطيع معي صبرًا. قال: ستجدني إن شاء الله صابرًا.",
+   "image_prompt": "Two distant silhouettes walking along a coastline seen from far behind"
+  },
+  {
+   "text": "ركبا سفينة، فخرقها. فقال موسى: أخرقتها لتغرق أهلها؟",
+   "image_prompt": "An old wooden boat with a hole in its side resting on the water, cinematic"
+  },
+  {
+   "text": "ثم قتل غلامًا، ثم أقام جدارًا يريد أن ينقضّ في قرية أبَوا أن يضيّفوهما.",
+   "image_prompt": "An old crumbling stone wall in an ancient village at dusk being restored, no faces"
+  },
+  {
+   "text": "ثم كشف السر: السفينة لمساكين، ووراءهم ملك يأخذ كل سفينة غصبًا. والغلام كان سيرهق أبويه المؤمنين طغيانًا وكفرًا.",
+   "image_prompt": "A fleet of a tyrant king's ships on the horizon, a small damaged boat hidden in a cove"
+  },
+  {
+   "text": "والجدار كان تحته كنز ليتيمين، وكان أبوهما صالحًا.",
+   "image_prompt": "A hidden treasure chest buried under an old stone wall, soft golden light"
+  },
+  {
+   "text": "اللي بيحصلك ومش فاهمه، ممكن يكون رحمة مستخبية. افتكر موقف فهمت حكمته بعدين.",
+   "image_prompt": "Sunlight breaking through clouds over the meeting of two seas"
+  }
+ ]
+}

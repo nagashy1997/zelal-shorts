@@ -1,0 +1,48 @@
+{
+ "topic": "سجود الملائكة لآدم ورفض إبليس",
+ "hook_caption": "سجدوا كلهم.. إلا واحد",
+ "youtube_title": "رفض سجدة واحدة.. فخسر كل شيء",
+ "description": "قصة أمر الله للملائكة بالسجود لآدم، وكيف أهلك الكِبرُ إبليس.",
+ "tags": [
+  "آدم عليه السلام",
+  "إبليس",
+  "الكبر",
+  "قصص الأنبياء"
+ ],
+ "sources": [
+  "سورة البقرة: 34",
+  "سورة الأعراف: 11-18",
+  "سورة ص: 71-85"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "أمرٌ واحد من الله... سجدوا كلهم. إلا واحد. ورفضه ده غيّر تاريخ البشرية كله.",
+   "image_prompt": "A vast cosmic hall of pure light with countless beams bowing downward, one dark shadow standing upright apart, epic symbolic, no figures"
+  },
+  {
+   "text": "خلق الله آدم من طين، ونفخ فيه من روحه، وأمر الملائكة: اسجدوا لآدم.",
+   "image_prompt": "Golden light descending onto red clay earth in a primordial landscape, mist and rays, symbolic creation, no human figure"
+  },
+  {
+   "text": "فسجد الملائكة كلهم أجمعون، إلا إبليس، أبى واستكبر.",
+   "image_prompt": "Rows of radiant light beams bowing, a single dark smoky silhouette refusing to bow, dramatic contrast"
+  },
+  {
+   "text": "قال الله له: ما منعك أن تسجد إذ أمرتك؟ قال: أنا خيرٌ منه، خلقتني من نار وخلقته من طين.",
+   "image_prompt": "Fire and clay side by side, flames rising arrogantly over a humble mound of earth, dark dramatic lighting"
+  },
+  {
+   "text": "فطُرد من رحمة الله، وتوعّد أن يغوي بني آدم إلى يوم القيامة.",
+   "image_prompt": "A dark figure of smoke falling away from a bright gate of light into darkness, ominous"
+  },
+  {
+   "text": "السبب؟ كلمة واحدة في قلبه: أنا خيرٌ منه. الكِبر.",
+   "image_prompt": "A cracked mirror reflecting flames, dark background, symbolic"
+  },
+  {
+   "text": "إبليس خسر كل حاجة بالكِبر. فاسأل نفسك: فيه حد بتشوف نفسك أحسن منه؟",
+   "image_prompt": "A humble path of footprints in the sand leading toward a gentle dawn light"
+  }
+ ]
+}

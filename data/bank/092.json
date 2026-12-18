@@ -1,0 +1,47 @@
+{
+ "topic": "أبو بكر ومسطح",
+ "hook_caption": "ألا تحبون أن يغفر الله لكم؟",
+ "youtube_title": "حلف مايصرفش على قريبه اللي أذاه.. فنزلت آية!",
+ "description": "سبب نزول قوله تعالى: ولا يأتل أولو الفضل منكم، في أبي بكر ومسطح بن أثاثة.",
+ "tags": [
+  "أبو بكر الصديق",
+  "العفو",
+  "سورة النور",
+  "أسباب النزول"
+ ],
+ "sources": [
+  "صحيح البخاري (4750)",
+  "سورة النور: 22"
+ ],
+ "category": "occasions",
+ "scenes": [
+  {
+   "text": "قريبه اللي كان بيصرف عليه... اتكلم في شرف بنته! فحلف يقطع عنه. ونزلت آية.",
+   "image_prompt": "An old Medina house with a lamp, quiet tension"
+  },
+  {
+   "text": "كان أبو بكر ينفق على مسطح بن أثاثة لقرابته وفقره.",
+   "image_prompt": "Bags of food and coins given at a humble doorway, no faces"
+  },
+  {
+   "text": "فلما خاض مسطح في حديث الإفك، حلف أبو بكر لا ينفق عليه شيئًا.",
+   "image_prompt": "A closed door and a basket left unopened, melancholy"
+  },
+  {
+   "text": "فنزلت: ولا يأتل أولو الفضل منكم والسعة أن يؤتوا أولي القربى... وليعفوا وليصفحوا.",
+   "image_prompt": "A brilliant beam of light through the window"
+  },
+  {
+   "text": "ألا تحبون أن يغفر الله لكم؟",
+   "image_prompt": "A soft golden glow filling an empty room"
+  },
+  {
+   "text": "قال أبو بكر: بلى والله، إني أحب أن يغفر الله لي. فرجع إلى نفقته.",
+   "image_prompt": "A door opening with warm light, generosity"
+  },
+  {
+   "text": "عايز ربنا يغفرلك؟ اغفر انت الأول. مين محتاج تسامحه؟",
+   "image_prompt": "Sunrise over Medina palm groves"
+  }
+ ]
+}

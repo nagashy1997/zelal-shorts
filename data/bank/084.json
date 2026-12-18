@@ -1,0 +1,47 @@
+{
+ "topic": "أسماء ذات النطاقين",
+ "hook_caption": "شقّت نطاقها نصين",
+ "youtube_title": "بنت شابة.. شايلة أكل الهجرة لجبل ثور!",
+ "description": "دور أسماء بنت أبي بكر رضي الله عنهما في الهجرة، ولماذا سُمّيت ذات النطاقين.",
+ "tags": [
+  "أسماء بنت أبي بكر",
+  "ذات النطاقين",
+  "الهجرة النبوية",
+  "الصحابيات"
+ ],
+ "sources": [
+  "صحيح البخاري (2979، 3905)",
+  "السيرة النبوية لابن هشام"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "بنت شابة، بتطلع جبل في الضلمة، شايلة أكل لأهم اتنين مطلوبين في مكة!",
+   "image_prompt": "A rocky mountain path at night under the stars near Mecca"
+  },
+  {
+   "text": "لما خرج النبي ﷺ وأبو بكر إلى غار ثور، كانت أسماء تأتيهما بالطعام.",
+   "image_prompt": "The entrance of a small mountain cave in moonlight"
+  },
+  {
+   "text": "قالت: صنعت سُفرتهما، فلم نجد ما نربطها به.",
+   "image_prompt": "A small bundle of food and a water skin on a rock, lantern light"
+  },
+  {
+   "text": "فشقّت نطاقها نصفين، فربطت بنصفه السفرة، وبالآخر السقاء. فسُمّيت ذات النطاقين.",
+   "image_prompt": "A strip of fabric tying a cloth bundle, close-up, warm light, no face"
+  },
+  {
+   "text": "وجاءها أبو جهل يسأل عن أبيها، فأبت أن تخبره، فلطمها.",
+   "image_prompt": "Dark silhouettes at a doorway at night, tense, no faces"
+  },
+  {
+   "text": "وثبتت... وعاشت حتى قاربت المائة، لم يسقط لها سنّ.",
+   "image_prompt": "An old Meccan house at sunrise, timeless"
+  },
+  {
+   "text": "الشجاعة مالهاش سن. إنت بتساعد في الخير بإيه؟",
+   "image_prompt": "Sunrise over the mountains of Mecca"
+  }
+ ]
+}

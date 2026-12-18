@@ -1,0 +1,47 @@
+{
+ "topic": "شعيب عليه السلام وقومه",
+ "hook_caption": "لا تنقصوا المكيال",
+ "youtube_title": "قوم كانوا بيغشّوا في الميزان.. فماذا حدث لهم؟",
+ "description": "دعوة شعيب عليه السلام لقوم مدين بالعدل في الميزان، وعاقبة الإعراض.",
+ "tags": [
+  "شعيب عليه السلام",
+  "مدين",
+  "الأمانة",
+  "قصص الأنبياء"
+ ],
+ "sources": [
+  "سورة هود: 84-95",
+  "سورة الأعراف: 85-93"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "قوم ذنبهم الكبير... الغش في الميزان! وشوف رد فعلهم على النصيحة.",
+   "image_prompt": "An ancient bustling desert market with scales and goods, seen from above, golden light"
+  },
+  {
+   "text": "قال شعيب: يا قوم أوفوا المكيال والميزان بالقسط، ولا تبخسوا الناس أشياءهم.",
+   "image_prompt": "An ancient brass balance scale on a market stall, close-up"
+  },
+  {
+   "text": "قالوا: يا شعيب أصلاتك تأمرك أن نترك ما يعبد آباؤنا، أو أن نفعل في أموالنا ما نشاء؟",
+   "image_prompt": "Merchants' silhouettes arguing in a crowded market, dramatic light"
+  },
+  {
+   "text": "قال: إن أريد إلا الإصلاح ما استطعت، وما توفيقي إلا بالله.",
+   "image_prompt": "A lone silhouette in a quiet street at sunset, seen from behind"
+  },
+  {
+   "text": "فلما أعرضوا، أخذتهم الصيحة، فأصبحوا في ديارهم جاثمين.",
+   "image_prompt": "An empty abandoned market at dawn, dust in the air, silent"
+  },
+  {
+   "text": "الأمانة في الشغل والبيع... عبادة. إن أريد إلا الإصلاح ما استطعت.",
+   "image_prompt": "A balanced scale in soft morning light, symbolic"
+  },
+  {
+   "text": "إنت أمين في شغلك؟ اكتب: وما توفيقي إلا بالله.",
+   "image_prompt": "A peaceful market at sunrise, honest trade atmosphere"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "topic": "حديث الإفك وبراءة عائشة",
+ "hook_caption": "البراءة من فوق سبع سماوات",
+ "youtube_title": "شهر كامل من الكلام والاتهام.. ونزلت براءتها في القرآن!",
+ "description": "قصة الإفك وصبر أم المؤمنين عائشة رضي الله عنها حتى نزلت براءتها في سورة النور.",
+ "tags": [
+  "عائشة رضي الله عنها",
+  "حديث الإفك",
+  "سورة النور",
+  "أمهات المؤمنين"
+ ],
+ "sources": [
+  "صحيح البخاري (4750)",
+  "صحيح مسلم (2770)",
+  "سورة النور: 11-20"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "شهر كامل، المدينة كلها بتتكلم في شرفها... وهي بريئة. لحد ما نزل الحكم من السما!",
+   "image_prompt": "A quiet Medina at night, whispers carried by the wind, shadows of houses"
+  },
+  {
+   "text": "في رجوع من غزوة، تأخرت عائشة تبحث عن عقدٍ لها، فرحل الجيش.",
+   "image_prompt": "A desert camp being abandoned at night, a lost necklace on the sand"
+  },
+  {
+   "text": "فجاء صفوان بن المعطّل، فأناخ لها راحلته، فقاد بها حتى لحق بالجيش. فتكلّم أهل الإفك.",
+   "image_prompt": "A camel walking across the desert at dawn led by a silhouette, far away"
+  },
+  {
+   "text": "مرضت، وبكت حتى قالت: لا يرقأ لي دمع.",
+   "image_prompt": "A lamp beside a window at night, rain on the glass, sorrowful"
+  },
+  {
+   "text": "قالت: والله ما أجد لي ولكم مثلًا إلا قول أبي يوسف: فصبرٌ جميل، والله المستعان.",
+   "image_prompt": "Hands folded in prayer in shadow, no face"
+  },
+  {
+   "text": "فأنزل الله براءتها في عشر آيات من سورة النور، تُتلى إلى يوم القيامة.",
+   "image_prompt": "Brilliant light breaking through dark clouds over Medina"
+  },
+  {
+   "text": "الكلام في الأعراض ذنب عظيم. قبل ما تنقل خبر... اسأل نفسك: أنا متأكد؟",
+   "image_prompt": "A peaceful sunrise over the city"
+  }
+ ]
+}

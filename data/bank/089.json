@@ -1,0 +1,47 @@
+{
+ "topic": "أصحاب السبت",
+ "hook_caption": "حيلة على أمر الله",
+ "youtube_title": "تحايلوا على أمر الله.. فكانت العقوبة صادمة",
+ "description": "قصة القرية التي كانت حاضرة البحر، وتحايلها على تحريم الصيد يوم السبت.",
+ "tags": [
+  "أصحاب السبت",
+  "بني إسرائيل",
+  "التحايل",
+  "قصص القرآن"
+ ],
+ "sources": [
+  "سورة الأعراف: 163-166",
+  "سورة البقرة: 65"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "قرية على البحر، اتمنعوا من الصيد يوم واحد... فعملوا حيلة. والعقوبة كانت صادمة!",
+   "image_prompt": "An ancient fishing village by the sea at sunset, boats on the shore"
+  },
+  {
+   "text": "إذ تأتيهم حيتانهم يوم سبتهم شُرّعًا، ويوم لا يسبتون لا تأتيهم.",
+   "image_prompt": "Schools of fish crowding near the shore surface, glittering water"
+  },
+  {
+   "text": "فنصبوا الشباك يوم الجمعة، وأخذوا السمك يوم الأحد.",
+   "image_prompt": "Fishing nets set in the water at dusk, silhouettes in the distance"
+  },
+  {
+   "text": "فانقسم أهل القرية: قوم يصطادون، وقوم ينهون، وقوم يسكتون: لم تعظون قومًا الله مهلكهم؟",
+   "image_prompt": "Three groups of distant silhouettes on a beach at dusk, symbolic"
+  },
+  {
+   "text": "قالوا: معذرةً إلى ربكم، ولعلهم يتقون.",
+   "image_prompt": "A lone silhouette pointing toward the sky on a rocky shore"
+  },
+  {
+   "text": "فأنجى الله الذين ينهون عن السوء، وأخذ الظالمين بعذابٍ بئيس.",
+   "image_prompt": "A stormy dark sea swallowing an empty village at night"
+  },
+  {
+   "text": "الحيلة على الحرام مش شطارة. وانت... من اللي بينصحوا ولا اللي بيسكتوا؟",
+   "image_prompt": "Calm sunrise over the sea, peaceful"
+  }
+ ]
+}

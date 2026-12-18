@@ -1,0 +1,48 @@
+{
+ "topic": "بدء الوحي في غار حراء",
+ "hook_caption": "ما أنا بقارئ",
+ "youtube_title": "في غار مظلم.. سمع كلمة غيّرت العالم",
+ "description": "بداية نزول الوحي على النبي ﷺ في غار حراء كما روت السيدة عائشة رضي الله عنها.",
+ "tags": [
+  "بدء الوحي",
+  "غار حراء",
+  "السيرة النبوية",
+  "اقرأ"
+ ],
+ "sources": [
+  "صحيح البخاري (3)",
+  "صحيح مسلم (160)",
+  "سورة العلق: 1-5"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "في غار صغير فوق جبل، في ليلة هادية... نزلت أول كلمة من القرآن: اقرأ.",
+   "image_prompt": "A small cave high on a rocky mountain above Mecca at night, stars and a soft glow inside"
+  },
+  {
+   "text": "كان النبي ﷺ يخلو في غار حراء، يتعبّد الليالي ذوات العدد.",
+   "image_prompt": "Inside a narrow cave looking out over a sleeping valley under the moon, no people"
+  },
+  {
+   "text": "فجاءه المَلَك فقال: اقرأ. قال: ما أنا بقارئ.",
+   "image_prompt": "A blinding beam of light filling a dark cave, symbolic, no figures"
+  },
+  {
+   "text": "فغطّه حتى بلغ منه الجهد، ثلاث مرات، ثم قال: اقرأ باسم ربك الذي خلق.",
+   "image_prompt": "Light spreading across the mountains of Mecca at night, awe"
+  },
+  {
+   "text": "فرجع بها يرجف فؤاده، فدخل على خديجة فقال: زمّلوني، زمّلوني.",
+   "image_prompt": "A path descending a mountain at dawn toward a quiet town, a lone lamp in a window"
+  },
+  {
+   "text": "ومن هنا بدأت الرسالة اللي وصلت لمليارات البشر.",
+   "image_prompt": "A breathtaking sunrise over Mecca's mountains, rays spreading across the valley"
+  },
+  {
+   "text": "أول أمر في القرآن كان: اقرأ. إمتى آخر مرة قرأت فيه؟ اكتب آخر آية قرأتها.",
+   "image_prompt": "An open book on a wooden stand by the window at sunrise, no readable text"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "topic": "إبراهيم عليه السلام في النار",
+ "hook_caption": "يا نار كوني بردًا",
+ "youtube_title": "ألقوه في النار.. فحدث ما لم يتوقعه أحد",
+ "description": "قصة إلقاء إبراهيم عليه السلام في النار، وقول الله: يا نار كوني بردًا وسلامًا على إبراهيم.",
+ "tags": [
+  "إبراهيم عليه السلام",
+  "يا نار كوني بردا",
+  "قصص الأنبياء"
+ ],
+ "sources": [
+  "سورة الأنبياء: 51-70",
+  "صحيح البخاري (4563): حسبنا الله ونعم الوكيل"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "نارٌ ضخمة، أوقدوها أيامًا. وألقوا فيها رجلًا واحدًا... فخرج سالمًا!",
+   "image_prompt": "A gigantic bonfire blazing in an ancient city square at night, flames reaching the sky, crowds tiny in the distance"
+  },
+  {
+   "text": "إبراهيم عليه السلام دعا قومه لترك عبادة الأصنام، فأبوا.",
+   "image_prompt": "Rows of stone idols in a dim ancient temple lit by torches, ominous"
+  },
+  {
+   "text": "قالوا: حرّقوه وانصروا آلهتكم.",
+   "image_prompt": "Men's silhouettes piling firewood in a huge heap at dusk, seen from far away"
+  },
+  {
+   "text": "وكانت كلمته وهو يُلقى في النار: حسبنا الله ونعم الوكيل.",
+   "image_prompt": "A catapult silhouette against roaring flames, sparks flying into a starry sky"
+  },
+  {
+   "text": "فقال الله تعالى: يا نار كوني بردًا وسلامًا على إبراهيم.",
+   "image_prompt": "Inside a ring of fire a cool calm circle of soft blue light and green grass, magical, symbolic"
+  },
+  {
+   "text": "وأرادوا به كيدًا، فجعلناهم الأخسرين.",
+   "image_prompt": "The fire dying into embers at dawn, smoke rising, an empty square"
+  },
+  {
+   "text": "لما الدنيا كلها تتقفل... قولها بيقين: حسبنا الله ونعم الوكيل. واكتبها في التعليقات.",
+   "image_prompt": "Golden sunrise over an ancient city, peaceful and hopeful"
+  }
+ ]
+}

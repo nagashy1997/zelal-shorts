@@ -1,0 +1,45 @@
+{
+ "topic": "سلمان الفارسي يبحث عن الحق",
+ "hook_caption": "رحلة من فارس للمدينة",
+ "youtube_title": "سافر من فارس لحد المدينة.. يدوّر على الحقيقة!",
+ "description": "رحلة سلمان الفارسي رضي الله عنه في طلب الحق حتى لقي النبي ﷺ.",
+ "tags": [
+  "سلمان الفارسي",
+  "البحث عن الحق",
+  "الصحابة"
+ ],
+ "sources": [
+  "مسند أحمد (حديث سلمان الطويل)، وحسّنه الألباني"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "كان بيحرس النار اللي قومه بيعبدوها... وساب كل حاجة، وسافر سنين، يدوّر على الحق!",
+   "image_prompt": "An ancient Persian fire temple with a sacred flame burning in the darkness"
+  },
+  {
+   "text": "سلمان كان ابن دهقان من فارس، فمرّ بكنيسة فأعجبه دينهم.",
+   "image_prompt": "A young silhouette leaving a grand Persian estate at dawn, seen from behind"
+  },
+  {
+   "text": "تنقّل بين الرهبان في الشام والموصل وعمورية، وآخرهم قال: أظلّك زمان نبي، يخرج بأرضٍ بين حرّتين بها نخل.",
+   "image_prompt": "Old stone monasteries in mountains with candles, a long journey"
+  },
+  {
+   "text": "فغُدر به، وبيع عبدًا، حتى وصل إلى المدينة، فعرف النخل والحرّتين.",
+   "image_prompt": "A caravan arriving at a city of palm groves between black volcanic fields"
+  },
+  {
+   "text": "فاختبر العلامات: لا يأكل الصدقة، ويقبل الهدية، وبين كتفيه خاتم النبوة. فأسلم.",
+   "image_prompt": "A basket of dates offered on a palm leaf mat in warm light, no faces"
+  },
+  {
+   "text": "وأعانه النبي ﷺ والصحابة حتى عتق، وقال: سلمان منّا آل البيت.",
+   "image_prompt": "A palm grove where many hands plant young palm trees, golden light"
+  },
+  {
+   "text": "الحق يستاهل الرحلة. إنت بتدوّر عليه، ولا مستنيه يجيلك؟",
+   "image_prompt": "A long road from mountains toward palm trees at sunrise"
+  }
+ ]
+}

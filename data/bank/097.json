@@ -1,0 +1,48 @@
+{
+ "topic": "هود عليه السلام وقوم عاد",
+ "hook_caption": "ريح صرصر عاتية",
+ "youtube_title": "قوم قالوا: من أشد منا قوة؟ فجاءتهم الريح",
+ "description": "قصة قوم عاد وتكبّرهم، والريح التي أهلكتهم.",
+ "tags": [
+  "هود عليه السلام",
+  "عاد",
+  "إرم",
+  "قصص الأنبياء"
+ ],
+ "sources": [
+  "سورة الأحقاف: 21-25",
+  "سورة الحاقة: 6-8",
+  "سورة فصلت: 15-16"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "قالوا: من أشد منا قوة؟! شافوا سحابة وفرحوا... وكانت هي العذاب.",
+   "image_prompt": "A giant ancient city of tall stone columns in the desert, epic, Iram"
+  },
+  {
+   "text": "عاد قوم أعطاهم الله قوةً وأجسامًا عظيمة، فاستكبروا في الأرض.",
+   "image_prompt": "Massive stone pillars and towers under a blazing sun, grand scale"
+  },
+  {
+   "text": "دعاهم هود: يا قوم اعبدوا الله ما لكم من إله غيره.",
+   "image_prompt": "A lone silhouette standing before a crowd in a vast stone city"
+  },
+  {
+   "text": "فلما رأوه عارضًا مستقبل أوديتهم، قالوا: هذا عارضٌ ممطرنا.",
+   "image_prompt": "A huge dark cloud approaching across the desert, crowds watching from afar"
+  },
+  {
+   "text": "بل هو ما استعجلتم به، ريحٌ فيها عذابٌ أليم.",
+   "image_prompt": "A violent sandstorm swallowing a city of columns, apocalyptic"
+  },
+  {
+   "text": "سخّرها عليهم سبع ليالٍ وثمانية أيام حسومًا، فترى القوم فيها صرعى كأنهم أعجاز نخلٍ خاوية.",
+   "image_prompt": "Fallen palm trunks scattered across the sand after a storm, desolate"
+  },
+  {
+   "text": "القوة اللي من غير تواضع... نهايتها معروفة. اكتب: لا قوة إلا بالله.",
+   "image_prompt": "A calm desert at dawn with ancient ruins half-buried"
+  }
+ ]
+}

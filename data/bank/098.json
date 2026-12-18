@@ -1,0 +1,47 @@
+{
+ "topic": "زيد بن حارثة يختار النبي",
+ "hook_caption": "اختار النبي على أبوه!",
+ "youtube_title": "أبوه جاله يحرّره.. فاختار يفضل!",
+ "description": "قصة زيد بن حارثة حين خيّره النبي ﷺ بين البقاء معه أو الرجوع مع أبيه، وهو الصحابي الوحيد المذكور باسمه في القرآن.",
+ "tags": [
+  "زيد بن حارثة",
+  "الحب في الله",
+  "الصحابة"
+ ],
+ "sources": [
+  "سنن الترمذي (3815)",
+  "السيرة النبوية لابن هشام",
+  "سورة الأحزاب: 37"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "أبوه دوّر عليه سنين، ولما لقاه، قال: تعال معايا. فرفض! تفتكر ليه؟",
+   "image_prompt": "A desert road with a father's silhouette searching at dusk"
+  },
+  {
+   "text": "خُطف زيد صغيرًا، وبيع في سوق عكاظ، فوهبته خديجة للنبي ﷺ.",
+   "image_prompt": "An ancient bustling desert market with tents, no faces"
+  },
+  {
+   "text": "فجاء أبوه وعمّه إلى مكة، يطلبان فداءه.",
+   "image_prompt": "Two travelers' silhouettes arriving in Mecca at dusk"
+  },
+  {
+   "text": "فخيّره النبي ﷺ: إن شئت فأقم عندي، وإن شئت فانطلق مع أبيك.",
+   "image_prompt": "Two paths diverging in the desert at golden hour"
+  },
+  {
+   "text": "فقال: ما أنا بالذي أختار عليك أحدًا.",
+   "image_prompt": "A silhouette stepping onto one path toward a warm light"
+  },
+  {
+   "text": "وهو الصحابي الوحيد الذي ذُكر اسمه في القرآن: فلما قضى زيدٌ منها وطرًا.",
+   "image_prompt": "An open manuscript with a single beam of light, no readable text"
+  },
+  {
+   "text": "أحيانًا الحب الحقيقي... هو اللي بتختاره. إنت بتختار مين؟",
+   "image_prompt": "Sunrise over the hills of Mecca"
+  }
+ ]
+}

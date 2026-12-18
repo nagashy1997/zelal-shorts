@@ -1,0 +1,46 @@
+{
+ "topic": "صاحب الجنتين",
+ "hook_caption": "ما أظن أن تبيد هذه أبدًا",
+ "youtube_title": "قال: جنتي مش هتخلص أبدًا.. فأصبح يقلّب كفيه",
+ "description": "قصة صاحب الجنتين في سورة الكهف، والمؤمن الذي نصحه.",
+ "tags": [
+  "صاحب الجنتين",
+  "سورة الكهف",
+  "الغرور",
+  "قصص القرآن"
+ ],
+ "sources": [
+  "سورة الكهف: 32-44"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "كان عنده جنتين وفلوس وناس... وقال: مستحيل ده يخلص! وفي ليلة، خلص كل حاجة.",
+   "image_prompt": "Two magnificent gardens of vines and palm trees with a river flowing between them, golden light"
+  },
+  {
+   "text": "جعلنا لأحدهما جنتين من أعناب، وحففناهما بنخل، وجعلنا بينهما زرعًا.",
+   "image_prompt": "Lush vineyards framed by tall palm trees, a stream glittering, paradise-like"
+  },
+  {
+   "text": "قال لصاحبه: أنا أكثر منك مالًا وأعزّ نفرًا.",
+   "image_prompt": "Two silhouettes walking in a garden, one with arrogant posture, seen from far"
+  },
+  {
+   "text": "ودخل جنته وهو ظالم لنفسه، قال: ما أظن أن تبيد هذه أبدًا.",
+   "image_prompt": "A tall gate opening into a luxurious garden at sunset"
+  },
+  {
+   "text": "قال صاحبه: ولولا إذ دخلت جنتك قلت: ما شاء الله، لا قوة إلا بالله.",
+   "image_prompt": "A humble silhouette with a raised finger toward the sky, gentle light"
+  },
+  {
+   "text": "وأُحيط بثمره، فأصبح يقلّب كفّيه على ما أنفق فيها، وهي خاوية على عروشها.",
+   "image_prompt": "Collapsed vine trellises and a ruined garden under grey skies, desolate"
+  },
+  {
+   "text": "لما تشوف نعمة عندك، قول: ما شاء الله، لا قوة إلا بالله. اكتبها دلوقتي.",
+   "image_prompt": "A healthy garden at sunrise with soft light"
+  }
+ ]
+}

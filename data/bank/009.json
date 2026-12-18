@@ -1,0 +1,46 @@
+{
+ "topic": "جريج العابد والرضيع الذي تكلم",
+ "hook_caption": "رضيع نطق وبرّأه!",
+ "scenes": [
+  {
+   "text": "رضيعٌ... نطق في المهد، وبرّأ رجلًا صالحًا من تهمةٍ عظيمة!",
+   "image_prompt": "An ancient stone hermitage tower on a hill at dusk, a crowd of tiny silhouettes gathering below with torches"
+  },
+  {
+   "text": "جُريج كان عابدًا من بني إسرائيل، اتخذ صومعة يتعبّد فيها.",
+   "image_prompt": "Inside a simple stone hermitage, an oil lamp and a prayer mat, light through a small window, no people"
+  },
+  {
+   "text": "جاءته أمه تناديه وهو يصلي، فقال: يا ربّ، أمي وصلاتي؟ فأقبل على صلاته. وتكرر ذلك ثلاثة أيام.",
+   "image_prompt": "An elderly woman's silhouette seen from behind standing at the foot of a stone tower, calling up toward a lit window"
+  },
+  {
+   "text": "فقالت: اللهم لا تُمته حتى ينظر إلى وجوه المومسات.",
+   "image_prompt": "A woman's silhouette walking away down a dusty path at sunset, seen from behind, melancholic"
+  },
+  {
+   "text": "فاتُّهم ظلمًا بطفل، فجاء الناس وهدموا صومعته وضربوه.",
+   "image_prompt": "A collapsed stone tower with dust rising, scattered stones, torches in the background, dramatic"
+  },
+  {
+   "text": "فصلّى، ثم أتى الغلام، فقال: يا غلام، من أبوك؟ قال: فلانٌ الراعي.",
+   "image_prompt": "A small swaddled baby seen from behind lying in a basket, golden divine light falling on it, a crowd of distant silhouettes"
+  },
+  {
+   "text": "فأرادوا أن يبنوا صومعته من ذهب، فقال: لا، أعيدوها من طين كما كانت. دعوة الأم مستجابة، وبراءة الصادق جاية ولو بعد حين.",
+   "image_prompt": "A rebuilt humble mud-brick hermitage at sunrise, peaceful golden light, no people"
+  }
+ ],
+ "youtube_title": "رضيع تكلم في المهد ليبرئ رجلًا صالحًا",
+ "description": "قصة جريج العابد كما رواها النبي ﷺ: دعوة أمه، وتهمته الظالمة، وكيف برّأه الله بكلام رضيع.",
+ "tags": [
+  "جريج العابد",
+  "بر الوالدين",
+  "من تكلم في المهد",
+  "أحاديث نبوية"
+ ],
+ "sources": [
+  "صحيح البخاري (3436)",
+  "صحيح مسلم (2550)"
+ ]
+}

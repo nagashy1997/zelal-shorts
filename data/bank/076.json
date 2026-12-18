@@ -1,0 +1,47 @@
+{
+ "topic": "أصحاب الأخدود والغلام",
+ "hook_caption": "غلام هزم ملكًا",
+ "youtube_title": "ملك عجز يقتل غلام.. حتى قاله الغلام إزاي!",
+ "description": "قصة الغلام والملك وأصحاب الأخدود كما رواها النبي ﷺ ونزلت فيها سورة البروج.",
+ "tags": [
+  "أصحاب الأخدود",
+  "سورة البروج",
+  "الغلام والملك",
+  "قصص إسلامية"
+ ],
+ "sources": [
+  "صحيح مسلم (3005)",
+  "سورة البروج: 4-10"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "ملك جبّار حاول يقتل غلام أكتر من مرة وفشل... لحد ما الغلام نفسه قاله الطريقة!",
+   "image_prompt": "A dark ancient royal palace on a hill under a stormy sky, torches"
+  },
+  {
+   "text": "كان للملك ساحر، فلما كبر طلب غلامًا يعلّمه، فكان الغلام يمرّ على راهب فيتعلم منه التوحيد.",
+   "image_prompt": "A small boy's silhouette walking between a dark tower and a humble hermitage on a path, seen from behind"
+  },
+  {
+   "text": "أراد الملك قتله: ألقوه من جبل، وأغرقوه في البحر، فنجّاه الله كل مرة.",
+   "image_prompt": "A steep mountain cliff and a stormy sea, dramatic, no faces"
+  },
+  {
+   "text": "قال الغلام للملك: إنك لست بقاتلي حتى تجمع الناس، وتقول: بسم الله رب الغلام، ثم ترميني.",
+   "image_prompt": "A huge crowd of distant silhouettes gathered in a plain, a single arrow in the air"
+  },
+  {
+   "text": "ففعل، فمات الغلام. فقال الناس: آمنّا برب الغلام!",
+   "image_prompt": "Thousands of tiny silhouettes raising their hands, golden light breaking through clouds"
+  },
+  {
+   "text": "فحفر الملك الأخاديد، وأضرم فيها النيران، ومن لم يرجع عن دينه أُلقي فيها. وثبتوا.",
+   "image_prompt": "Long trenches of fire in the desert at night, smoke rising, ominous wide shot"
+  },
+  {
+   "text": "الغلام ضحّى بنفسه عشان الناس تؤمن. قُتل أصحاب الأخدود... وبقيت حكاية الغلام تتقري في القرآن. إيه اللي يستاهل تضحي عشانه؟",
+   "image_prompt": "Dawn over a quiet desert with faint smoke dissipating, hopeful"
+  }
+ ]
+}

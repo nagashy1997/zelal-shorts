@@ -1,0 +1,46 @@
+{
+ "topic": "ساقا عبد الله بن مسعود",
+ "hook_caption": "أثقل من جبل أحد",
+ "youtube_title": "ضحكوا على رجليه الرفيعة.. فقال النبي جملة عجيبة!",
+ "description": "حديث ساقي ابن مسعود رضي الله عنه: لهما أثقل في الميزان من أحد.",
+ "tags": [
+  "عبد الله بن مسعود",
+  "الميزان",
+  "التنمر",
+  "الصحابة"
+ ],
+ "sources": [
+  "مسند أحمد (3991)، وصححه الألباني"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "الصحابة ضحكوا على رجليه الرفيعة... فقال النبي جملة خلّت الكل يسكت!",
+   "image_prompt": "A thin tall palm tree beside a massive mountain, symbolic"
+  },
+  {
+   "text": "كان عبد الله بن مسعود يجتني سواكًا من الأراك، وكان دقيق الساقين.",
+   "image_prompt": "Arak trees in the desert with slender branches, golden light"
+  },
+  {
+   "text": "فجعلت الريح تكفؤه، فضحك القوم منه.",
+   "image_prompt": "Wind blowing through desert shrubs, dust in the air"
+  },
+  {
+   "text": "فقال النبي ﷺ: مِمَّ تضحكون؟ قالوا: يا نبي الله، من دقّة ساقيه.",
+   "image_prompt": "Silhouettes standing in a desert under a clear sky, no faces"
+  },
+  {
+   "text": "فقال: والذي نفسي بيده، لهما أثقل في الميزان من أُحد.",
+   "image_prompt": "Mount Uhud rising majestically under golden light"
+  },
+  {
+   "text": "ابن مسعود... أول من جهر بالقرآن في مكة، ومن أعلم الصحابة بكتاب الله.",
+   "image_prompt": "An open manuscript on a stand in a beam of light, no readable text"
+  },
+  {
+   "text": "ربنا مابيبصّش لشكلك... بيبص لقلبك وعملك. قبل ما تضحك على حد، افتكر الحديث ده.",
+   "image_prompt": "A balance scale in soft light, symbolic"
+  }
+ ]
+}

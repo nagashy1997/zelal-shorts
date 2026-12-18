@@ -1,0 +1,47 @@
+{
+ "topic": "فتح مكة والأمان",
+ "hook_caption": "من أغلق بابه فهو آمن",
+ "youtube_title": "دخل مكة منتصرًا على اللي طردوه.. فأعلن الأمان!",
+ "description": "فتح مكة: دخول النبي ﷺ بالرحمة، وإعلانه الأمان، وتطهير الكعبة من الأصنام.",
+ "tags": [
+  "فتح مكة",
+  "رحمة النبي",
+  "السيرة النبوية"
+ ],
+ "sources": [
+  "صحيح مسلم (1780)",
+  "صحيح البخاري (2478)",
+  "سورة الإسراء: 81"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "رجع للبلد اللي طردوه منها، ومعاه عشرة آلاف... وكان أول قرار: الأمان!",
+   "image_prompt": "A massive army of torches on the mountains around Mecca at night, epic"
+  },
+  {
+   "text": "خرج منها مطرودًا، ورجع بعد ثماني سنين فاتحًا.",
+   "image_prompt": "A long line of riders entering a valley at dawn, dust in the air"
+  },
+  {
+   "text": "قال: من دخل دار أبي سفيان فهو آمن، ومن ألقى السلاح فهو آمن، ومن أغلق بابه فهو آمن.",
+   "image_prompt": "Closed wooden doors of old Meccan houses in morning light, peaceful"
+  },
+  {
+   "text": "ودخل الكعبة، وحولها ثلاثمائة وستون صنمًا.",
+   "image_prompt": "Stone idols surrounding a sacred cubic structure silhouette at dawn"
+  },
+  {
+   "text": "فجعل يطعنها بعود في يده ويقول: جاء الحق وزهق الباطل.",
+   "image_prompt": "Broken idols falling in clouds of dust, light breaking through"
+  },
+  {
+   "text": "فتحٌ بلا انتقام... ومن يومها دخل الناس في دين الله أفواجًا.",
+   "image_prompt": "Crowds of tiny silhouettes walking toward the Kaaba under golden light"
+  },
+  {
+   "text": "أقوى انتصار... هو اللي يبقى برحمة. اكتب: جاء الحق وزهق الباطل.",
+   "image_prompt": "Sunrise over Mecca, peaceful"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "topic": "نوح وابنه والطوفان",
+ "hook_caption": "يا بُنيّ اركب معنا",
+ "youtube_title": "نبي ينادي ابنه وسط الموج.. فرفض!",
+ "description": "مشهد نوح عليه السلام وهو ينادي ابنه أثناء الطوفان، كما ورد في سورة هود.",
+ "tags": [
+  "نوح عليه السلام",
+  "الطوفان",
+  "سفينة نوح",
+  "قصص الأنبياء"
+ ],
+ "sources": [
+  "سورة هود: 36-47"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "أبٌ نبي... بيصرخ لابنه وسط موج زي الجبال: اركب معنا! والابن رفض.",
+   "image_prompt": "Gigantic waves like mountains under a black stormy sky, a huge ancient wooden ark in the distance, lightning"
+  },
+  {
+   "text": "دعا نوحٌ قومه تسعمائة وخمسين سنة، وما آمن معه إلا قليل.",
+   "image_prompt": "An old wooden ark under construction in a dry desert valley at dusk, tiny distant silhouettes mocking from a hill"
+  },
+  {
+   "text": "ثم جاء أمر الله: وفار التنور. فركب المؤمنون السفينة.",
+   "image_prompt": "Water bursting up from the ground, rain pouring, the ark beginning to float, dramatic"
+  },
+  {
+   "text": "ونادى نوحٌ ابنه وكان في معزل: يا بُنيّ اركب معنا، ولا تكن مع الكافرين.",
+   "image_prompt": "A small distant silhouette standing on a rock above rising flood water, the ark nearby in the storm"
+  },
+  {
+   "text": "قال: سآوي إلى جبلٍ يعصمني من الماء. قال: لا عاصم اليوم من أمر الله إلا من رحم.",
+   "image_prompt": "A lonely mountain peak being swallowed by enormous waves, dark sky"
+  },
+  {
+   "text": "وحال بينهما الموج، فكان من المغرقين.",
+   "image_prompt": "A single massive wave crashing, an empty rock where someone stood, mist and rain"
+  },
+  {
+   "text": "القرابة وحدها مابتنجّيش. اللي بينجّي هو إنك تركب مع الحق. إنت راكب فين؟",
+   "image_prompt": "The ark resting on a mountain under a clearing sky, a rainbow of soft light, calm sea"
+  }
+ ]
+}

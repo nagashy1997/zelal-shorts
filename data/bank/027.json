@@ -1,0 +1,46 @@
+{
+ "topic": "إخوة يوسف يلقونه في البئر",
+ "hook_caption": "أخوه.. رموه في البئر!",
+ "youtube_title": "رموه في البئر.. وجاؤوا أباهم عشاءً يبكون",
+ "description": "بداية قصة يوسف عليه السلام: حسد إخوته، والبئر، والقميص بدم كذب.",
+ "tags": [
+  "يوسف عليه السلام",
+  "إخوة يوسف",
+  "الحسد",
+  "قصص الأنبياء"
+ ],
+ "sources": [
+  "سورة يوسف: 4-18"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "إخوة... أخدوا أخوهم الصغير، ورموه في بئر مظلم! والسبب؟ الحسد.",
+   "image_prompt": "A deep dark ancient well in the desert seen from above, a faint ray of light at the bottom"
+  },
+  {
+   "text": "رأى يوسف أحد عشر كوكبًا والشمس والقمر له ساجدين، وكان أحبّ إخوته إلى أبيه.",
+   "image_prompt": "A night sky with eleven bright stars, the sun and the moon aligned, symbolic and majestic"
+  },
+  {
+   "text": "قالوا: اقتلوا يوسف أو اطرحوه أرضًا، يخلُ لكم وجه أبيكم.",
+   "image_prompt": "Silhouettes of men whispering around a campfire at night, seen from far, dark mood"
+  },
+  {
+   "text": "وأجمعوا أن يجعلوه في غيابة الجب. وأوحى الله إليه: لتنبئنّهم بأمرهم هذا.",
+   "image_prompt": "Looking up from inside a dark well toward a circle of bright sky, hopeful light"
+  },
+  {
+   "text": "وجاؤوا أباهم عشاءً يبكون، ومعهم قميصه بدمٍ كذب.",
+   "image_prompt": "A torn shirt with a red stain on a wooden table lit by an oil lamp, night"
+  },
+  {
+   "text": "قال يعقوب: بل سوّلت لكم أنفسكم أمرًا، فصبرٌ جميل، والله المستعان.",
+   "image_prompt": "An old man's silhouette seen from behind sitting alone at the door of a tent under the moon"
+  },
+  {
+   "text": "البئر ماكانش النهاية... كان أول طريق يوسف للملك. إنت في بئر دلوقتي؟ استنى بقية القصة.",
+   "image_prompt": "A desert road leading toward distant ancient Egypt at sunrise, hopeful"
+  }
+ ]
+}

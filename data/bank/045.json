@@ -1,0 +1,47 @@
+{
+ "topic": "ثمامة بن أثال",
+ "hook_caption": "مربوط في عمود المسجد!",
+ "youtube_title": "أسير مربوط في المسجد.. خرج يقول: وجهك أحب الوجوه إليّ",
+ "description": "إسلام ثمامة بن أثال سيد بني حنيفة بعد أن عفا عنه النبي ﷺ.",
+ "tags": [
+  "ثمامة بن أثال",
+  "الأخلاق",
+  "الدعوة",
+  "الصحابة"
+ ],
+ "sources": [
+  "صحيح البخاري (4372)",
+  "صحيح مسلم (1764)"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "سيد قومه، أسير، مربوط في عمود المسجد ٣ أيام... وخرج وهو أكتر واحد بيحب النبي!",
+   "image_prompt": "A palm-trunk pillar in a simple ancient mosque, rays of light, a rope tied around it"
+  },
+  {
+   "text": "أُسر ثمامة بن أثال، سيد أهل اليمامة، فرُبط بسارية من سواري المسجد.",
+   "image_prompt": "A simple mosque with palm roof and dusty floor, morning light"
+  },
+  {
+   "text": "قال له النبي ﷺ: ما عندك يا ثمامة؟ قال: إن تقتل تقتل ذا دم، وإن تُنعم تُنعم على شاكر.",
+   "image_prompt": "Shadows of people passing through the mosque courtyard, no faces"
+  },
+  {
+   "text": "وتكرّر ذلك ثلاثة أيام، ثم قال: أطلقوا ثمامة.",
+   "image_prompt": "A loosened rope falling to the ground, golden light"
+  },
+  {
+   "text": "فذهب فاغتسل، ثم رجع فقال: أشهد أن لا إله إلا الله، وأن محمدًا رسول الله.",
+   "image_prompt": "A palm grove with a well, water splashing in sunlight"
+  },
+  {
+   "text": "وقال: والله ما كان على الأرض وجهٌ أبغضَ إليّ من وجهك، فقد أصبح وجهك أحبّ الوجوه إليّ.",
+   "image_prompt": "Sunlight filling the mosque courtyard, warm"
+  },
+  {
+   "text": "الأخلاق كسبت قلبه أكتر من أي كلام. فيه حد ممكن تكسبه بالعفو؟",
+   "image_prompt": "Sunrise over Medina palm groves"
+  }
+ ]
+}

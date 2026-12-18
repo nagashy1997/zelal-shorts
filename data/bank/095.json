@@ -1,0 +1,46 @@
+{
+ "topic": "الله سمّى أُبيّ بن كعب",
+ "hook_caption": "وسمّاني؟!",
+ "youtube_title": "ربنا ذكر اسمه بالتحديد.. فبكى!",
+ "description": "حديث: إن الله أمرني أن أقرأ عليك، فقال أبي: وسمّاني؟ فبكى.",
+ "tags": [
+  "أبي بن كعب",
+  "القرآن",
+  "الصحابة"
+ ],
+ "sources": [
+  "صحيح البخاري (4959)",
+  "صحيح مسلم (799)"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "تخيل إن ربنا... يذكر اسمك إنت بالتحديد! حصل لصحابي، فبكى.",
+   "image_prompt": "A starry night sky with a soft golden light descending"
+  },
+  {
+   "text": "قال النبي ﷺ لأُبيّ بن كعب: إن الله أمرني أن أقرأ عليك: لم يكن الذين كفروا.",
+   "image_prompt": "An open old manuscript on a wooden stand, gentle candlelight, no readable text"
+  },
+  {
+   "text": "قال: وسمّاني؟",
+   "image_prompt": "A silhouette sitting in a quiet mosque, light from above, no face"
+  },
+  {
+   "text": "قال: نعم.",
+   "image_prompt": "A beam of light falling on a mosque floor, reverent"
+  },
+  {
+   "text": "فبكى.",
+   "image_prompt": "Rain drops on a window at night with warm light inside, emotional"
+  },
+  {
+   "text": "أُبيّ كان من أقرأ الصحابة لكتاب الله، فكرّمه الله بهذا.",
+   "image_prompt": "Lanterns glowing in an ancient mosque at dawn"
+  },
+  {
+   "text": "كل ما تقرّب من القرآن... ربنا بيرفع اسمك. ورد يومي ولو صفحة. هتبدأ النهارده؟",
+   "image_prompt": "Sunrise over a mosque silhouette"
+  }
+ ]
+}

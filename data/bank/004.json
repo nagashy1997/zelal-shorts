@@ -1,0 +1,46 @@
+{
+ "topic": "الرجل الذي قتل مائة نفس ثم تاب",
+ "hook_caption": "قتل ١٠٠ نفس.. وغفر الله له؟",
+ "scenes": [
+  {
+   "text": "رجلٌ قتل تسعةً وتسعين إنسانًا... ثم سأل: هل لي من توبة؟",
+   "image_prompt": "A lone hooded figure walking through a dark ancient village alley at night, seen from far behind, torchlight, heavy mood"
+  },
+  {
+   "text": "دلّوه على راهب، فقال له: لا توبة لك. فقتله، فأكمل به المائة.",
+   "image_prompt": "An isolated stone hermitage on a hill under a stormy sky, a door left open, an extinguished candle, dark atmosphere"
+  },
+  {
+   "text": "ثم سأل عن أعلم أهل الأرض، فدلّوه على عالم، فقال له: نعم، ومن يحول بينك وبين التوبة؟",
+   "image_prompt": "Warm interior of an ancient study with scrolls and an oil lamp, golden light pouring through a window, hopeful"
+  },
+  {
+   "text": "انطلق إلى أرض كذا، فإن بها أناسًا يعبدون الله، فاعبد الله معهم، ولا ترجع إلى أرضك فإنها أرض سوء.",
+   "image_prompt": "A long road across the desert leading toward a green distant town bathed in light, while dark clouds hang over the town behind"
+  },
+  {
+   "text": "فخرج... وفي منتصف الطريق، أتاه الموت.",
+   "image_prompt": "A lonely desert road at sunset, a walking staff lying on the sand, footprints stopping midway, wide shot"
+  },
+  {
+   "text": "فاختصمت فيه ملائكة الرحمة وملائكة العذاب، فقاسوا ما بين الأرضين، فوجدوه أقرب إلى الأرض الطيبة بشبر، فقبضته ملائكة الرحمة.",
+   "image_prompt": "A desert crossroads under a sky split in half, one side dark storm, the other side radiant golden light, beams of light descending, no figures"
+  },
+  {
+   "text": "مفيش ذنب أكبر من رحمة الله. المهم تبدأ الطريق، ولو بخطوة. إيه الخطوة اللي محتاج تاخدها النهارده؟",
+   "image_prompt": "Footprints in the sand leading toward a bright sunrise on the horizon, hopeful, cinematic wide shot"
+  }
+ ],
+ "youtube_title": "قتل ١٠٠ نفس.. فهل قبل الله توبته؟",
+ "description": "قصة الرجل الذي قتل مائة نفس كما رواها النبي ﷺ، وكيف أدركته رحمة الله وهو في طريقه للتوبة.",
+ "tags": [
+  "التوبة",
+  "رحمة الله",
+  "قاتل المائة",
+  "أحاديث نبوية"
+ ],
+ "sources": [
+  "صحيح البخاري (3470)",
+  "صحيح مسلم (2766)"
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "topic": "الرجل الذي أوصى بحرق جسده",
+ "hook_caption": "ذرّوني في الريح",
+ "youtube_title": "أوصى ولاده يحرقوه ويدرّوه في الريح.. فجمعه الله!",
+ "description": "حديث الرجل الذي خاف من ذنوبه فأوصى بإحراقه، فغفر الله له لخشيته.",
+ "tags": [
+  "الخوف من الله",
+  "المغفرة",
+  "أحاديث نبوية"
+ ],
+ "sources": [
+  "صحيح البخاري (3481)",
+  "صحيح مسلم (2756)"
+ ],
+ "category": "hadith",
+ "scenes": [
+  {
+   "text": "راجل خاف من ذنوبه لدرجة إنه وصّى: احرقوني ودرّوا رمادي في الريح! وشوف ربنا عمل إيه.",
+   "image_prompt": "Ashes blown by wind over a sea at dusk, dramatic"
+  },
+  {
+   "text": "كان رجلٌ يسرف على نفسه، فلما حضره الموت قال لبنيه: إذا أنا متّ فأحرقوني، ثم اطحنوني، ثم ذرّوني في الريح.",
+   "image_prompt": "A dim room with an oil lamp, shadows of several silhouettes, no faces"
+  },
+  {
+   "text": "قال: فوالله لئن قدر الله عليّ ليعذّبنّي عذابًا ما عذّبه أحدًا.",
+   "image_prompt": "A storm at night over the sea, ominous"
+  },
+  {
+   "text": "ففعلوا به ذلك. فأمر الله الأرض فقال: اجمعي ما فيكِ منه. ففعلت.",
+   "image_prompt": "Dust particles swirling together in a beam of light, symbolic"
+  },
+  {
+   "text": "فقال: ما حملك على ما صنعت؟ قال: خشيتُك يا ربّ.",
+   "image_prompt": "A soft light in vast darkness, reverent"
+  },
+  {
+   "text": "فغفر له.",
+   "image_prompt": "A sunrise breaking over the sea, hope"
+  },
+  {
+   "text": "رحمة ربنا أوسع من ذنبك. بس الشرط إن قلبك يخاف منه. ارجع له النهارده.",
+   "image_prompt": "A calm shore at dawn, peaceful"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "topic": "عثمان وجيش العسرة",
+ "hook_caption": "ما ضرّ عثمان ما عمل بعد اليوم",
+ "youtube_title": "جهّز جيش كامل من ماله.. فقال النبي كلمة عظيمة",
+ "description": "إنفاق عثمان بن عفان رضي الله عنه في تجهيز جيش العسرة.",
+ "tags": [
+  "عثمان بن عفان",
+  "جيش العسرة",
+  "غزوة تبوك",
+  "الصدقة"
+ ],
+ "sources": [
+  "سنن الترمذي (3701)، وحسّنه",
+  "صحيح البخاري (2778)"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "جيش رايح لأبعد غزوة، في حر شديد، ومفيش فلوس... فقام راجل واحد وجهّز معظمه!",
+   "image_prompt": "A large army camp in a scorching desert, camels and tents, heat haze"
+  },
+  {
+   "text": "كانت غزوة تبوك في عسرة شديدة: حرٌّ وجدب، وسفرٌ بعيد.",
+   "image_prompt": "Dry cracked land and a blazing sun, distant palm trees"
+  },
+  {
+   "text": "قال النبي ﷺ: من جهّز جيش العسرة فله الجنة. فجهّزه عثمان.",
+   "image_prompt": "Long lines of camels loaded with supplies, epic wide shot"
+  },
+  {
+   "text": "وجاء بألف دينار في كُمّه فنثرها في حِجر النبي ﷺ.",
+   "image_prompt": "Gold coins spilling onto a simple cloth, warm light, no faces"
+  },
+  {
+   "text": "فجعل النبي ﷺ يقلّبها ويقول: ما ضرّ عثمان ما عمل بعد اليوم.",
+   "image_prompt": "Golden light on scattered coins, reverent"
+  },
+  {
+   "text": "وهو اللي اشترى بئر رومة، وجعلها للمسلمين.",
+   "image_prompt": "An ancient stone well surrounded by palm trees, water sparkling"
+  },
+  {
+   "text": "فلوسك ممكن تبقى جواز سفرك للجنة. هتتصدق بإيه النهارده ولو قليل؟",
+   "image_prompt": "Sunrise over a desert caravan route"
+  }
+ ]
+}

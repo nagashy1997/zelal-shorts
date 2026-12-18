@@ -1,0 +1,46 @@
+{
+ "topic": "الشيطان يهرب من عمر",
+ "hook_caption": "يسلك فجًّا غير فجّك",
+ "youtube_title": "الشيطان نفسه.. كان بيغيّر طريقه لو قابل عمر!",
+ "description": "حديث: ما لقيك الشيطان سالكًا فجًّا إلا سلك فجًّا غير فجّك.",
+ "tags": [
+  "عمر بن الخطاب",
+  "الهيبة",
+  "الصحابة"
+ ],
+ "sources": [
+  "صحيح البخاري (3683)",
+  "صحيح مسلم (2396)"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "فيه راجل، الشيطان نفسه كان بيخاف منه... ولو شافه ماشي في طريق، يغيّر طريقه!",
+   "image_prompt": "A narrow mountain pass at dawn with two diverging paths"
+  },
+  {
+   "text": "استأذن عمر على النبي ﷺ، وعنده نساء من قريش يكلّمنه ويستكثرنه، عالية أصواتهن.",
+   "image_prompt": "A simple house doorway at noon in Medina, soft shadows"
+  },
+  {
+   "text": "فلما استأذن عمر قمن فبادرن الحجاب، فضحك النبي ﷺ.",
+   "image_prompt": "Curtains of fabric moving gently in a doorway, warm light, no faces"
+  },
+  {
+   "text": "فقال عمر: يا عدوّات أنفسهن، أتهبنني ولا تهبن رسول الله؟",
+   "image_prompt": "A tall silhouette standing in a doorway, light behind him, no face"
+  },
+  {
+   "text": "فقال النبي ﷺ: إيهًا يا ابن الخطاب، والذي نفسي بيده ما لقيك الشيطان سالكًا فجًّا قط، إلا سلك فجًّا غير فجّك.",
+   "image_prompt": "A dark shadow fleeing down a side path while a bright path continues straight"
+  },
+  {
+   "text": "الهيبة دي ماكانتش من القوة بس... كانت من قوة الإيمان.",
+   "image_prompt": "Sunrise over an ancient path through mountains"
+  },
+  {
+   "text": "كل ما يقوى إيمانك... يضعف وسواسك. إيه اللي بيقوي إيمانك؟",
+   "image_prompt": "A lantern lighting a path at night"
+  }
+ ]
+}

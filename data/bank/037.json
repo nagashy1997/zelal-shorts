@@ -1,0 +1,48 @@
+{
+ "topic": "خولة المجادلة",
+ "hook_caption": "سمع الله شكواها",
+ "youtube_title": "اشتكت لربنا.. فنزلت سورة باسم قصتها!",
+ "description": "سبب نزول سورة المجادلة: شكوى خولة بنت ثعلبة رضي الله عنها.",
+ "tags": [
+  "سورة المجادلة",
+  "خولة بنت ثعلبة",
+  "أسباب النزول",
+  "الصحابيات"
+ ],
+ "sources": [
+  "سنن أبي داود (2214)",
+  "سورة المجادلة: 1-4",
+  "صحيح البخاري (تعليقًا عن عائشة)"
+ ],
+ "category": "occasions",
+ "scenes": [
+  {
+   "text": "امرأة اشتكت همّها لربنا... فنزلت سورة كاملة اسمها المجادلة!",
+   "image_prompt": "A humble house at night with a woman's silhouette praying, seen from far"
+  },
+  {
+   "text": "ظاهر منها زوجها أوس بن الصامت، فقال: أنتِ عليّ كظهر أمي.",
+   "image_prompt": "A dim room with two shadows apart, tension, no faces"
+  },
+  {
+   "text": "فجاءت النبي ﷺ تشكو، وتقول: إن لي صبيةً صغارًا، إن ضممتهم إليه ضاعوا، وإن ضممتهم إليّ جاعوا.",
+   "image_prompt": "Small sandals of children beside a doorway, melancholy"
+  },
+  {
+   "text": "وكانت تجادل وتشتكي إلى الله.",
+   "image_prompt": "Hands raised toward a night sky, silhouette, no face"
+  },
+  {
+   "text": "فنزلت: قد سمع الله قول التي تجادلك في زوجها وتشتكي إلى الله.",
+   "image_prompt": "Brilliant light breaking through night clouds"
+  },
+  {
+   "text": "قالت عائشة: الحمد لله الذي وسع سمعه الأصوات.",
+   "image_prompt": "Sunrise over a quiet town"
+  },
+  {
+   "text": "ربنا بيسمعك... حتى لو محدش سامعك. اشتكيله وبس.",
+   "image_prompt": "Calm morning light through a window"
+  }
+ ]
+}

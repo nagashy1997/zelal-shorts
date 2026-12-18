@@ -1,0 +1,46 @@
+{
+ "topic": "الرجل الذي جاء من أقصى المدينة",
+ "hook_caption": "يا ليت قومي يعلمون",
+ "youtube_title": "جاء يجري من آخر المدينة.. ليقول كلمة الحق",
+ "description": "قصة الرجل الذي جاء من أقصى المدينة ينصر الرسل في سورة يس.",
+ "tags": [
+  "سورة يس",
+  "الدعوة",
+  "قول الحق",
+  "قصص القرآن"
+ ],
+ "sources": [
+  "سورة يس: 13-27"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "رجل جاي يجري من آخر المدينة... مش عشان نفسه، عشان ينصح قومه. وكانت النهاية مختلفة.",
+   "image_prompt": "A lone silhouette running through the narrow streets of an ancient city at dusk"
+  },
+  {
+   "text": "أُرسل إلى القرية رسل، فكذّبوهم وهددوهم بالرجم.",
+   "image_prompt": "Silhouettes of angry crowds in an ancient town square, torches"
+  },
+  {
+   "text": "وجاء من أقصى المدينة رجلٌ يسعى، قال: يا قوم اتبعوا المرسلين.",
+   "image_prompt": "A man's silhouette arriving in a crowded square, light behind him"
+  },
+  {
+   "text": "اتبعوا من لا يسألكم أجرًا، وهم مهتدون.",
+   "image_prompt": "Golden light falling on a humble path, symbolic"
+  },
+  {
+   "text": "فقتلوه... فقيل: ادخل الجنة.",
+   "image_prompt": "A gate of light opening in a peaceful garden, no figures"
+  },
+  {
+   "text": "قال: يا ليت قومي يعلمون، بما غفر لي ربي، وجعلني من المكرمين.",
+   "image_prompt": "A heavenly garden with flowing rivers and soft light"
+  },
+  {
+   "text": "حتى بعد ما قتلوه... كان لسه بيتمنى لهم الخير! فيه حد أذاك وتقدر تتمناله الهداية؟",
+   "image_prompt": "Sunrise over the ancient city, warm and forgiving"
+  }
+ ]
+}

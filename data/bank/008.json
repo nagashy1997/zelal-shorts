@@ -1,0 +1,47 @@
+{
+ "topic": "النبي وأبو بكر في الغار ليلة الهجرة",
+ "hook_caption": "المشركون على باب الغار",
+ "scenes": [
+  {
+   "text": "المشركون واقفون على باب الغار... لو نظر أحدهم تحت قدميه، لرآهما!",
+   "image_prompt": "View from inside a dark mountain cave looking out at the entrance, shadows of feet and figures cast on the rocks outside at night, tense"
+  },
+  {
+   "text": "ليلة الهجرة، خرج النبيُّ ﷺ ومعه أبو بكر الصديق، واختبآ في غار ثور، وقريش تطاردهما.",
+   "image_prompt": "A rugged rocky mountain under a starry night sky in the Arabian desert, a small cave opening, wide epic shot, no people"
+  },
+  {
+   "text": "فقال أبو بكر: يا رسول الله، لو أن أحدهم نظر إلى قدميه لأبصرنا.",
+   "image_prompt": "Torchlight flickering on rough cave rocks, footprints in the dust at the cave entrance, suspenseful"
+  },
+  {
+   "text": "فقال النبيُّ ﷺ: ما ظنُّك يا أبا بكر باثنين، الله ثالثهما؟",
+   "image_prompt": "A soft calm light filling the inside of a dark cave, serene peaceful atmosphere, dust motes, no people visible"
+  },
+  {
+   "text": "ونزل القرآن: إذ يقول لصاحبه لا تحزن إن الله معنا، فأنزل الله سكينته عليه.",
+   "image_prompt": "A night desert sky with countless stars over a mountain, a gentle glow above the cave, spiritual"
+  },
+  {
+   "text": "ورجعت قريش خائبة... ونجّاهما الله.",
+   "image_prompt": "Torches moving away down the mountain path into the distance at night, seen from the cave"
+  },
+  {
+   "text": "مهما كان الخطر قريب، الله أقرب. قولها لنفسك النهارده: إن الله معنا.",
+   "image_prompt": "Sunrise breaking over the Arabian mountains, golden light flooding the valley, hopeful epic wide shot"
+  }
+ ],
+ "youtube_title": "لو نظر أحدهم تحت قدميه لرآهما..",
+ "description": "ليلة الهجرة في غار ثور، وقول النبي ﷺ لأبي بكر: ما ظنك باثنين الله ثالثهما.",
+ "tags": [
+  "الهجرة النبوية",
+  "غار ثور",
+  "أبو بكر الصديق",
+  "السيرة النبوية"
+ ],
+ "sources": [
+  "صحيح البخاري (3653)",
+  "صحيح مسلم (2381)",
+  "سورة التوبة: 40"
+ ]
+}

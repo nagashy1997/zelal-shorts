@@ -1,0 +1,46 @@
+{
+ "topic": "آخر من يدخل الجنة",
+ "hook_caption": "أتسخر مني وأنت الملك؟",
+ "youtube_title": "آخر واحد يدخل الجنة.. هياخد قد الدنيا ١٠ مرات!",
+ "description": "حديث آخر أهل الجنة دخولًا، وكرم الله الذي لا حدّ له.",
+ "tags": [
+  "آخر من يدخل الجنة",
+  "رحمة الله",
+  "أحاديث نبوية"
+ ],
+ "sources": [
+  "صحيح البخاري (6571)",
+  "صحيح مسلم (186)"
+ ],
+ "category": "hadith",
+ "scenes": [
+  {
+   "text": "آخر واحد هيخرج من النار ويدخل الجنة... ربنا هيديله قد الدنيا عشر مرات! تخيّل الأول بيبقى عنده إيه؟",
+   "image_prompt": "A glowing garden horizon of endless light, symbolic paradise"
+  },
+  {
+   "text": "قال النبي ﷺ: إني لأعلم آخر أهل النار خروجًا منها، وآخر أهل الجنة دخولًا.",
+   "image_prompt": "A long road emerging from darkness toward a distant light"
+  },
+  {
+   "text": "رجلٌ يخرج من النار حبوًا، فيقول الله: اذهب فادخل الجنة.",
+   "image_prompt": "A lone crawling silhouette far away on a path toward a golden gate"
+  },
+  {
+   "text": "فيأتيها فيُخيّل إليه أنها ملأى، فيرجع فيقول: يا رب، وجدتها ملأى.",
+   "image_prompt": "A gate of light with lush gardens visible beyond"
+  },
+  {
+   "text": "فيقول: اذهب فادخل الجنة، فإن لك مثل الدنيا وعشرة أمثالها.",
+   "image_prompt": "An endless paradise landscape with rivers and palaces of light"
+  },
+  {
+   "text": "فيقول: أتسخر مني وأنت الملك؟ قال الراوي: فلقد رأيت رسول الله ﷺ ضحك حتى بدت نواجذه.",
+   "image_prompt": "Rivers flowing through golden gardens, joyful light"
+  },
+  {
+   "text": "ده أقل واحد... متخيل كرم ربنا مع اللي بيسعى؟ اسعى لأعلى.",
+   "image_prompt": "Sunrise over a glowing landscape"
+  }
+ ]
+}

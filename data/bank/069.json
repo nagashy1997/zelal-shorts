@@ -1,0 +1,46 @@
+{
+ "topic": "داود وجالوت",
+ "hook_caption": "حجر واحد هزم جيش",
+ "youtube_title": "شاب صغير.. هزم أقوى محارب بحجر!",
+ "description": "قصة طالوت وجالوت، وكيف قتل داود جالوت بإذن الله.",
+ "tags": [
+  "داود عليه السلام",
+  "جالوت",
+  "طالوت",
+  "قصص الأنبياء"
+ ],
+ "sources": [
+  "سورة البقرة: 246-251"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "جيش قليل وتعبان، قدامه جيش جبار... والنصر جه من حجر صغير في إيد شاب!",
+   "image_prompt": "Two armies facing each other across a dusty plain, one tiny, one massive, epic wide shot"
+  },
+  {
+   "text": "قال طالوت لجنوده: إن الله مبتليكم بنهر، فمن شرب منه فليس مني، إلا من اغترف غرفة بيده.",
+   "image_prompt": "A river in a desert valley, soldiers' silhouettes kneeling at the bank, seen from afar"
+  },
+  {
+   "text": "فشربوا منه إلا قليلًا منهم.",
+   "image_prompt": "A small group of soldiers walking away from the river at dusk, seen from behind"
+  },
+  {
+   "text": "قالوا: لا طاقة لنا اليوم بجالوت وجنوده. قال الذين يظنون أنهم ملاقو الله: كم من فئةٍ قليلةٍ غلبت فئةً كثيرةً بإذن الله.",
+   "image_prompt": "A small army of silhouettes standing firm on a hill against a sky full of dust"
+  },
+  {
+   "text": "وقالوا: ربنا أفرغ علينا صبرًا، وثبّت أقدامنا، وانصرنا على القوم الكافرين.",
+   "image_prompt": "Raised hands of soldiers' silhouettes against a dramatic sky"
+  },
+  {
+   "text": "وقتل داود جالوت، وآتاه الله الملك والحكمة.",
+   "image_prompt": "A sling and a smooth stone on the sand, a fallen giant helmet nearby, dramatic light"
+  },
+  {
+   "text": "الكثرة مش هي اللي بتنصر. ادعي دعوتهم وانت قدام أي مشكلة كبيرة.",
+   "image_prompt": "Sunrise over the battlefield, hopeful wide shot"
+  }
+ ]
+}

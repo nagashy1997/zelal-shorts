@@ -1,0 +1,47 @@
+{
+ "topic": "بلال بن رباح تحت الصخرة",
+ "hook_caption": "أحدٌ أحد",
+ "youtube_title": "صخرة على صدره في الشمس.. ولسانه يقول كلمة واحدة",
+ "description": "صبر بلال بن رباح رضي الله عنه على التعذيب في مكة، ثم صار مؤذن رسول الله ﷺ.",
+ "tags": [
+  "بلال بن رباح",
+  "أحد أحد",
+  "الصحابة",
+  "الصبر"
+ ],
+ "sources": [
+  "سنن ابن ماجه (150)، حسّنه الألباني",
+  "السيرة النبوية لابن هشام"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "صخرة كبيرة على صدره، والرمل نار تحته... وكل اللي يطلع منه: أحدٌ أحد.",
+   "image_prompt": "Scorching desert sand at noon with heat waves, a large rock lying on the ground"
+  },
+  {
+   "text": "بلال كان عبدًا لأمية بن خلف، فلما أسلم عذّبه في رمضاء مكة.",
+   "image_prompt": "A harsh sun blazing over a Meccan valley, distant silhouettes, no faces"
+  },
+  {
+   "text": "كان يطرحه على ظهره في شدة الحر، ويضع الصخرة العظيمة على صدره.",
+   "image_prompt": "A massive rock on hot sand, dramatic shadows, oppressive heat"
+  },
+  {
+   "text": "ويقول له: لا تزال هكذا حتى تكفر بمحمد. فيقول: أحدٌ أحد.",
+   "image_prompt": "A hand pointing one finger to the sky silhouetted against the sun"
+  },
+  {
+   "text": "فاشتراه أبو بكر الصديق وأعتقه.",
+   "image_prompt": "A broken chain on the sand in golden light"
+  },
+  {
+   "text": "وبعد سنين... وقف بلال على الكعبة، يرفع الأذان يوم فتح مكة.",
+   "image_prompt": "The Kaaba silhouette at sunrise with light rays, epic, no people visible close"
+  },
+  {
+   "text": "الصخرة كانت على صدره، بس الإيمان كان أتقل. قول معاه: أحدٌ أحد.",
+   "image_prompt": "Sunrise over Mecca, golden and peaceful"
+  }
+ ]
+}

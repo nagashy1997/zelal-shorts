@@ -1,0 +1,45 @@
+{
+ "topic": "الرجل الذي زار أخاه في الله",
+ "hook_caption": "مَلَك على الطريق",
+ "youtube_title": "ماشي يزور صاحبه.. فقابله مَلَك على الطريق!",
+ "description": "حديث الرجل الذي زار أخًا له في قرية أخرى فأرصد الله له على مدرجته ملكًا.",
+ "tags": [
+  "الحب في الله",
+  "الأخوة",
+  "أحاديث نبوية"
+ ],
+ "sources": [
+  "صحيح مسلم (2567)"
+ ],
+ "category": "hadith",
+ "scenes": [
+  {
+   "text": "راجل طالع يزور صاحبه في قرية تانية... فلقى على الطريق مَلَك مستنيه!",
+   "image_prompt": "A long country road between two villages at sunrise"
+  },
+  {
+   "text": "زار رجلٌ أخًا له في قريةٍ أخرى، فأرصد الله له على مدرجته مَلَكًا.",
+   "image_prompt": "A lone traveler's silhouette walking on a path, seen from behind"
+  },
+  {
+   "text": "قال: أين تريد؟ قال: أريد أخًا لي في هذه القرية.",
+   "image_prompt": "A bright soft light standing on the road, no figure"
+  },
+  {
+   "text": "قال: هل لك عليه من نعمةٍ تربّها؟ قال: لا، غير أني أحببته في الله.",
+   "image_prompt": "Two village houses in the distance, warm light"
+  },
+  {
+   "text": "قال: فإني رسول الله إليك، بأن الله قد أحبّك كما أحببته فيه.",
+   "image_prompt": "Golden rays bursting from the sky over the road"
+  },
+  {
+   "text": "زيارة بسيطة... جابت له حب ربنا.",
+   "image_prompt": "Two silhouettes embracing at a doorway, warm light, no faces"
+  },
+  {
+   "text": "مين صاحبك اللي بتحبه في الله؟ زوره أو كلّمه النهارده، ومنشنه هنا.",
+   "image_prompt": "Sunset over a village road"
+  }
+ ]
+}

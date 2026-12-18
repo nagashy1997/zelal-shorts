@@ -1,0 +1,46 @@
+{
+ "topic": "إسلام أم أبي هريرة",
+ "hook_caption": "جري يبكي من الفرح!",
+ "youtube_title": "دعا النبي لأمه.. فرجع لقاها بتقول الشهادة!",
+ "description": "قصة إسلام أم أبي هريرة رضي الله عنهما بدعوة النبي ﷺ.",
+ "tags": [
+  "أبو هريرة",
+  "بر الوالدين",
+  "الدعاء",
+  "الصحابة"
+ ],
+ "sources": [
+  "صحيح مسلم (2491)"
+ ],
+ "category": "hadith",
+ "scenes": [
+  {
+   "text": "كان بيبكي عشان أمه رافضة الإسلام... وجري للنبي يطلب دعوة. ورجع لقى المفاجأة!",
+   "image_prompt": "An old Medina house door at noon, palm shadows"
+  },
+  {
+   "text": "كان أبو هريرة يدعو أمه إلى الإسلام فتأبى، فأسمعته يومًا في النبي ﷺ ما يكره.",
+   "image_prompt": "A silhouette walking away from a house, head down, seen from behind"
+  },
+  {
+   "text": "فأتى النبي ﷺ يبكي، فقال: ادعُ الله أن يهدي أم أبي هريرة. فدعا.",
+   "image_prompt": "Hands raised in prayer in a mosque, light from above, no face"
+  },
+  {
+   "text": "فخرج مستبشرًا، فلما جاء الباب وجده مُجافًا، وسمع خضخضة الماء.",
+   "image_prompt": "A closed wooden door with sounds of water, warm light under it"
+  },
+  {
+   "text": "ففتحت الباب وقالت: يا أبا هريرة، أشهد أن لا إله إلا الله، وأشهد أن محمدًا عبده ورسوله.",
+   "image_prompt": "An opening door with bright light pouring out"
+  },
+  {
+   "text": "فرجع إلى النبي ﷺ يبكي من الفرح.",
+   "image_prompt": "A silhouette running joyfully through a palm alley at noon"
+  },
+  {
+   "text": "الدعاء للأهل بالهداية عمره ما بيضيع. ادعيلهم دلوقتي.",
+   "image_prompt": "Sunset over Medina homes"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+name: زراير تليجرام
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"      # كل نص ساعة يشوف دوست على إيه
+  workflow_dispatch:
+
+concurrency:
+  group: state
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: تنفيذ الضغطات
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+        run: |
+          python run.py poll
+          # تقرير أسبوعي: الجمعة 7 المغرب بتوقيت القاهرة
+          if [ "$(date -u +%u%H)" = "517" ] && [ "$(date -u +%M)" -lt 30 ]; then python run.py report; fi
+      - name: حفظ الحالة
+        run: |
+          git config user.name "zelal-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add state/
+          git diff --cached --quiet || (git commit -m "تليجرام" -q && git pull --rebase -q && git push -q)

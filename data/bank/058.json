@@ -1,0 +1,46 @@
+{
+ "topic": "مريم والنخلة",
+ "hook_caption": "هزّي إليكِ بجذع النخلة",
+ "youtube_title": "وحيدة تحت نخلة.. فجاءها النداء",
+ "description": "مريم عليها السلام عند ولادة عيسى عليه السلام، والرزق تحت النخلة.",
+ "tags": [
+  "مريم عليها السلام",
+  "عيسى عليه السلام",
+  "النخلة",
+  "قصص القرآن"
+ ],
+ "sources": [
+  "سورة مريم: 22-26"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "لوحدها، في مكان بعيد، ووجع الولادة... فقالت: يا ليتني متّ قبل هذا. وجاءها النداء.",
+   "image_prompt": "A lone palm tree in a remote desert at dusk, warm light"
+  },
+  {
+   "text": "فحملته، فانتبذت به مكانًا قصيًّا.",
+   "image_prompt": "A veiled female silhouette walking far away across the desert, seen from behind"
+  },
+  {
+   "text": "فأجاءها المخاض إلى جذع النخلة.",
+   "image_prompt": "A palm trunk close-up with golden light, dates hanging above"
+  },
+  {
+   "text": "فناداها من تحتها: ألّا تحزني، قد جعل ربك تحتك سريًّا.",
+   "image_prompt": "A small stream of clear water flowing beneath a palm tree, sparkling"
+  },
+  {
+   "text": "وهزّي إليكِ بجذع النخلة، تُساقط عليك رُطبًا جنيًّا.",
+   "image_prompt": "Fresh ripe dates falling from a palm tree in slow motion, golden light"
+  },
+  {
+   "text": "لاحظ: ربنا قالها تهزّ... وهي في أضعف حالاتها. الأسباب عليك، والرزق على الله.",
+   "image_prompt": "A hand touching a palm trunk, soft backlight, no face"
+  },
+  {
+   "text": "لو حاسس إنك ضعيف... اعمل اللي تقدر عليه، ولو بسيط. وسيب الباقي على الله.",
+   "image_prompt": "Sunrise behind a palm grove, peaceful and hopeful"
+  }
+ ]
+}

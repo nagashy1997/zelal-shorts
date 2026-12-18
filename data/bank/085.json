@@ -1,0 +1,46 @@
+{
+ "topic": "بقرة بني إسرائيل",
+ "hook_caption": "اذبحوا بقرة",
+ "youtube_title": "طلب بسيط.. فحوّلوه لقصة طويلة!",
+ "description": "قصة البقرة التي سُمّيت بها أطول سورة في القرآن، وكيف شدّدوا فشدّد الله عليهم.",
+ "tags": [
+  "سورة البقرة",
+  "بني إسرائيل",
+  "موسى عليه السلام",
+  "قصص القرآن"
+ ],
+ "sources": [
+  "سورة البقرة: 67-73"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "أطول سورة في القرآن اسمها البقرة... ليه؟ بسبب قصة تشدد عجيبة.",
+   "image_prompt": "An open ancient manuscript with a golden light, symbolic, no readable text"
+  },
+  {
+   "text": "قُتل رجل في بني إسرائيل، ولم يُعرف قاتله، فقال موسى: إن الله يأمركم أن تذبحوا بقرة.",
+   "image_prompt": "An ancient village at night with torches and whispering silhouettes"
+  },
+  {
+   "text": "قالوا: أتتخذنا هزوًا؟ ادعُ لنا ربك يبيّن لنا ما هي.",
+   "image_prompt": "Silhouettes arguing in a dusty courtyard, dramatic light"
+  },
+  {
+   "text": "ما لونها؟ ما هي؟ إن البقر تشابه علينا... وكل سؤال يضيّق عليهم أكثر.",
+   "image_prompt": "A herd of cows in a field at golden hour, one golden yellow cow standing out"
+  },
+  {
+   "text": "فذبحوها وما كادوا يفعلون. ثم ضُرب المقتول ببعضها، فأحياه الله فأخبر بقاتله.",
+   "image_prompt": "A beam of light from the sky over a quiet village, symbolic"
+  },
+  {
+   "text": "كذلك يحيي الله الموتى، ويريكم آياته لعلكم تعقلون.",
+   "image_prompt": "A sunrise over ancient fields and palm trees"
+  },
+  {
+   "text": "الأمر كان بسيط من الأول... التشدد هو اللي صعّبه. إمتى صعّبت حاجة على نفسك بالأسئلة الكتير؟",
+   "image_prompt": "A simple open road at dawn, calm"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "topic": "أصحاب الجنة في سورة القلم",
+ "hook_caption": "حلفوا يحرموا المساكين",
+ "youtube_title": "نووا يحرموا الفقراء.. فصحيوا على مفاجأة",
+ "description": "قصة أصحاب البستان الذين أقسموا أن يحرموا المساكين، فطاف على جنتهم طائف.",
+ "tags": [
+  "أصحاب الجنة",
+  "سورة القلم",
+  "الصدقة",
+  "قصص القرآن"
+ ],
+ "sources": [
+  "سورة القلم: 17-33"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "إخوات حلفوا بالليل: بكرة الصبح هنقطف كل الثمر، ومش هنسيب للفقير حاجة. وصحيوا على صدمة!",
+   "image_prompt": "A lush fruit garden heavy with ripe fruit under moonlight"
+  },
+  {
+   "text": "كان أبوهم يعطي المساكين حقهم من البستان، فلما مات قال أبناؤه: لنصرمنّها مصبحين.",
+   "image_prompt": "Silhouettes of men whispering at night near a garden fence"
+  },
+  {
+   "text": "فطاف عليها طائفٌ من ربك وهم نائمون، فأصبحت كالصريم.",
+   "image_prompt": "A garden burnt black in the night, smoke and ash under a dark sky"
+  },
+  {
+   "text": "فانطلقوا وهم يتخافتون: ألّا يدخلنّها اليوم عليكم مسكين.",
+   "image_prompt": "Silhouettes walking quietly at dawn along a path toward a garden"
+  },
+  {
+   "text": "فلما رأوها قالوا: إنا لضالّون، بل نحن محرومون.",
+   "image_prompt": "A completely blackened field at sunrise, men's silhouettes standing in shock"
+  },
+  {
+   "text": "قالوا: سبحان ربنا إنا كنا ظالمين، عسى ربنا أن يبدلنا خيرًا منها.",
+   "image_prompt": "Kneeling silhouettes at dawn over ash fields, soft light emerging"
+  },
+  {
+   "text": "البخل ممكن يضيّع كل اللي عندك. افتكر: حق الفقير في مالك. هتتصدق بإيه النهارده؟",
+   "image_prompt": "A green sprout growing from ash in the sunlight, hope"
+  }
+ ]
+}

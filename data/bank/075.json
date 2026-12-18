@@ -1,0 +1,46 @@
+{
+ "topic": "خالد سيف الله يوم مؤتة",
+ "hook_caption": "تسع سيوف انكسرت",
+ "youtube_title": "٣ آلاف قدام ٢٠٠ ألف.. وانكسر في إيده ٩ سيوف!",
+ "description": "يوم مؤتة، واستشهاد القادة الثلاثة، وتسمية خالد بن الوليد سيف الله.",
+ "tags": [
+  "خالد بن الوليد",
+  "غزوة مؤتة",
+  "سيف الله المسلول",
+  "الصحابة"
+ ],
+ "sources": [
+  "صحيح البخاري (4262، 4265)"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "٣ آلاف قدام جيش ضخم جدًا... والقادة استشهدوا واحد ورا التاني. وبعدين؟",
+   "image_prompt": "A small army facing an endless army on a vast plain, epic wide shot, dust"
+  },
+  {
+   "text": "أمّر النبي ﷺ زيد بن حارثة، فإن قُتل فجعفر، فإن قُتل فعبد الله بن رواحة.",
+   "image_prompt": "Three banners planted in the sand at dawn"
+  },
+  {
+   "text": "فقُتلوا جميعًا. ثم أخذ الراية خالد بن الوليد من غير إمرة.",
+   "image_prompt": "A banner caught by a silhouette's hand amid dust"
+  },
+  {
+   "text": "قال خالد: لقد انقطعت في يدي يوم مؤتة تسعة أسياف، فما بقي في يدي إلا صفيحة يمانية.",
+   "image_prompt": "Broken swords lying in the sand, dramatic light"
+  },
+  {
+   "text": "ونعاهم النبي ﷺ للناس قبل أن يأتيهم الخبر، وعيناه تذرفان.",
+   "image_prompt": "A quiet Medina mosque at noon, soft mournful light"
+  },
+  {
+   "text": "وقال: حتى أخذ الراية سيفٌ من سيوف الله، حتى فتح الله عليهم.",
+   "image_prompt": "A sword raised against a golden sunset, silhouette"
+  },
+  {
+   "text": "القيادة مش منصب... القيادة إنك تقوم لما الكل يقع. إمتى قمت بدور حد؟",
+   "image_prompt": "Sunrise over the plains of Mu'tah"
+  }
+ ]
+}

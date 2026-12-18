@@ -1,0 +1,48 @@
+{
+ "topic": "أبو طلحة وضيف رسول الله",
+ "hook_caption": "أطفأت السراج!",
+ "youtube_title": "ماعندهمش غير أكل العيال.. فعملوا حاجة نزل فيها قرآن!",
+ "description": "قصة الأنصاري وزوجته اللذين آثرا ضيف رسول الله ﷺ على أنفسهما وصبيانهما.",
+ "tags": [
+  "الإيثار",
+  "ويؤثرون على أنفسهم",
+  "الأنصار",
+  "الصحابة"
+ ],
+ "sources": [
+  "صحيح البخاري (3798)",
+  "صحيح مسلم (2054)",
+  "سورة الحشر: 9"
+ ],
+ "category": "seerah",
+ "scenes": [
+  {
+   "text": "أكل العيال بس هو اللي في البيت... وجالهم ضيف. فعملوا حاجة، ربنا نزل فيها آية!",
+   "image_prompt": "A humble clay house at night in Medina with a faint lamp glow"
+  },
+  {
+   "text": "جاء رجل إلى النبي ﷺ فقال: إني مجهود. فقال: من يضيّف هذا الليلة؟ فقال رجل من الأنصار: أنا.",
+   "image_prompt": "A simple mosque at dusk with silhouettes, warm lanterns"
+  },
+  {
+   "text": "فقال لامرأته: أكرمي ضيف رسول الله ﷺ. قالت: ما عندنا إلا قوت صبياني.",
+   "image_prompt": "A small pot with a little food on an old wooden tray, dim light"
+  },
+  {
+   "text": "قال: نوّميهم، فإذا دخل ضيفنا فأطفئي السراج، وأريه أنّا نأكل.",
+   "image_prompt": "An oil lamp being blown out, a thin wisp of smoke in darkness"
+  },
+  {
+   "text": "فباتا طاويين. فلما أصبح قال النبي ﷺ: قد عجب الله من صنيعكما بضيفكما الليلة.",
+   "image_prompt": "Dawn light entering a humble house, an empty plate"
+  },
+  {
+   "text": "ونزلت: ويؤثرون على أنفسهم ولو كان بهم خصاصة.",
+   "image_prompt": "Golden sunrise over Medina palm groves"
+  },
+  {
+   "text": "الإيثار إنك تدي وانت محتاج. آخر مرة آثرت حد على نفسك كانت إمتى؟",
+   "image_prompt": "A lamp glowing warmly on a window sill at night"
+  }
+ ]
+}

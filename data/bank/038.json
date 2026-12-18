@@ -1,0 +1,47 @@
+{
+ "topic": "أيوب عليه السلام والابتلاء",
+ "hook_caption": "أني مسّني الضر",
+ "youtube_title": "فقد المال والولد والصحة.. فقال كلمة واحدة",
+ "description": "صبر أيوب عليه السلام على البلاء، ودعاؤه، وكيف كشف الله ضرّه.",
+ "tags": [
+  "أيوب عليه السلام",
+  "الصبر",
+  "الابتلاء",
+  "قصص الأنبياء"
+ ],
+ "sources": [
+  "سورة الأنبياء: 83-84",
+  "سورة ص: 41-44"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "خسر ماله، وولاده، وصحته... سنين طويلة. ولما دعا، دعا بأدب عجيب.",
+   "image_prompt": "An empty ruined farm under a grey sky, dead trees, a lonely abandoned house"
+  },
+  {
+   "text": "أيوب عليه السلام، كان نبيًّا صاحب مال وأهل، فابتلاه الله.",
+   "image_prompt": "Rich green fields and flocks of sheep at golden hour, prosperous ancient farmland"
+  },
+  {
+   "text": "فذهب المال، وذهب الولد، واشتد عليه المرض، وصبر.",
+   "image_prompt": "Fields turned to dust, a single cloaked silhouette sitting alone far away, seen from behind"
+  },
+  {
+   "text": "ونادى ربه: أني مسّنيَ الضرُّ، وأنت أرحم الراحمين.",
+   "image_prompt": "A night sky with a soft ray of light falling onto a small humble dwelling"
+  },
+  {
+   "text": "لاحظ: ماقالش اشفني... قال: وأنت أرحم الراحمين. سؤالٌ بأدب.",
+   "image_prompt": "Hands open in prayer in the shadows, warm candlelight, no face"
+  },
+  {
+   "text": "فقيل له: اركض برجلك، هذا مغتسلٌ باردٌ وشراب. فكشف الله ضرّه، ووهب له أهله ومثلهم معهم.",
+   "image_prompt": "A spring of fresh water bursting from rocky ground, sparkling in the sunlight, greenery returning"
+  },
+  {
+   "text": "إنا وجدناه صابرًا، نعم العبد. إنت محتاج تقول دعوة أيوب النهارده؟",
+   "image_prompt": "A green valley at sunrise with flowing water, renewal and hope"
+  }
+ ]
+}

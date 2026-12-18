@@ -1,0 +1,46 @@
+{
+ "topic": "صبر يعقوب على فقد يوسف",
+ "hook_caption": "وابيضّت عيناه من الحزن",
+ "youtube_title": "بكى على ابنه حتى ابيضت عيناه.. ثم حدثت المعجزة",
+ "description": "صبر يعقوب عليه السلام الجميل على فقد يوسف، وعودة بصره بقميص ابنه.",
+ "tags": [
+  "يعقوب عليه السلام",
+  "الصبر الجميل",
+  "يوسف عليه السلام",
+  "قصص الأنبياء"
+ ],
+ "sources": [
+  "سورة يوسف: 83-96"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "أبٌ فقد ابنه سنين طويلة، بكى حتى ابيضّت عيناه... بس عمره ما يئس.",
+   "image_prompt": "An old man's silhouette seen from behind sitting at a tent door gazing at an empty desert horizon at dusk"
+  },
+  {
+   "text": "قال: فصبرٌ جميل، عسى الله أن يأتيني بهم جميعًا.",
+   "image_prompt": "Desert night sky full of stars over a lone tent, a small lamp glowing"
+  },
+  {
+   "text": "وتولّى عنهم وقال: يا أسفى على يوسف، وابيضّت عيناه من الحزن فهو كظيم.",
+   "image_prompt": "Rain on the sand at night, a lonely tent, melancholic atmosphere"
+  },
+  {
+   "text": "قال: إنما أشكو بثّي وحزني إلى الله، وأعلم من الله ما لا تعلمون.",
+   "image_prompt": "Hands raised in prayer silhouetted against a moonlit sky, seen from behind"
+  },
+  {
+   "text": "يا بنيّ اذهبوا فتحسّسوا من يوسف وأخيه، ولا تيأسوا من روح الله.",
+   "image_prompt": "A caravan of camels leaving at dawn toward the horizon, long shadows"
+  },
+  {
+   "text": "فلما جاء البشير، ألقى القميص على وجهه، فارتدّ بصيرًا.",
+   "image_prompt": "A shirt fabric blowing in the wind toward a tent glowing with golden light, symbolic"
+  },
+  {
+   "text": "الصبر الجميل: إنك تشتكي لربنا بس، ومتيأسش أبدًا. اكتب: ولا تيأسوا من روح الله.",
+   "image_prompt": "A brilliant sunrise flooding a desert camp with light, hope"
+  }
+ ]
+}

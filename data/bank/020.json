@@ -1,0 +1,45 @@
+{
+ "topic": "إبراهيم يحطم الأصنام",
+ "hook_caption": "الفأس على كتف الكبير",
+ "youtube_title": "كسّر الأصنام.. وعلّق الفأس على كبيرهم!",
+ "description": "كيف حطّم إبراهيم عليه السلام الأصنام وأقام الحجة على قومه.",
+ "tags": [
+  "إبراهيم عليه السلام",
+  "تحطيم الأصنام",
+  "قصص القرآن"
+ ],
+ "sources": [
+  "سورة الأنبياء: 51-67"
+ ],
+ "category": "prophets",
+ "scenes": [
+  {
+   "text": "شابٌّ لوحده، دخل معبد قومه، وكسّر كل الأصنام... إلا واحد!",
+   "image_prompt": "A dark ancient temple full of shattered stone idols, one giant idol left standing, an axe resting on it"
+  },
+  {
+   "text": "خرج قومه لعيدهم، وبقي إبراهيم.",
+   "image_prompt": "A crowd of distant silhouettes leaving an ancient city through a gate, festival torches"
+  },
+  {
+   "text": "فجعلهم جُذاذًا، إلا كبيرًا لهم، لعلهم إليه يرجعون.",
+   "image_prompt": "Broken idol pieces scattered across a temple floor lit by a beam of light"
+  },
+  {
+   "text": "رجعوا وقالوا: من فعل هذا بآلهتنا؟ قالوا: سمعنا فتىً يذكرهم يقال له إبراهيم.",
+   "image_prompt": "Silhouettes of angry men in a temple doorway, torches, dramatic shadows"
+  },
+  {
+   "text": "قالوا: أأنت فعلت هذا؟ قال: بل فعله كبيرهم هذا، فاسألوهم إن كانوا ينطقون.",
+   "image_prompt": "The giant stone idol standing silent, an axe on its shoulder, dust in the air"
+  },
+  {
+   "text": "فرجعوا إلى أنفسهم... ثم نُكسوا على رؤوسهم: لقد علمت ما هؤلاء ينطقون.",
+   "image_prompt": "Dim temple with silent statues, a single ray of light across the floor"
+  },
+  {
+   "text": "ساعات الحقيقة بتبقى واضحة جدًا، بس الكِبر بيمنعنا نعترف بيها. إمتى آخر مرة اعترفت إنك غلطان؟",
+   "image_prompt": "An empty temple at sunrise with light flooding in through the doorway"
+  }
+ ]
+}
