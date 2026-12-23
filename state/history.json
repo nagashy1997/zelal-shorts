@@ -58,5 +58,29 @@
   "publish_at": "2026-12-22T19:00:00.000Z",
   "status": "scheduled",
   "date": "2026-12-22T07:31+00:00"
+ },
+ {
+  "topic": "الرجل الذي غفر الله له لأنه سقى كلبًا",
+  "title": "غفر الله له كل ذنوبه.. بسبب كلب! #shorts",
+  "seconds": 45.5,
+  "fact_check": true,
+  "mode": "veto",
+  "bank_id": "006",
+  "video_id": "Mjz-ZMgK82Q",
+  "publish_at": "2026-12-23T13:00:00.000Z",
+  "status": "scheduled",
+  "date": "2026-12-23T07:01+00:00"
+ },
+ {
+  "topic": "كيف أنقذ الله موسى رضيعًا في التابوت",
+  "title": "أم ألقت رضيعها في البحر.. فكانت النجاة! #shorts",
+  "seconds": 43.3,
+  "fact_check": true,
+  "mode": "veto",
+  "bank_id": "007",
+  "video_id": "Ny9A-FPYKpw",
+  "publish_at": "2026-12-23T19:00:00.000Z",
+  "status": "scheduled",
+  "date": "2026-12-23T07:15+00:00"
  }
 ]
