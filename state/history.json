@@ -82,5 +82,41 @@
   "publish_at": "2026-12-23T19:00:00.000Z",
   "status": "scheduled",
   "date": "2026-12-23T07:15+00:00"
+ },
+ {
+  "topic": "النبي وأبو بكر في الغار ليلة الهجرة",
+  "title": "لو نظر أحدهم تحت قدميه لرآهما.. #shorts",
+  "seconds": 46.3,
+  "fact_check": true,
+  "mode": "veto",
+  "bank_id": "008",
+  "video_id": "h8j7UTNGsQ4",
+  "publish_at": "2026-12-25T13:00:00.000Z",
+  "status": "scheduled",
+  "date": "2026-12-25T07:25+00:00"
+ },
+ {
+  "topic": "جريج العابد والرضيع الذي تكلم",
+  "title": "رضيع تكلم في المهد ليبرئ رجلًا صالحًا #shorts",
+  "seconds": 51.1,
+  "fact_check": true,
+  "mode": "veto",
+  "bank_id": "009",
+  "video_id": "A9anda1Lj6E",
+  "publish_at": "2026-12-25T19:00:00.000Z",
+  "status": "scheduled",
+  "date": "2026-12-25T07:28+00:00"
+ },
+ {
+  "topic": "سبب نزول سورة الضحى",
+  "title": "قالوا ربه تركه.. فنزلت سورة الضحى #shorts",
+  "seconds": 46.4,
+  "fact_check": true,
+  "mode": "veto",
+  "bank_id": "010",
+  "video_id": "P4T26AWe9Rc",
+  "publish_at": "2026-12-26T07:00:00.000Z",
+  "status": "scheduled",
+  "date": "2026-12-25T07:31+00:00"
  }
 ]
