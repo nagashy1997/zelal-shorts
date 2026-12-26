@@ -118,5 +118,29 @@
   "publish_at": "2026-12-26T07:00:00.000Z",
   "status": "scheduled",
   "date": "2026-12-25T07:31+00:00"
+ },
+ {
+  "topic": "بدء الوحي في غار حراء",
+  "title": "في غار مظلم.. سمع كلمة غيّرت العالم #shorts",
+  "seconds": 43.3,
+  "fact_check": true,
+  "mode": "veto",
+  "bank_id": "011",
+  "video_id": "GONPIT16pEY",
+  "publish_at": "2026-12-26T13:00:00.000Z",
+  "status": "scheduled",
+  "date": "2026-12-26T06:58+00:00"
+ },
+ {
+  "topic": "سجود الملائكة لآدم ورفض إبليس",
+  "title": "رفض سجدة واحدة.. فخسر كل شيء #shorts",
+  "seconds": 47.6,
+  "fact_check": true,
+  "mode": "veto",
+  "bank_id": "012",
+  "video_id": "rMseUY-I3Gg",
+  "publish_at": "2026-12-26T19:00:00.000Z",
+  "status": "scheduled",
+  "date": "2026-12-26T07:10+00:00"
  }
 ]
