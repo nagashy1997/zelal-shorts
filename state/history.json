@@ -178,5 +178,17 @@
   "publish_at": "2026-12-28T07:00:00.000Z",
   "status": "scheduled",
   "date": "2026-12-27T07:17+00:00"
+ },
+ {
+  "topic": "بلال بن رباح تحت الصخرة",
+  "title": "صخرة على صدره في الشمس.. ولسانه يقول كلمة واحدة #shorts",
+  "seconds": 41.2,
+  "fact_check": true,
+  "mode": "veto",
+  "bank_id": "016",
+  "video_id": "PN6acH2GLKo",
+  "publish_at": "2026-12-28T13:00:00.000Z",
+  "status": "scheduled",
+  "date": "2026-12-28T07:48+00:00"
  }
 ]
